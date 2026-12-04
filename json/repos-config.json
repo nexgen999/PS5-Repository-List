@@ -2071,6 +2071,10 @@
     {
       "url": "https://github.com/zerodayofficial/NoUpdate",
       "categoryId": "cat-ps5_utility"
+    },
+    {
+      "url": "https://github.com/corgan2222/ps5-payload-manager",
+      "categoryId": "cat-ps5_utility"
     }
   ]
 }
