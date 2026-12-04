@@ -6,6 +6,23 @@ Welcome to **PS5 Repository List**, a centralized and automated platform designe
 
 ---
 
+## 🔀 Differences to the original repository
+
+This is a fork of [nexgen999/PS5-Repository-List](https://github.com/nexgen999/PS5-Repository-List). Changes:
+
+* **Payload catalogs for [PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager)**: every `.elf` from the latest release of each listed repository, in `json/payload_all.json` plus one file per category (`json/payload_<category>.json`).
+* **Checksums and icons**: SHA-256 from GitHub's asset digest; original icons from [ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror), otherwise the owner's GitHub avatar (`json/payload_icons.json`).
+* **Options dialog**: new *PS5 Payload Manager* section with all catalog URLs and copy buttons.
+* **English**: English is the default UI language, the Options dialog is translated, English README and workflow.
+* **Automatic upstream sync**: the hourly workflow merges new commits from the original repository before updating the data.
+* **Website**: https://corgan2222.github.io/PS5-Repository-List/
+
+Add a catalog in Payload Manager via **Settings → Manage Sources → Add Source**, e.g. `https://corgan2222.github.io/PS5-Repository-List/json/payload_all.json`:
+
+![PS5 Payload Manager with the PS5 Payloads catalog](docs/payload-manager.webp)
+
+---
+
 ## 🌟 Project overview
 
 The project is built around several key components:
