@@ -3,6 +3,21 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "filename": "kstuff-ng-e065672.elf",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.3/kstuff-ng-e065672.elf",
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.3/kstuff-ng-e065672.elf",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-04",
+      "version": "v0.13.0-beta.3",
+      "category": "Games",
+      "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
+      "author": "leolobato",
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
       "id": "alembic",
       "name": "Alembic",
       "filename": "alembic-v0.8.0.elf",
@@ -32,21 +47,6 @@
       "checksum": "a7d726767f8e275ae1dc55cf60c3df6b89549b76b70594fe3b62cf9f2da77768",
       "author": "abasow",
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "filename": "kstuff-ng-e065672.elf",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.2/kstuff-ng-e065672.elf",
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.2/kstuff-ng-e065672.elf",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-02",
-      "version": "v0.13.0-beta.2",
-      "category": "Games",
-      "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
-      "author": "leolobato",
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
       "id": "genplusgxps5",
