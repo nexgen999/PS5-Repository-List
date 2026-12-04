@@ -1,19 +1,19 @@
-name: Mettre à jour la base de données des dépôts
+name: Update repository database
 
 on:
   schedule:
-    - cron: '0 * * * *' # S'exécute à chaque heure pile (minute 0)
-  workflow_dispatch: # Permet de lancer la mise à jour manuellement depuis l'onglet Actions de GitHub
+    - cron: '0 * * * *' # every hour on the hour
+  workflow_dispatch: # manual run from the Actions tab
     inputs:
       force:
-        description: 'Forcer le rafraîchissement complet (ignore le cache des README/commits)'
+        description: 'Force a full refresh (ignore the README/commit cache)'
         type: boolean
         default: false
 
 permissions:
   contents: write
 
-# Un seul run à la fois : pas de deux jobs qui se battent pour le même push.
+# One run at a time: no two jobs fighting over the same push.
 concurrency:
   group: update-repos-database
   cancel-in-progress: false
@@ -23,12 +23,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: 1. Cloner le dépôt
+      - name: 1. Check out repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0 # historique complet : nécessaire pour fusionner l'upstream
+          fetch-depth: 0 # full history: needed to merge upstream
 
-      - name: 1b. Synchroniser avec le dépôt upstream (forks uniquement)
+      - name: 1b. Sync with upstream repository (forks only)
         if: github.repository != 'nexgen999/PS5-Repository-List'
         env:
           UPSTREAM: https://github.com/nexgen999/PS5-Repository-List.git
@@ -37,34 +37,34 @@ jobs:
           git config --global user.email "actions@github.com"
           git fetch --no-tags "$UPSTREAM" main
           if git merge-base --is-ancestor FETCH_HEAD HEAD; then
-            echo "Upstream déjà intégré."
-          # -X ours : en cas de conflit (ex. repos-database.json, régénéré juste après), on garde notre version.
+            echo "Upstream already merged."
+          # -X ours: on conflicts (e.g. repos-database.json, regenerated right after) keep our version.
           elif git merge --no-edit -X ours -m "chore: merge upstream nexgen999/main [skip ci]" FETCH_HEAD; then
-            # GITHUB_TOKEN ne peut pas pousser de workflows modifiés : on garde les nôtres.
+            # GITHUB_TOKEN cannot push modified workflows: keep ours.
             if ! git diff --quiet ORIG_HEAD HEAD -- .github/workflows; then
               git checkout ORIG_HEAD -- .github/workflows && git commit --amend --no-edit
             fi
-            echo "Upstream fusionné : $(git log --oneline -1 FETCH_HEAD)"
+            echo "Upstream merged: $(git log --oneline -1 FETCH_HEAD)"
           else
             git merge --abort || true
-            echo "::warning::Fusion upstream impossible, à faire manuellement."
+            echo "::warning::Upstream merge failed, merge manually."
           fi
 
-      - name: 2. Exécuter le script de mise à jour du JSON
+      - name: 2. Update repository database (JSON)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FORCE_REFRESH: ${{ inputs.force || 'false' }}
           UPDATE_CONCURRENCY: '24'
         run: node --version && node scripts/update-db.js
 
-      - name: 2b. Générer les catalogues json/payload_*.json (payloads .elf)
+      - name: 2b. Build payload catalogs json/payload_*.json (.elf payloads)
         run: node scripts/build-payloads.js
 
-      - name: 3. Sauvegarder et commiter les modifications si le JSON a changé
+      - name: 3. Commit and push changes
         run: |
           git config --global user.name "GitHub Actions Bot"
           git config --global user.email "actions@github.com"
           git add -A json/
-          # Commit si le JSON a changé ; push aussi un éventuel merge upstream (no-op sinon)
-          git diff --staged --quiet || git commit -m "chore: mise à jour automatique des stats des repos [skip ci]"
+          # Commit if the JSON changed; also pushes a pending upstream merge (no-op otherwise)
+          git diff --staged --quiet || git commit -m "chore: automatic repository stats update [skip ci]"
           git push
