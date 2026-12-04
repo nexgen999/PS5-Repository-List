@@ -2075,6 +2075,14 @@
     {
       "url": "https://github.com/corgan2222/ps5-payload-manager",
       "categoryId": "cat-ps5_utility"
+    },
+    {
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "categoryId": "cat-ps5_kstuff"
+    },
+    {
+      "url": "https://github.com/ps5-payload-dev/shsrv",
+      "categoryId": "cat-ps5_sdk_debug"
     }
   ]
 }

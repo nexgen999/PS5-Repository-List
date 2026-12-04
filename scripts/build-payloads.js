@@ -130,7 +130,13 @@ async function main() {
   const mirror = await loadMirror();
   const icons = {};
   const avatarKeys = new Map(); // avatar url -> Promise<icon key|null>
+  // Payload Manager NG shows its app icon, not the owner's avatar.
+  const selfIcon = `data:image/png;base64,${fs.readFileSync(path.join(__dirname, '../assets/payload-manager-ng.png')).toString('base64')}`;
   const iconKeyFor = (repo, mirrorEntry) => {
+    if (repoKey(repo.htmlUrl) === SELF_REPO) {
+      icons[sha256(selfIcon)] = selfIcon;
+      return Promise.resolve(sha256(selfIcon));
+    }
     if (mirrorEntry && mirror.icons[mirrorEntry.icon_key]) {
       icons[mirrorEntry.icon_key] = mirror.icons[mirrorEntry.icon_key];
       return Promise.resolve(mirrorEntry.icon_key);
