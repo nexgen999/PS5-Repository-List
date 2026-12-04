@@ -47,6 +47,7 @@ The web interface is the showcase of the project. It dynamically loads `repos-da
 * A card layout grouped by visual categories.
 * Badges for GitHub stars, versions, and direct links to the repositories.
 * A modern, responsive design (mobile and desktop).
+* In **Options**, a *PS5 Payload Manager* section lists all `payload_*.json` catalog URLs with copy buttons (`assets/payload-links.js`, kept outside the prebuilt bundle so upstream updates merge cleanly).
 
 ### 2. The JSON files (`json/`)
 * **`repos-config.json`**: This is the source file you edit. It defines the **categories** (with their id, name and display color) and the list of **repositories** (GitHub URL and associated category).
@@ -60,7 +61,7 @@ To use a catalog, add its raw URL as a source in Payload Manager (**Settings →
 ### 3. Scripts and workflows
 * **`scripts/update-db.js`**: Node.js script that reads the configuration file, queries the GitHub API (using a token if needed to avoid rate limits) and updates the database. It queries repositories in parallel (24 simultaneous requests in the workflow) and reuses the READMEs and commits already present in `repos-database.json` as long as a repository's `pushed_at` has not changed: adding a repository to the config therefore no longer costs a full refresh.
 * **`scripts/build-payloads.js`**: Node.js script that reads `repos-database.json` and writes the `json/payload_*.json` catalogs. Categories come from ps5-payloads-mirror when the repository is listed there, otherwise from a fixed mapping of the `repos-config.json` categories (`CATEGORY_MAP`). The checksum comes from GitHub's asset digest; for older assets without a digest the `.elf` is downloaded once and hashed, then reused from the previous `payload_all.json`.
-* **GitHub Actions (`deploy.yml`)**: An automation configured to run the update scripts **every hour** on its own. If data changes, a commit is automatically pushed to the repository. The manual run accepts the `force` option (Actions tab → *Run workflow*) to ignore the cache and download everything again.
+* **GitHub Actions (`deploy.yml`)**: An automation configured to run the update scripts **every hour** on its own. In a fork, it first merges new commits from the upstream repository (`nexgen999/PS5-Repository-List`); on conflicts the fork's version wins (the database is regenerated right after anyway) and the fork's workflow files are kept. If data changes, a commit is automatically pushed to the repository. The manual run accepts the `force` option (Actions tab → *Run workflow*) to ignore the cache and download everything again.
 
 ---
 
