@@ -35,13 +35,13 @@ jobs:
           UPDATE_CONCURRENCY: '24'
         run: node --version && node scripts/update-db.js
 
-      - name: 2b. Générer json/payloads_v2.json (payloads .elf)
+      - name: 2b. Générer les catalogues json/payload_*.json (payloads .elf)
         run: node scripts/build-payloads.js
 
       - name: 3. Sauvegarder et commiter les modifications si le JSON a changé
         run: |
           git config --global user.name "GitHub Actions Bot"
           git config --global user.email "actions@github.com"
-          git add json/repos-database.json json/payloads_v2.json
+          git add -A json/
           # Vérifie s'il y a des changements, si oui commit et push, sinon ne fait rien
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: mise à jour automatique des stats des repos [skip ci]" && git push)
