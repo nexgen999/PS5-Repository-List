@@ -1,8 +1,48 @@
-// Adds a "PS5 Payload Manager" section with the json/payload_*.json catalog links
-// to the Options dialog. Kept outside the prebuilt bundle (assets/index.js) so
-// upstream bundle updates merge without conflicts.
+// Fork extras for the Options dialog, kept outside the prebuilt bundle (assets/index.js)
+// so upstream bundle updates merge without conflicts:
+//  - "PS5 Payload Manager" section with the json/payload_*.json catalog links
+//  - English for the French texts hardcoded in the bundle (any UI language except fr)
 (() => {
   const SECTION_ID = 'payload-manager-links';
+  const PREFS_KEY = 'ps5_repo_preferences_v2';
+  const EN = {
+    "Langues, typographie et préférences d'affichage": 'Languages, typography and display preferences',
+    'Moderne': 'Modern',
+    'Géométrique': 'Geometric',
+    'Classique': 'Classic',
+    'Développeur': 'Developer',
+    'Affichage Tech': 'Tech Display',
+    'Système Natif': 'Native System',
+    'Zéro latence': 'Zero latency',
+    'Tiroir coulissant sur le côté droit': 'Sliding drawer on the right side',
+    'Fenêtre modale centrée (Popup)': 'Centered modal window (popup)',
+    'Dépôt GitHub du Projet': 'Project GitHub Repository',
+    'Ouvrir ↗': 'Open ↗',
+    'Restaurer défaut': 'Restore default',
+    'langues)': 'languages)',
+    'العربية (Algérie, Maroc, etc.)': 'العربية (Algeria, Morocco, etc.)',
+    'فارسی (Persan / Iran)': 'فارسی (Persian / Iran)',
+    '简体中文 (Chine)': '简体中文 (China)',
+    '繁體中文 (Taïwan / HK)': '繁體中文 (Taiwan / HK)',
+    'हिन्दी (Hindi / Inde)': 'हिन्दी (Hindi / India)',
+    'Ελληνικά (Grec)': 'Ελληνικά (Greek)',
+    'Svenska (Suède)': 'Svenska (Sweden)',
+    'Română (Roumanie)': 'Română (Romania)',
+    'Čeština (Tchèque)': 'Čeština (Czech)'
+  };
+
+  const uiLang = () => {
+    try { return JSON.parse(localStorage.getItem(PREFS_KEY) || '{}').lang || 'en'; } catch { return 'en'; }
+  };
+
+  function translate(root) {
+    if (uiLang() === 'fr') return;
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+      const key = n.nodeValue.trim();
+      if (EN[key]) n.nodeValue = n.nodeValue.replace(key, EN[key]);
+    }
+  }
   const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const fileUrl = (name) => new URL(`json/${name}`, document.baseURI).href;
   let catalogs = null;
@@ -52,10 +92,11 @@
   }
 
   async function inject() {
-    if (document.getElementById(SECTION_ID)) return;
     // The project GitHub link only exists inside the Options dialog (language independent).
     const anchor = document.querySelector('a[href^="https://github.com/"][href$="/PS5-Repository-List"]');
     if (!anchor || !anchor.parentElement) return;
+    translate(anchor.closest('.fixed') || anchor.parentElement.parentElement); // whole dialog; re-run on every DOM change
+    if (document.getElementById(SECTION_ID)) return;
 
     const section = el('div', 'pt-2 border-t border-slate-800 space-y-2');
     section.id = SECTION_ID;
@@ -73,5 +114,5 @@
     }
   }
 
-  new MutationObserver(inject).observe(document.documentElement, { childList: true, subtree: true });
+  new MutationObserver(inject).observe(document.documentElement, { childList: true, subtree: true, characterData: true });
 })();
