@@ -15,6 +15,7 @@
       "category": "Files & Saves",
       "checksum": "c615c506151f663187b8d8e1641ae14965a8dcfe05a8ce293a1c362ae874d03f",
       "author": "earthonion",
+      "port": 8082,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -30,6 +31,7 @@
       "category": "Networking & Servers",
       "checksum": "2b232b218a1d980ce307e8ff360cfd08e0cecaaa55a180a01a2f00f91b54b7b9",
       "author": "phantomptr",
+      "port": 9120,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -45,6 +47,7 @@
       "category": "Networking & Servers",
       "checksum": "b139b8701847643caef7a21a486b083804cab5da5423019b3397e5987a12d630",
       "author": "s0liton",
+      "port": 8780,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -60,6 +63,7 @@
       "category": "Networking & Servers",
       "checksum": "093a4db5ce63739359c6b536116c1f691411ff041453b84d81a832a86b87f53d",
       "author": "s0liton",
+      "port": 8780,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -75,6 +79,7 @@
       "category": "Games",
       "checksum": "e4ec1b18440be390dffaf1cf75f3efed3c6f7b8bd341e58243ae4ca17e778e47",
       "author": "fthdgn-gh",
+      "port": 5940,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -90,6 +95,7 @@
       "category": "Utilities & Tools",
       "checksum": "0a05fab160a53cc19e7e46e1f365eec55c38ae9f8019159091787b75d7722562",
       "author": "sub0x00001",
+      "port": 8090,
       "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
     },
     {
@@ -105,6 +111,7 @@
       "category": "Utilities & Tools",
       "checksum": "748c0e291546054822608cdbe83668833c55901c1b3808b51b150fe102d131be",
       "author": "sub0x00001",
+      "port": 8090,
       "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
     },
     {
@@ -120,6 +127,7 @@
       "category": "System & Jailbreak",
       "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
       "author": "aydencharles",
+      "port": 12800,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
@@ -135,6 +143,7 @@
       "category": "Utilities & Tools",
       "checksum": "98f2fa914cf1b1cc65e15391a3b9df667c49fa405e1e852c2536b8e365d8a797",
       "author": "coru182",
+      "port": 8099,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -150,6 +159,7 @@
       "category": "Utilities & Tools",
       "checksum": "a1de4332d480c52935a1c3c01a8b35049a7134de0b76a656062ef2a18402e19a",
       "author": "coru182",
+      "port": 8099,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -165,6 +175,7 @@
       "category": "System & Jailbreak",
       "checksum": "c2e878f2b636a34381fa75849fade536f87f497cdcf8a97cdb1f0d43bac03508",
       "author": "strongt1me",
+      "port": 8086,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
@@ -255,6 +266,7 @@
       "category": "Utilities & Tools",
       "checksum": "996982f49f7320b27b19fb7f93aeedebd084ddb54c31e67fedec06b7f65979fb",
       "author": "strongt1me",
+      "port": 8090,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
@@ -315,6 +327,7 @@
       "category": "Games",
       "checksum": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac",
       "author": "quer3q",
+      "port": 8095,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -330,6 +343,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "author": "OpenSourcereR-dev",
+      "port": 744,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
     },
     {
@@ -405,6 +419,7 @@
       "category": "Utilities & Tools",
       "checksum": "b696f850b31dabd63b3942327a58c0ca65056bda8b3fe74c695e1792f80cb114",
       "author": "xXBneutzerNameXx",
+      "port": 9100,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -435,6 +450,7 @@
       "category": "Networking & Servers",
       "checksum": "92f379841cf00f1ab813e64a47885c5a3797b0774bec9b631a6577914bcfaa79",
       "author": "seregonwar",
+      "port": 2121,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -450,6 +466,7 @@
       "category": "Networking & Servers",
       "checksum": "d7eddc1b4ca374d1b4a4ab2aeaad45e13202a1e32fe78722485cc11877388be9",
       "author": "seregonwar",
+      "port": 2121,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -465,6 +482,7 @@
       "category": "Networking & Servers",
       "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1",
       "author": "seregonwar",
+      "port": 2121,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -480,6 +498,7 @@
       "category": "Networking & Servers",
       "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf",
       "author": "seregonwar",
+      "port": 2121,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -510,6 +529,7 @@
       "category": "Files & Saves",
       "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
       "author": "owendswang",
+      "port": 8888,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -525,6 +545,7 @@
       "category": "Files & Saves",
       "checksum": "6acc2972d358dfc92b5ac66cf8cb9ca8613c096bde56ce790077a6831fb17825",
       "author": "owendswang",
+      "port": 8888,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -570,6 +591,7 @@
       "category": "Games",
       "checksum": "0be44a3d2f5f60550167844da991aafa859f733358077a1e45ee6cb77c1c064a",
       "author": "gasb07",
+      "port": 8765,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
@@ -600,6 +622,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "4eefe9980649deb3085a8413a8d8b15eccd86c2504ad389467ab83edb9aedf08",
       "author": "seregonwar",
+      "port": 2323,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
     {
@@ -615,6 +638,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "495bdd0f9120e202cf1539a83aff2f7979b0c34afc2ce44eefd1ee6716a2db67",
       "author": "seregonwar",
+      "port": 2323,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
     {
@@ -630,6 +654,7 @@
       "category": "Games",
       "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
       "author": "saawant12",
+      "port": 34177,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -660,6 +685,7 @@
       "category": "Networking & Servers",
       "checksum": "e2e0b1f6b3501edf703a25fdafb0b08b3e1b9568de11c581a42b1fc953d35fb0",
       "author": "abcde6543",
+      "port": 8085,
       "icon_key": "770b59ec9c9477cb4bdf22b8af6c78c118ca1a11ebb415102714806d6fd29d0c"
     },
     {
@@ -690,6 +716,7 @@
       "category": "Loaders",
       "checksum": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458",
       "author": "ps5-payload-dev",
+      "port": 9021,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -705,6 +732,7 @@
       "category": "Utilities & Tools",
       "checksum": "cc3ed39ee208ab76d0da2b3e99596a7037474f6d7238f98452c23130bdc7f379",
       "author": "X-F1REBALL-X",
+      "port": 6767,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -720,6 +748,7 @@
       "category": "Networking & Servers",
       "checksum": "ae5b9593ef9f94b9b8a9eeed794119009d716cb4c32039ec750c5167ad7943da",
       "author": "cy33hc",
+      "port": 6701,
       "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
     },
     {
@@ -765,6 +794,7 @@
       "category": "Utilities & Tools",
       "checksum": "cd2c2b3e5b681361a1e195495cefc2f4eed995d961548b9457493daf225dd505",
       "author": "ramalhoboss",
+      "port": 9076,
       "icon_key": "91f952028ff752a170446d70e285200117627d42572836cf7bccdfb388248c06"
     },
     {
@@ -795,6 +825,7 @@
       "category": "System & Jailbreak",
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
       "author": "notmaj0r",
+      "port": 7070,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
@@ -825,6 +856,7 @@
       "category": "Games",
       "checksum": "257cce632b9ad701094dad3f8c0206ff87ab6b417415a57ebfd558c5ee3b0c50",
       "author": "knutwurst",
+      "port": 12880,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
     },
     {
@@ -840,6 +872,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "1bbc659ebc82c309203fbb261666bb3d9802dcd7a20fbee3563f458eedd02b26",
       "author": "seregonwar",
+      "port": 9020,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
     {
@@ -855,6 +888,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "d2d8565c7c83b1d1dfe5d66471b5941b164d21854eee6a1b2e1d945eed383cbb",
       "author": "seregonwar",
+      "port": 9020,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
     {
@@ -870,6 +904,7 @@
       "category": "Games",
       "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
       "author": "gasb07",
+      "port": 8770,
       "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
     },
     {
@@ -885,6 +920,7 @@
       "category": "Utilities & Tools",
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "author": "xvvulcanvx",
+      "port": 9095,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
     },
     {
@@ -900,6 +936,7 @@
       "category": "Utilities & Tools",
       "checksum": "5c4a9c3146cf7ac14ce0dab35358eb5ab9cd17c647735d9fcd0932913ac2a9d2",
       "author": "X-F1REBALL-X",
+      "port": 1000,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -1020,6 +1057,7 @@
       "category": "Utilities & Tools",
       "checksum": "31c8a3479937e310f758d36d87c937c91ae942921fa4645473b3d228a7d88959",
       "author": "ZiZc3",
+      "port": 8080,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1035,6 +1073,7 @@
       "category": "Utilities & Tools",
       "checksum": "16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8",
       "author": "0xZ3n0x",
+      "port": 7733,
       "icon_key": "7a865b9f9db964c2e5c273d89d670b658204ae48f83c55e774dd1628bcac3488"
     },
     {
@@ -1050,6 +1089,7 @@
       "category": "Utilities & Tools",
       "checksum": "5ced382872a503e43db856076c319113a00a25fdddf747e3e575813c9f565237",
       "author": "manos555555",
+      "port": 17382,
       "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a"
     },
     {
@@ -1065,6 +1105,7 @@
       "category": "Networking & Servers",
       "checksum": "5e845b93dac8906f15f72dbe5b3ee07d3a4c47474a3afd4126d8ba4a280b106d",
       "author": "ps5-payload-dev",
+      "port": 2121,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1080,6 +1121,7 @@
       "category": "Networking & Servers",
       "checksum": "50a5d2bb188a825eedce13b4d3ca92f5c6c71852f591f1506860fd30d6f45363",
       "author": "ps5-payload-dev",
+      "port": 2121,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1095,6 +1137,7 @@
       "category": "Networking & Servers",
       "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
       "author": "ps5-payload-dev",
+      "port": 2121,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1110,6 +1153,7 @@
       "category": "Games",
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
+      "port": 10101,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -1155,6 +1199,7 @@
       "category": "Networking & Servers",
       "checksum": "b682aeca0f95271540ebca049ed2523dec9caaeb837edd6fba17969df72bfd02",
       "author": "sweenyxsky-oss",
+      "port": 18080,
       "icon_key": "18825ee2d0105278d8065bd384416736862ae354a421737f1a8d727d87d93603"
     },
     {
@@ -1170,6 +1215,7 @@
       "category": "Games",
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
       "author": "notmaj0r",
+      "port": 9999,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -1185,6 +1231,7 @@
       "category": "Utilities & Tools",
       "checksum": "39ff6e278440b097ab70e11ab827895460398737c426c22b134c6e39d30a3ecf",
       "author": "cpypwn",
+      "port": 8088,
       "icon_key": "fee722f2087e5b1d3e2f95ca0f478cf7974a5acb70ba9625dcdbca51078f4338"
     },
     {
@@ -1200,6 +1247,7 @@
       "category": "Utilities & Tools",
       "checksum": "dac62fc2767c57a80993492d84a885ba9afe34e5ec64ba9c398adff679295123",
       "author": "cpypwn",
+      "port": 8088,
       "icon_key": "fee722f2087e5b1d3e2f95ca0f478cf7974a5acb70ba9625dcdbca51078f4338"
     },
     {
@@ -1230,6 +1278,7 @@
       "category": "System & Jailbreak",
       "checksum": "dbdecc6187bd43a1f3e84c47874c50c8546673accc969918340c7522a3bb299e",
       "author": "Michele-M-Media",
+      "port": 12800,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
     },
     {
@@ -1410,6 +1459,7 @@
       "category": "Utilities & Tools",
       "checksum": "127261aef8888d71b008dc0cebf3a1d8179fae77dae9368ac2388218eac7171f",
       "author": "MiladRTX",
+      "port": 7231,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -1455,6 +1505,7 @@
       "category": "Utilities & Tools",
       "checksum": "440240b15768757dbd2dbe59137fe1cbed35ab3f5c06459609476da803da4656",
       "author": "TheRadziu",
+      "port": 8081,
       "icon_key": "73fe66606cf81433c58c496a81370ced3f1a740ec0d08a5acc415794b782fd3e"
     },
     {
@@ -1470,6 +1521,7 @@
       "category": "Networking & Servers",
       "checksum": "577ae81e1e6214d74934b7de39a19bd515f30bf76cb0958233092b5d6dfa8dff",
       "author": "Marice",
+      "port": 445,
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
@@ -1560,6 +1612,7 @@
       "category": "Utilities & Tools",
       "checksum": "e27473f0f5d3a9c544ed075f3f0a0e831377e0ab5e6316dce81ad732a99c04eb",
       "author": "Blaze414",
+      "port": 8095,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
@@ -1575,6 +1628,7 @@
       "category": "Utilities & Tools",
       "checksum": "90a1ee926eba4277e1ed2827191151872e4d113de0c566614db51d1b4506230c",
       "author": "Blaze414",
+      "port": 8095,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
@@ -1605,6 +1659,7 @@
       "category": "Files & Saves",
       "checksum": "4add7a06623e276e320ee67b9d43f1929e9a370273b60e9253717af52da7e04b",
       "author": "LisherSong",
+      "port": 2026,
       "icon_key": "7ca468324bb38c8ecbc69dad0b444fbadf61e987bfa4ac940b8cf10dc2102c90"
     },
     {
@@ -1635,6 +1690,7 @@
       "category": "Networking & Servers",
       "checksum": "8cebe80fa2510b581df5fa2602ce42bacdccc61cae82a21b3e699954248352a7",
       "author": "XXD3V3L0P3RXX",
+      "port": 5918,
       "icon_key": "0e439d8eece306a264998796d089c8eb76fdc06b4392197231e82206c8f6562c"
     },
     {
@@ -1650,6 +1706,7 @@
       "category": "Games",
       "checksum": "f7c10fc6988375070f5207c9a33c8a29fe68e047bd95b7309f9073d0fa4393ae",
       "author": "louro2023",
+      "port": 8081,
       "icon_key": "9a4ad6e33224cd9a01833e06bb445008d9e33030c3ba5cd2f6df2fd9a2d3f036"
     },
     {
@@ -1665,6 +1722,7 @@
       "category": "Utilities & Tools",
       "checksum": "ba4e135e11a2528048b1b5c21c252fed450c59a156203ff765e7bbffb82265ac",
       "author": "Euphoric-Dev",
+      "port": 8090,
       "icon_key": "2a44bff046f3e7ba4dc59fd804bcbfce1e5c88052b0f8a09ef965851a517a49d"
     },
     {
@@ -1680,6 +1738,7 @@
       "category": "System & Jailbreak",
       "checksum": "ff3706183d09f0b3184ec2931b50def116e67bf33fab1cfc1dbfb7d1f3304b86",
       "author": "naye1120",
+      "port": 8911,
       "icon_key": "c41d181d667ce538f8ddfcedb2e95e9b198946a377b8d1e9f5612872094a0a91"
     },
     {
@@ -1695,6 +1754,7 @@
       "category": "System & Jailbreak",
       "checksum": "9bc0d980e00fe48c8a02e521d76bdb0e8bb38c8d35c44b97d17bf3739b465ae2",
       "author": "naye1120",
+      "port": 8911,
       "icon_key": "c41d181d667ce538f8ddfcedb2e95e9b198946a377b8d1e9f5612872094a0a91"
     },
     {
@@ -1710,6 +1770,7 @@
       "category": "System & Jailbreak",
       "checksum": "7f6720795036c51025ddaef5692f62cda3988c67c7c338e3b617b9c98d36cff3",
       "author": "MiladRTX",
+      "port": 2878,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -1770,6 +1831,7 @@
       "category": "Files & Saves",
       "checksum": "b9226a4321de09d434579d651b9fdbb5ce0ccbe5c65f86bb2e951c324da4df9f",
       "author": "ItsBlurf",
+      "port": 5905,
       "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
     },
     {
@@ -1800,6 +1862,7 @@
       "category": "Utilities & Tools",
       "checksum": "69cc6df2296c9a1fe5f9099700f362e99ca56c5da38496c0b27ceab2beb4d4d5",
       "author": "ghost1372",
+      "port": 7788,
       "icon_key": "97f3679c86ac9d4a7b5fd93a79a3e6111503386b74ca137caddbc8bf71cbd40a"
     },
     {
@@ -1920,6 +1983,7 @@
       "category": "Utilities & Tools",
       "checksum": "9feabb53297aed906d7f7583829d9224dca56f42f41b65057150b5970cc13e8e",
       "author": "arwebSE",
+      "port": 8096,
       "icon_key": "be69d8f5788c45c5105b2d1c534b8a2ec86e9fa253d8402c180b1259c8986860"
     },
     {
@@ -1950,6 +2014,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "ff0c36333ba44da20a05039f148b644225edfeeac80e7c12006f767681739862",
       "author": "Marice",
+      "port": 9100,
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
@@ -1965,6 +2030,7 @@
       "category": "Utilities & Tools",
       "checksum": "823d0f602b010dd137104f8ccfb08334688b48a8299782c8346dc1ce00620786",
       "author": "Marice",
+      "port": 9150,
       "icon_key": "ce7f9e8a2ca8769cefbde29ccb00b0a62005786fe0338cf05878ea735cf93404"
     },
     {
@@ -1980,6 +2046,7 @@
       "category": "Utilities & Tools",
       "checksum": "db96cdfcc382fb9d2e1cefa4e725c2739d7c780b82666edd15603fe8bbe3809e",
       "author": "Marice",
+      "port": 9150,
       "icon_key": "ce7f9e8a2ca8769cefbde29ccb00b0a62005786fe0338cf05878ea735cf93404"
     },
     {
@@ -1995,6 +2062,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "d663a8eb3756994a3f409a9a8624f838c4755f2924b8c936f62101920acfd285",
       "author": "smoxa",
+      "port": 8585,
       "icon_key": "6299cc27d0e06424f8e6bc8bcdc2d5e563c5804269057e7f1f3ca98b9f29946d"
     },
     {
@@ -2010,6 +2078,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "fbb798d01fa413ca0d04b81ff9c719e1da0535e4145858459d9982e163b975d1",
       "author": "smoxa",
+      "port": 8585,
       "icon_key": "6299cc27d0e06424f8e6bc8bcdc2d5e563c5804269057e7f1f3ca98b9f29946d"
     },
     {
@@ -2040,6 +2109,7 @@
       "category": "Networking & Servers",
       "checksum": "3b059dda9333b7f615d7ac9138d74a2563ea617e1f2872a19a6a984aebc458ed",
       "author": "lescanotomas",
+      "port": 9070,
       "icon_key": "e51101c0ae43d732795a17494ef3a2ca0928ec3807f4c28772704e2ad7eb25e3"
     },
     {
@@ -2055,6 +2125,7 @@
       "category": "System & Jailbreak",
       "checksum": "34562f26cd6dc778ac34aff2b1d056ef69bc24720eea9cd35d503373942b1f2c",
       "author": "TheCriicom",
+      "port": 9095,
       "icon_key": "4aa11724fc74d5c112b81b1a422da5b33b643168624f0f7aa95d746d99493e84"
     },
     {
@@ -2070,6 +2141,7 @@
       "category": "Utilities & Tools",
       "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
       "author": "eladharels",
+      "port": 8060,
       "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
     },
     {
@@ -2085,6 +2157,7 @@
       "category": "Networking & Servers",
       "checksum": "9b635ff7aacd785ff79c09d17c3734fd0427d0a7c644abb7f8bea4093420c534",
       "author": "eladharels",
+      "port": 8070,
       "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
     },
     {
@@ -2115,6 +2188,7 @@
       "category": "Games",
       "checksum": "ffc0956937077c29d7afdf60c9a01b62fa23034d2b50013608139b57f8b90d16",
       "author": "exFAT2AMPR",
+      "port": 6972,
       "icon_key": "9042ba39880b13d6300f627cf8bb691ab6caab0393e722af98bd82d716a41274"
     },
     {
@@ -2160,6 +2234,7 @@
       "category": "Utilities & Tools",
       "checksum": "f5289ed268a0549d593ffcdca41ce86312ccaf76995ceea3dd48b076a6c8fc0b",
       "author": "griches",
+      "port": 9113,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -2175,6 +2250,7 @@
       "category": "Utilities & Tools",
       "checksum": "bf03efc7048cc8c7b7121fca4c185e0bbf4f3e8c760cfe701116368d63062473",
       "author": "X-F1REBALL-X",
+      "port": 8096,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -2190,6 +2266,7 @@
       "category": "Utilities & Tools",
       "checksum": "358a3b75c1c74b813a5eae3ceef9000c9913321a0f88261d969dd89f5373a1c1",
       "author": "elmonomalvad0",
+      "port": 8095,
       "icon_key": "f34ab389575f313b7bc2677059fc713e08390c074747cc142bc79b7ab91eb6a8"
     },
     {
@@ -2220,6 +2297,7 @@
       "category": "Games",
       "checksum": "e29d2c8c3c1f8718af8706db09b845d3732cef22058931a8b5d590f530382cde",
       "author": "gameboy829",
+      "port": 5911,
       "icon_key": "1b4f9c66250990935ecdff0808679008beebd2da2ff1f3e130d0154a9f328c68"
     },
     {
@@ -2250,6 +2328,7 @@
       "category": "Utilities & Tools",
       "checksum": "54f0e98c3903086dc11c52609be7da1cf7024527aeaaf2162de49ec77049232f",
       "author": "GronedWaffel",
+      "port": 8780,
       "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790"
     },
     {
@@ -2265,6 +2344,7 @@
       "category": "Utilities & Tools",
       "checksum": "78e0455221d556388bef402cc4f8c34288187ee0a186251eacd07ff709f1872f",
       "author": "GronedWaffel",
+      "port": 8780,
       "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790"
     },
     {
@@ -2280,6 +2360,7 @@
       "category": "Networking & Servers",
       "checksum": "629c2bc4486ac5b7fb2de5c021a78edc41f246a78d8f455fb983d01441a00924",
       "author": "bps2414",
+      "port": 8744,
       "icon_key": "dcfe05bc971012c590a7c25da574a9254500e9c4965707c103de0d69fda36bd7"
     },
     {
@@ -2340,6 +2421,7 @@
       "category": "Games",
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "author": "itsPLK",
+      "port": 8844,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
@@ -2355,6 +2437,7 @@
       "category": "Networking & Servers",
       "checksum": "25501b41887a42789792d1367edd2fc892454bfe6b0b1519bc36456a581f264c",
       "author": "ps5-payload-dev",
+      "port": 8080,
       "icon_key": "071962d27a706dfa602cd64c2f5cffa9aed238574f55d35be4989e8e65ab8618"
     },
     {
@@ -2400,6 +2483,7 @@
       "category": "Utilities & Tools",
       "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
       "author": "diegobarbosaa",
+      "port": 8095,
       "icon_key": "75c489a700e293a345d48d7f28e6efa4d2feac5438d153a8a2677a97abad94d1"
     },
     {
@@ -2415,6 +2499,7 @@
       "category": "Utilities & Tools",
       "checksum": "802d53a201545ea84a86c1a3bc2f9b84446a1d245ea11108b912116ffbc1a8a6",
       "author": "owendswang",
+      "port": 6800,
       "icon_key": "ebd636c430a6f3be958869cc9374e61957620e605f258b0193b4ce89871a0e6f"
     },
     {
@@ -2430,6 +2515,7 @@
       "category": "Games",
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "author": "Loopayeh",
+      "port": 12800,
       "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {
@@ -2445,6 +2531,7 @@
       "category": "Games",
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
+      "port": 8081,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -2460,6 +2547,7 @@
       "category": "Games",
       "checksum": "5fec05b8a3cb89bafbc97970d5d68d9f31e6fcde873b5523243890e50836592b",
       "author": "gcoding97",
+      "port": 5910,
       "icon_key": "11098c0519b5060967dddca1531dc0b972b47acb1bd1721df0f2303ca9453511"
     },
     {
@@ -2505,6 +2593,7 @@
       "category": "Games",
       "checksum": "7f5245f2db67b131c6f9e991b731117c2c730923a9dd65a2d82b36f2e2b91545",
       "author": "aydencharles",
+      "port": 9023,
       "icon_key": "a90b545c339b5f19421fed81f67dc04a481f40866aa8deb0dfe573870ca9ef6b"
     },
     {
@@ -2625,6 +2714,7 @@
       "category": "Networking & Servers",
       "checksum": "6f13d230916f5278d0a348f767531e1a7ad9a81b410bbb27160d294615bf4b14",
       "author": "drakmor",
+      "port": 2121,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -2640,6 +2730,7 @@
       "category": "Networking & Servers",
       "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
       "author": "drakmor",
+      "port": 2121,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -2790,6 +2881,7 @@
       "category": "Games",
       "checksum": "4f04464283a6a551883e40e36b59134ecad0e38ecbb7ea89cbec3f91a3bd9122",
       "author": "tsuramatsu1",
+      "port": 6971,
       "icon_key": "55a68cbdfde355c5d7210dbf73d72b04b4db89fa34b7f72fe7e105ebfed4ce8c"
     },
     {
@@ -2835,6 +2927,7 @@
       "category": "Games",
       "checksum": "e55e90aaade13b6e0d4316c1597ef90a21b67a06475c3e25de054224bc1e941b",
       "author": "juma-sayeh",
+      "port": 5910,
       "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {
@@ -2895,6 +2988,7 @@
       "category": "Networking & Servers",
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
       "author": "drakmor",
+      "port": 53,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -2910,6 +3004,7 @@
       "category": "Networking & Servers",
       "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180",
       "author": "drakmor",
+      "port": 53,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -2925,6 +3020,7 @@
       "category": "Networking & Servers",
       "checksum": "fc91ea233cdbb47acd8087b93d557d9f8a663d0f47cb75908a05a024d07e7efb",
       "author": "ps5-payload-dev",
+      "port": 2159,
       "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
     {
@@ -2940,6 +3036,7 @@
       "category": "Networking & Servers",
       "checksum": "80952d75f423768b95385f0944e5a5c2f417dcc10c22c1bb6516a923ad8894e5",
       "author": "ps5-payload-dev",
+      "port": 2159,
       "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
     {
@@ -2955,6 +3052,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "7e89c33eb90d44ea4644b80c56c29084d93faf415a9d64f1397a58ac7ca752d8",
       "author": "ps5-payload-dev",
+      "port": 3232,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -2970,6 +3068,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "e828ec144231f81547cb58bc7d2c396fa984be0c2295f31364b58017816dcceb",
       "author": "ps5-payload-dev",
+      "port": 3232,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -3000,6 +3099,7 @@
       "category": "Utilities & Tools",
       "checksum": "375cf619ea6f6c594ea2b79ecbb98704723522d07e51c877687876d5fe589afb",
       "author": "StonedModder",
+      "port": 9878,
       "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
@@ -3015,6 +3115,7 @@
       "category": "Utilities & Tools",
       "checksum": "a550e1494b0f8be3b244f8820ee8d899442d33a936f9ded6203a0318c7afdba8",
       "author": "StonedModder",
+      "port": 9877,
       "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
@@ -3090,6 +3191,7 @@
       "category": "Files & Saves",
       "checksum": "1013c23b12980e1bc97decc150c8cd5abc8447dc03cf86dbd106266dd000a6e1",
       "author": "juma-sayeh",
+      "port": 5905,
       "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {
@@ -3105,6 +3207,7 @@
       "category": "Files & Saves",
       "checksum": "6d4b905b42727dddeaedddb2a657ed0d4e7110ddd068a6daab0aafb2ba32604b",
       "author": "juma-sayeh",
+      "port": 5905,
       "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {
@@ -3240,6 +3343,7 @@
       "category": "Utilities & Tools",
       "checksum": "297824ceaf6ea53fde57550adf9b5c2fc44c63ef60e8196ab92d351d1615d9cb",
       "author": "NikoBellikJR31",
+      "port": 8089,
       "icon_key": "eb0f4170fab7ba662a9737de980407d5f208497d5b77209a9032cfead5de1ed5"
     },
     {
@@ -3315,6 +3419,7 @@
       "category": "Networking & Servers",
       "checksum": "d69081b4a68adcab517c699d8535b17830af41de635d891de4c516b43015610f",
       "author": "Al-Azif",
+      "port": 53,
       "icon_key": "60a496802315084a77279997b2b138e73dc769aa4cb1404c8c275d2a3b1d1fc1"
     },
     {
@@ -3330,6 +3435,7 @@
       "category": "Networking & Servers",
       "checksum": "0cf13e1ed87b57ffa4fdcfca5d9afe1572be29b4f632677cedf17657a972d750",
       "author": "Al-Azif",
+      "port": 53,
       "icon_key": "60a496802315084a77279997b2b138e73dc769aa4cb1404c8c275d2a3b1d1fc1"
     },
     {

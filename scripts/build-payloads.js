@@ -15,6 +15,7 @@
  * otherwise the GitHub avatar of the repo owner (as data URI).
  * Category: mirror category when listed there, otherwise mapped from repos-config category.
  * Checksum: GitHub asset digest (sha256); else downloaded + hashed, cached via previous payload_all.json.
+ * Port: main port the payload listens on, from json/repo-ports.json (curated from the READMEs).
  */
 
 const fs = require('fs');
@@ -25,6 +26,7 @@ const JSON_DIR = path.join(__dirname, '../json');
 const DB_PATH = path.join(JSON_DIR, 'repos-database.json');
 const ALL_PATH = path.join(JSON_DIR, 'payload_all.json');
 const ICONS_FILE = 'payload_icons.json';
+const PORTS_PATH = path.join(JSON_DIR, 'repo-ports.json'); // { "owner/repo": { port, protocol, ... } }
 const MIRROR = 'https://itsplk.github.io/ps5-payloads-mirror';
 const MAX_ICON_CHARS = 12288; // Payload Manager limit per data URI
 
@@ -138,6 +140,7 @@ async function main() {
 
   const seen = new Set();
   const payloads = [];
+  const ports = fs.existsSync(PORTS_PATH) ? JSON.parse(fs.readFileSync(PORTS_PATH, 'utf8')) : {};
 
   for (const repo of db.repos || []) {
     const rel = repo.latestRelease;
@@ -176,6 +179,7 @@ async function main() {
         category: mirrorEntry ? mirrorEntry.category : (CATEGORY_MAP[repo.categoryId] || DEFAULT_CATEGORY),
         checksum,
         author: repo.owner,
+        ...(ports[repoKey(repo.htmlUrl)] ? { port: ports[repoKey(repo.htmlUrl)].port } : {}),
         icon_key: iconKey
       });
     }
