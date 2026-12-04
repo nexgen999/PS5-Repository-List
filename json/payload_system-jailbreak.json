@@ -16,6 +16,7 @@
       "checksum": "c361a8a5f618da2d9954ab649dc961d89fdae175806f3f30f770526161e35295",
       "author": "strongt1me",
       "port": 8086,
+      "stars": 24,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
@@ -32,6 +33,7 @@
       "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
       "author": "aydencharles",
       "port": 12800,
+      "stars": 669,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
@@ -47,6 +49,7 @@
       "category": "System & Jailbreak",
       "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
       "author": "itsPLK",
+      "stars": 945,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -62,6 +65,7 @@
       "category": "System & Jailbreak",
       "checksum": "940e145830571ce733e24b4e82b31bc13219ef8f5921c98927fa73c698307600",
       "author": "sunnyqeen",
+      "stars": 19,
       "icon_key": "8078da88d254f6b7fa0baf2f17b39415d1247c7defbc147dbaab6d0a1c77f155"
     },
     {
@@ -78,6 +82,7 @@
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
       "author": "notmaj0r",
       "port": 7070,
+      "stars": 408,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
@@ -94,6 +99,7 @@
       "checksum": "dbdecc6187bd43a1f3e84c47874c50c8546673accc969918340c7522a3bb299e",
       "author": "Michele-M-Media",
       "port": 12800,
+      "stars": 260,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
     },
     {
@@ -109,6 +115,7 @@
       "category": "System & Jailbreak",
       "checksum": "0cce7da6fba48665bc05633f2c6378cc711daaee86859560450cc5a236fbbd70",
       "author": "mushidani",
+      "stars": 14,
       "icon_key": "786e8a51810e9d8f3415e437825ee7b2b070d6c7a648e4cab5289bce02277f6a"
     },
     {
@@ -124,6 +131,7 @@
       "category": "System & Jailbreak",
       "checksum": "cc6a464ceaa23472cc35d557efe60a5fc3f8ebd46cf1a84790c04a2be9c5bee1",
       "author": "itsPLK",
+      "stars": 51,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -140,6 +148,7 @@
       "checksum": "ff3706183d09f0b3184ec2931b50def116e67bf33fab1cfc1dbfb7d1f3304b86",
       "author": "naye1120",
       "port": 8911,
+      "stars": 2,
       "icon_key": "c41d181d667ce538f8ddfcedb2e95e9b198946a377b8d1e9f5612872094a0a91"
     },
     {
@@ -156,6 +165,7 @@
       "checksum": "9bc0d980e00fe48c8a02e521d76bdb0e8bb38c8d35c44b97d17bf3739b465ae2",
       "author": "naye1120",
       "port": 8911,
+      "stars": 2,
       "icon_key": "c41d181d667ce538f8ddfcedb2e95e9b198946a377b8d1e9f5612872094a0a91"
     },
     {
@@ -172,6 +182,7 @@
       "checksum": "7f6720795036c51025ddaef5692f62cda3988c67c7c338e3b617b9c98d36cff3",
       "author": "MiladRTX",
       "port": 2878,
+      "stars": 54,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -188,6 +199,7 @@
       "checksum": "34562f26cd6dc778ac34aff2b1d056ef69bc24720eea9cd35d503373942b1f2c",
       "author": "TheCriicom",
       "port": 9095,
+      "stars": 53,
       "icon_key": "4aa11724fc74d5c112b81b1a422da5b33b643168624f0f7aa95d746d99493e84"
     },
     {
@@ -203,6 +215,7 @@
       "category": "System & Jailbreak",
       "checksum": "a7e5c9e300f88f2730437d2e77e0adfda9c6f8bfd259a3c7643b140ebe2204bd",
       "author": "Soonniicc",
+      "stars": 10,
       "icon_key": "e24bee50a1961c099fbda75e0dcacf737dd16ba918b2c9d5d2826101a7b59fa7"
     },
     {
@@ -218,6 +231,7 @@
       "category": "System & Jailbreak",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
+      "stars": 1066,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -233,6 +247,7 @@
       "category": "System & Jailbreak",
       "checksum": "8535d399612d61c50a528b2ae416f2fc3ccfb7480296df99c17302583fb3e345",
       "author": "Michele-M-Media",
+      "stars": 67,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
     },
     {
@@ -248,6 +263,7 @@
       "category": "System & Jailbreak",
       "checksum": "b10b6b9b9c00efed8bf9202a83b6cb762345d1f84130a419eff7139250026b36",
       "author": "owendswang",
+      "stars": 20,
       "icon_key": "ebd636c430a6f3be958869cc9374e61957620e605f258b0193b4ce89871a0e6f"
     },
     {
@@ -263,6 +279,7 @@
       "category": "System & Jailbreak",
       "checksum": "2b699d411079a21dba7c39a02993fc0fb21e52f434103e884a0c892fafe56b75",
       "author": "drakmor",
+      "stars": 246,
       "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },
     {
@@ -278,6 +295,7 @@
       "category": "System & Jailbreak",
       "checksum": "f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
       "author": "EchoStretch",
+      "stars": 413,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"
     }
   ]

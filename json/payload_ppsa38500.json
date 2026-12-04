@@ -16,6 +16,7 @@
       "checksum": "a1053262b03730a0854be070f61cda08379a4201955bb2c2e248714b1ccfaba5",
       "author": "HSgod",
       "port": 6160,
+      "stars": 725,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -31,6 +32,7 @@
       "category": "PPSA38500",
       "checksum": "9fb302a38c32588ff5083003ebeb36ad40faf430c384559030e122536cbc7727",
       "author": "ZiZc3",
+      "stars": 1174,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -47,6 +49,7 @@
       "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
       "author": "Lilpez",
       "port": 7979,
+      "stars": 531,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -62,6 +65,7 @@
       "category": "PPSA38500",
       "checksum": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4",
       "author": "Swordpdf",
+      "stars": 500,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -77,6 +81,7 @@
       "category": "PPSA38500",
       "checksum": "0e11382f54fe54ef715c71aff9113c8cc4cc601d9c8a5240fa45304d3ce5933f",
       "author": "Swordpdf",
+      "stars": 500,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -92,6 +97,7 @@
       "category": "PPSA38500",
       "checksum": "ef8ab11672fcea4b09a0cbfb22f6415a7c56b5f522b68cb0687a2b2609487796",
       "author": "Swordpdf",
+      "stars": 500,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -107,6 +113,7 @@
       "category": "PPSA38500",
       "checksum": "72b5fb404e595b0f25fc13c9524ce17d6279023970b9fc03459914dbaa969aef",
       "author": "Swordpdf",
+      "stars": 500,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -122,6 +129,7 @@
       "category": "PPSA38500",
       "checksum": "2e52a653672dc01b46bdb2a669976b63142bced641b30028666a25a9d1dedcc3",
       "author": "Swordpdf",
+      "stars": 500,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -137,6 +145,7 @@
       "category": "PPSA38500",
       "checksum": "fbe669cff4906a026ff5814d5ba124a5f446883fd61825562731e88d52fbcf2c",
       "author": "Swordpdf",
+      "stars": 500,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -152,6 +161,7 @@
       "category": "PPSA38500",
       "checksum": "55fd65a72a6e407c873abf25aa959ea0ab1a55b5fee3d2bffec972200339dd94",
       "author": "Kuroosh",
+      "stars": 29,
       "icon_key": "5302dc89967e1176372a7d1dec7d16354e926cb020822ac216ddda4038e936c3"
     }
   ]

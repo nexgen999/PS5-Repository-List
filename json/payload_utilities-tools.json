@@ -16,6 +16,7 @@
       "checksum": "0a05fab160a53cc19e7e46e1f365eec55c38ae9f8019159091787b75d7722562",
       "author": "sub0x00001",
       "port": 8090,
+      "stars": 23,
       "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
     },
     {
@@ -32,6 +33,7 @@
       "checksum": "748c0e291546054822608cdbe83668833c55901c1b3808b51b150fe102d131be",
       "author": "sub0x00001",
       "port": 8090,
+      "stars": 23,
       "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
     },
     {
@@ -48,6 +50,7 @@
       "checksum": "98f2fa914cf1b1cc65e15391a3b9df667c49fa405e1e852c2536b8e365d8a797",
       "author": "coru182",
       "port": 8099,
+      "stars": 39,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -64,6 +67,7 @@
       "checksum": "a1de4332d480c52935a1c3c01a8b35049a7134de0b76a656062ef2a18402e19a",
       "author": "coru182",
       "port": 8099,
+      "stars": 39,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -80,6 +84,7 @@
       "checksum": "996982f49f7320b27b19fb7f93aeedebd084ddb54c31e67fedec06b7f65979fb",
       "author": "strongt1me",
       "port": 8090,
+      "stars": 15,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
@@ -96,6 +101,7 @@
       "checksum": "b696f850b31dabd63b3942327a58c0ca65056bda8b3fe74c695e1792f80cb114",
       "author": "xXBneutzerNameXx",
       "port": 9100,
+      "stars": 161,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -111,6 +117,7 @@
       "category": "Utilities & Tools",
       "checksum": "5391b4c829e162a37698155d05a1d86ceb9b2f816b1076c7da40e4848f64388e",
       "author": "PlayKaraoke",
+      "stars": 6,
       "icon_key": "7c13582e4c0aea4b90325f40bb5215ea620d71c6f72b0940432191aafd0c2539"
     },
     {
@@ -126,6 +133,7 @@
       "category": "Utilities & Tools",
       "checksum": "1763401f7d4c5adaeb1e192e21d61e55bcc53b70da6b3cd88d5731c7459503d3",
       "author": "MisterTemaki",
+      "stars": 14,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -141,6 +149,7 @@
       "category": "Utilities & Tools",
       "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
       "author": "zerodayofficial",
+      "stars": 146,
       "icon_key": "dfde01f3d9e5bcdd4588db68fe304252a73693b8839e95fb856580288e24ee46"
     },
     {
@@ -157,6 +166,7 @@
       "checksum": "cc3ed39ee208ab76d0da2b3e99596a7037474f6d7238f98452c23130bdc7f379",
       "author": "X-F1REBALL-X",
       "port": 6767,
+      "stars": 245,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -173,6 +183,7 @@
       "checksum": "cd2c2b3e5b681361a1e195495cefc2f4eed995d961548b9457493daf225dd505",
       "author": "ramalhoboss",
       "port": 9076,
+      "stars": 43,
       "icon_key": "91f952028ff752a170446d70e285200117627d42572836cf7bccdfb388248c06"
     },
     {
@@ -189,6 +200,7 @@
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "author": "xvvulcanvx",
       "port": 9095,
+      "stars": 115,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
     },
     {
@@ -205,6 +217,7 @@
       "checksum": "5c4a9c3146cf7ac14ce0dab35358eb5ab9cd17c647735d9fcd0932913ac2a9d2",
       "author": "X-F1REBALL-X",
       "port": 1000,
+      "stars": 23,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -220,6 +233,7 @@
       "category": "Utilities & Tools",
       "checksum": "e7f3fe65a93496353a5af59bc985a9429adc55ee049c47a8868605a8b9928f4b",
       "author": "bornaradusin",
+      "stars": 2,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
@@ -235,6 +249,7 @@
       "category": "Utilities & Tools",
       "checksum": "c16ddbdf5e84698281a5a18b48be4b1d3d9e153e704bcb6b8eaabe2c27fe95eb",
       "author": "ZiZc3",
+      "stars": 228,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -250,6 +265,7 @@
       "category": "Utilities & Tools",
       "checksum": "f67778c0130c56eaf6aed73f65c45282f719a4e8dfb890e4361b5c3b313299ab",
       "author": "ZiZc3",
+      "stars": 228,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -265,6 +281,7 @@
       "category": "Utilities & Tools",
       "checksum": "520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
       "author": "owendswang",
+      "stars": 28,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
@@ -280,6 +297,7 @@
       "category": "Utilities & Tools",
       "checksum": "337035a591c05ee8ffc41a5c94acec1cc9d6dfba266e78af89e503f1e18936a3",
       "author": "owendswang",
+      "stars": 28,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
@@ -296,6 +314,7 @@
       "checksum": "31c8a3479937e310f758d36d87c937c91ae942921fa4645473b3d228a7d88959",
       "author": "ZiZc3",
       "port": 8080,
+      "stars": 77,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -312,6 +331,7 @@
       "checksum": "16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8",
       "author": "0xZ3n0x",
       "port": 7733,
+      "stars": 58,
       "icon_key": "7a865b9f9db964c2e5c273d89d670b658204ae48f83c55e774dd1628bcac3488"
     },
     {
@@ -328,6 +348,7 @@
       "checksum": "5ced382872a503e43db856076c319113a00a25fdddf747e3e575813c9f565237",
       "author": "manos555555",
       "port": 17382,
+      "stars": 116,
       "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a"
     },
     {
@@ -343,6 +364,7 @@
       "category": "Utilities & Tools",
       "checksum": "f6767fe6cf16284d1cd89cdd439579012bfa1799f0d1adc01b09e1b3b162b1e6",
       "author": "seregonwar",
+      "stars": 4,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
     {
@@ -359,6 +381,7 @@
       "checksum": "39ff6e278440b097ab70e11ab827895460398737c426c22b134c6e39d30a3ecf",
       "author": "cpypwn",
       "port": 8088,
+      "stars": 40,
       "icon_key": "fee722f2087e5b1d3e2f95ca0f478cf7974a5acb70ba9625dcdbca51078f4338"
     },
     {
@@ -375,6 +398,7 @@
       "checksum": "dac62fc2767c57a80993492d84a885ba9afe34e5ec64ba9c398adff679295123",
       "author": "cpypwn",
       "port": 8088,
+      "stars": 40,
       "icon_key": "fee722f2087e5b1d3e2f95ca0f478cf7974a5acb70ba9625dcdbca51078f4338"
     },
     {
@@ -390,6 +414,7 @@
       "category": "Utilities & Tools",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
+      "stars": 26,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {
@@ -405,6 +430,7 @@
       "category": "Utilities & Tools",
       "checksum": "5b1c2c397d7789f8c2e0cf863d1761984af52a77ad2640bbe6a495b24b6445d0",
       "author": "Portablelle",
+      "stars": 1,
       "icon_key": "94cce40324ab910d2cb64601c8710d3d6319639dc2857b1e7851c07c79516afb"
     },
     {
@@ -421,6 +447,7 @@
       "checksum": "127261aef8888d71b008dc0cebf3a1d8179fae77dae9368ac2388218eac7171f",
       "author": "MiladRTX",
       "port": 7231,
+      "stars": 20,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -437,6 +464,7 @@
       "checksum": "440240b15768757dbd2dbe59137fe1cbed35ab3f5c06459609476da803da4656",
       "author": "TheRadziu",
       "port": 8081,
+      "stars": 1,
       "icon_key": "73fe66606cf81433c58c496a81370ced3f1a740ec0d08a5acc415794b782fd3e"
     },
     {
@@ -452,6 +480,7 @@
       "category": "Utilities & Tools",
       "checksum": "a992f2ae64af06c6273d9baecbc3a5881aa1937d58493c5c7af8bac9870c3ca6",
       "author": "freefelt",
+      "stars": 7,
       "icon_key": "5f16fabec1630e17047eece369ae7ec2968ab000ae13ea1150ea2aae00ae352f"
     },
     {
@@ -468,6 +497,7 @@
       "checksum": "e27473f0f5d3a9c544ed075f3f0a0e831377e0ab5e6316dce81ad732a99c04eb",
       "author": "Blaze414",
       "port": 8095,
+      "stars": 44,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
@@ -484,6 +514,7 @@
       "checksum": "90a1ee926eba4277e1ed2827191151872e4d113de0c566614db51d1b4506230c",
       "author": "Blaze414",
       "port": 8095,
+      "stars": 44,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
@@ -500,6 +531,7 @@
       "checksum": "ba4e135e11a2528048b1b5c21c252fed450c59a156203ff765e7bbffb82265ac",
       "author": "Euphoric-Dev",
       "port": 8090,
+      "stars": 29,
       "icon_key": "2a44bff046f3e7ba4dc59fd804bcbfce1e5c88052b0f8a09ef965851a517a49d"
     },
     {
@@ -515,6 +547,7 @@
       "category": "Utilities & Tools",
       "checksum": "4a5f08d13cd7250e5af041bd1e35839ecaf95495d54ff10088ccab59352a06e3",
       "author": "BallerIsLeet",
+      "stars": 21,
       "icon_key": "7e98bf991e1a3a421bb30a9cee9049cea1964effb7a2003dfb1ee7a880ac57cc"
     },
     {
@@ -530,6 +563,7 @@
       "category": "Utilities & Tools",
       "checksum": "7ff24f54d70277babc7ff10d143020be97daaf0b559fd07429fc19f6e99e5536",
       "author": "fluffy-godzilla",
+      "stars": 9,
       "icon_key": "9154fe831f9b0fe2614c9c7af5d8768a04457dd195caf4ed2222b633b4b03483"
     },
     {
@@ -546,6 +580,7 @@
       "checksum": "69cc6df2296c9a1fe5f9099700f362e99ca56c5da38496c0b27ceab2beb4d4d5",
       "author": "ghost1372",
       "port": 7788,
+      "stars": 19,
       "icon_key": "97f3679c86ac9d4a7b5fd93a79a3e6111503386b74ca137caddbc8bf71cbd40a"
     },
     {
@@ -561,6 +596,7 @@
       "category": "Utilities & Tools",
       "checksum": "a703c8cf315f5e522fccca94de46ebfb95b79e4f08ad8f6a1792e97648682369",
       "author": "hebiii994",
+      "stars": 1,
       "icon_key": "c903e6b7c34911a034f352a053cff48d28144f9d023881e02d169d8f631273dc"
     },
     {
@@ -576,6 +612,7 @@
       "category": "Utilities & Tools",
       "checksum": "c5f257ca2bf2f95949d09f95dd6feb3353b2ad37e24c972d09fccc3beb11301c",
       "author": "ItsBlurf",
+      "stars": 153,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -591,6 +628,7 @@
       "category": "Utilities & Tools",
       "checksum": "100a21631a86a1fed456d822bb923012252575adf9cb0ca8e5346ccdacb38da5",
       "author": "ItsBlurf",
+      "stars": 153,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -606,6 +644,7 @@
       "category": "Utilities & Tools",
       "checksum": "fab1ad04daf8346e5952c115f3a08621598d29e222ff80e328a14e73a0f968c8",
       "author": "ItsBlurf",
+      "stars": 153,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -622,6 +661,7 @@
       "checksum": "9feabb53297aed906d7f7583829d9224dca56f42f41b65057150b5970cc13e8e",
       "author": "arwebSE",
       "port": 8096,
+      "stars": 7,
       "icon_key": "be69d8f5788c45c5105b2d1c534b8a2ec86e9fa253d8402c180b1259c8986860"
     },
     {
@@ -638,6 +678,7 @@
       "checksum": "823d0f602b010dd137104f8ccfb08334688b48a8299782c8346dc1ce00620786",
       "author": "Marice",
       "port": 9150,
+      "stars": 5,
       "icon_key": "ce7f9e8a2ca8769cefbde29ccb00b0a62005786fe0338cf05878ea735cf93404"
     },
     {
@@ -654,6 +695,7 @@
       "checksum": "db96cdfcc382fb9d2e1cefa4e725c2739d7c780b82666edd15603fe8bbe3809e",
       "author": "Marice",
       "port": 9150,
+      "stars": 5,
       "icon_key": "ce7f9e8a2ca8769cefbde29ccb00b0a62005786fe0338cf05878ea735cf93404"
     },
     {
@@ -669,6 +711,7 @@
       "category": "Utilities & Tools",
       "checksum": "26419aa77b22c177b42032fb0af2c139823c4918ae046395e5a7eb50ee4ac0c6",
       "author": "stupiditytries",
+      "stars": 24,
       "icon_key": "0c6b71dfe8d77d3a15e87abce46b0c365f48ce91aaec0655026a15ff6a2e09a9"
     },
     {
@@ -685,6 +728,7 @@
       "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
       "author": "eladharels",
       "port": 8060,
+      "stars": 158,
       "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
     },
     {
@@ -700,6 +744,7 @@
       "category": "Utilities & Tools",
       "checksum": "5b8c58b48646839e81238874274bd2e0c3017494caddcb5482b9c83fa8bdc910",
       "author": "deepkicks",
+      "stars": 8,
       "icon_key": "5d963100e6158c8d94354dd839ccb78d64b4bad6784daaf657d653c4c3296ab0"
     },
     {
@@ -716,6 +761,7 @@
       "checksum": "f5289ed268a0549d593ffcdca41ce86312ccaf76995ceea3dd48b076a6c8fc0b",
       "author": "griches",
       "port": 9113,
+      "stars": 7,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -732,6 +778,7 @@
       "checksum": "bf03efc7048cc8c7b7121fca4c185e0bbf4f3e8c760cfe701116368d63062473",
       "author": "X-F1REBALL-X",
       "port": 8096,
+      "stars": 3,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -748,6 +795,7 @@
       "checksum": "358a3b75c1c74b813a5eae3ceef9000c9913321a0f88261d969dd89f5373a1c1",
       "author": "elmonomalvad0",
       "port": 8095,
+      "stars": 30,
       "icon_key": "f34ab389575f313b7bc2677059fc713e08390c074747cc142bc79b7ab91eb6a8"
     },
     {
@@ -763,6 +811,7 @@
       "category": "Utilities & Tools",
       "checksum": "df5cdecd64d458e9b507afd2307b8652b8543197f60a861fb7ed684488c1b8e8",
       "author": "pedro9261",
+      "stars": 2,
       "icon_key": "c117f8524293d3109171b583deaabbc13416636b0461f276c1258d978175a90e"
     },
     {
@@ -779,6 +828,7 @@
       "checksum": "54f0e98c3903086dc11c52609be7da1cf7024527aeaaf2162de49ec77049232f",
       "author": "GronedWaffel",
       "port": 8780,
+      "stars": 21,
       "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790"
     },
     {
@@ -795,6 +845,7 @@
       "checksum": "78e0455221d556388bef402cc4f8c34288187ee0a186251eacd07ff709f1872f",
       "author": "GronedWaffel",
       "port": 8780,
+      "stars": 21,
       "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790"
     },
     {
@@ -810,6 +861,7 @@
       "category": "Utilities & Tools",
       "checksum": "99f14fd628d0be27e981cc45781ef067c6ae8e640706e4c2cc273edf87de01fb",
       "author": "felipemelchior",
+      "stars": 6,
       "icon_key": "b31cc25b2ec0e253dfef6b834716c75e8970aa2dd46bee3082677ef86ff2e2c0"
     },
     {
@@ -825,6 +877,7 @@
       "category": "Utilities & Tools",
       "checksum": "af438dbd138d34ea452db94057d6594b61eafb0692a1bc95d029adfbdc9a61fa",
       "author": "menfis911",
+      "stars": 5,
       "icon_key": "b5fc04c9cdf317e7449b03891bcfae73437e00547d891fba29b242277bd13b14"
     },
     {
@@ -841,6 +894,7 @@
       "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
       "author": "diegobarbosaa",
       "port": 8095,
+      "stars": 93,
       "icon_key": "75c489a700e293a345d48d7f28e6efa4d2feac5438d153a8a2677a97abad94d1"
     },
     {
@@ -857,6 +911,7 @@
       "checksum": "802d53a201545ea84a86c1a3bc2f9b84446a1d245ea11108b912116ffbc1a8a6",
       "author": "owendswang",
       "port": 6800,
+      "stars": 5,
       "icon_key": "ebd636c430a6f3be958869cc9374e61957620e605f258b0193b4ce89871a0e6f"
     },
     {
@@ -872,6 +927,7 @@
       "category": "Utilities & Tools",
       "checksum": "c85a14c7305ab696fccc4e09ce8e8aca92d3f213bc8bebf9eadee16a70f37319",
       "author": "c0w-ar",
+      "stars": 46,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -887,6 +943,7 @@
       "category": "Utilities & Tools",
       "checksum": "9edce448b42906d6943650f6d223a714f1af3220e20a1b0aac28e2832b82db90",
       "author": "c0w-ar",
+      "stars": 46,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -902,6 +959,7 @@
       "category": "Utilities & Tools",
       "checksum": "3980798f45e03332cbf4db01964c183b459f7c836b65757b7a30eec1b642c1ea",
       "author": "c0w-ar",
+      "stars": 46,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -917,6 +975,7 @@
       "category": "Utilities & Tools",
       "checksum": "92047accc186e47af0c9d685d86ec3ec080c37a2cfccddf5e43c20ebd8c1e0bf",
       "author": "c0w-ar",
+      "stars": 46,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -932,6 +991,7 @@
       "category": "Utilities & Tools",
       "checksum": "9ee1958ec24e4a927992fea9ee202f5a173756091bd3abc02ebf4d2d686211a4",
       "author": "FGGstore",
+      "stars": 18,
       "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
     },
     {
@@ -947,6 +1007,7 @@
       "category": "Utilities & Tools",
       "checksum": "55195ccb02fbdbfa002e9188b0eff72d7d2e6de6c7a1c91666f88c6c9ff0d6c0",
       "author": "FGGstore",
+      "stars": 15,
       "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
     },
     {
@@ -962,6 +1023,7 @@
       "category": "Utilities & Tools",
       "checksum": "e8c8e57bbda31b5d16d131797aac6f83b555cae8d439b1f475c952f3d9554eff",
       "author": "FGGstore",
+      "stars": 2,
       "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
     },
     {
@@ -977,6 +1039,7 @@
       "category": "Utilities & Tools",
       "checksum": "b6fdfe6d714298dc49a936ac731493ffc80dabd467da5e0ce595db7ea75f39a1",
       "author": "ps5-payload-dev",
+      "stars": 7,
       "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
     {
@@ -992,6 +1055,7 @@
       "category": "Utilities & Tools",
       "checksum": "5f53da68491229b52e18f84017975be3753487fee6e0f22c55d8e7a11fafed02",
       "author": "ps5-payload-dev",
+      "stars": 2,
       "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
     {
@@ -1007,6 +1071,7 @@
       "category": "Utilities & Tools",
       "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
       "author": "kerrdec97",
+      "stars": 40,
       "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
     },
     {
@@ -1022,6 +1087,7 @@
       "category": "Utilities & Tools",
       "checksum": "e3392379d5bc6ca4e44cb0d2a1d8921083b2c3ea480725f68378831874542d8d",
       "author": "MounirHero",
+      "stars": 53,
       "icon_key": "95a5f7f86a5bf06b0c5b77a2518c4adb3cac08eb315cd436eaa3b89a58c9de07"
     },
     {
@@ -1037,6 +1103,7 @@
       "category": "Utilities & Tools",
       "checksum": "40b9955273982cd563e1b16bd428ea6a9c399e7d4bc55b220fe223948572cdad",
       "author": "KINGDKAK",
+      "stars": 23,
       "icon_key": "b88ac90a62b3933120b5b02b02879bc695cd8f2b750c478754dac80ddd483e6a"
     },
     {
@@ -1052,6 +1119,7 @@
       "category": "Utilities & Tools",
       "checksum": "0d028deb145d6fc9a5b55d43a45e072919178fbb261c66cd914ebcfb0b3b05c0",
       "author": "ItsBlurf",
+      "stars": 36,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -1068,6 +1136,7 @@
       "checksum": "375cf619ea6f6c594ea2b79ecbb98704723522d07e51c877687876d5fe589afb",
       "author": "StonedModder",
       "port": 9878,
+      "stars": 10,
       "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
@@ -1084,6 +1153,7 @@
       "checksum": "a550e1494b0f8be3b244f8820ee8d899442d33a936f9ded6203a0318c7afdba8",
       "author": "StonedModder",
       "port": 9877,
+      "stars": 8,
       "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
@@ -1099,6 +1169,7 @@
       "category": "Utilities & Tools",
       "checksum": "a06cf9ace6e13f3c0241a709c6a8d23969d74e6559ec2a2290298f480f62da79",
       "author": "MasterPS0",
+      "stars": 12,
       "icon_key": "561dc83baae7cf8e9b38f4b95204c4d3fec846c4a6089b98bd73a97223b68e96"
     },
     {
@@ -1114,6 +1185,7 @@
       "category": "Utilities & Tools",
       "checksum": "42ed7983619a31f74a6ac74cc943b80899366ceaf07fed77a46384b9b0f51c48",
       "author": "MasterPS0",
+      "stars": 12,
       "icon_key": "561dc83baae7cf8e9b38f4b95204c4d3fec846c4a6089b98bd73a97223b68e96"
     },
     {
@@ -1129,6 +1201,7 @@
       "category": "Utilities & Tools",
       "checksum": "3614f68981adc13a231d3655bf3892725bc25aa372d67a0037698253753b7cbe",
       "author": "MasterPS0",
+      "stars": 12,
       "icon_key": "561dc83baae7cf8e9b38f4b95204c4d3fec846c4a6089b98bd73a97223b68e96"
     },
     {
@@ -1144,6 +1217,7 @@
       "category": "Utilities & Tools",
       "checksum": "1a36a01c92cd73fc89645ce73e3f33c71979b5b677c92b6f4c26d269e3f9a2c1",
       "author": "MasterPS0",
+      "stars": 12,
       "icon_key": "561dc83baae7cf8e9b38f4b95204c4d3fec846c4a6089b98bd73a97223b68e96"
     },
     {
@@ -1159,6 +1233,7 @@
       "category": "Utilities & Tools",
       "checksum": "2ef04b0bc8fc1932b29da1a53336c40ed0a3f6a945a0746bef2e5dde52149701",
       "author": "bizkut",
+      "stars": 33,
       "icon_key": "9cddded3c65e72d54a6413cbc2add1afa01bfee93a1e9ae974eb833bc1900819"
     },
     {
@@ -1174,6 +1249,7 @@
       "category": "Utilities & Tools",
       "checksum": "b18a866bac9deff45b921b7d3ea6143d541117b56c666d817ecdc81961829139",
       "author": "hgr9519",
+      "stars": 8,
       "icon_key": "1c32efcec4cbd7b54773eed6f18b6083836c4fd9b88aea87e960cae34aa1bd08"
     },
     {
@@ -1190,6 +1266,7 @@
       "checksum": "297824ceaf6ea53fde57550adf9b5c2fc44c63ef60e8196ab92d351d1615d9cb",
       "author": "NikoBellikJR31",
       "port": 8089,
+      "stars": 3,
       "icon_key": "eb0f4170fab7ba662a9737de980407d5f208497d5b77209a9032cfead5de1ed5"
     },
     {
@@ -1205,6 +1282,7 @@
       "category": "Utilities & Tools",
       "checksum": "3561120f85e0ec32de5de15cdd61a1fe8d5146eb4c6aa99ee88209914a2774b1",
       "author": "StonedModder",
+      "stars": 20,
       "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     }
   ]

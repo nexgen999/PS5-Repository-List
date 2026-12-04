@@ -16,6 +16,7 @@
  * Category: mirror category when listed there, otherwise mapped from repos-config category.
  * Checksum: GitHub asset digest (sha256); else downloaded + hashed, cached via previous payload_all.json.
  * Port: main port the payload listens on, from json/repo-ports.json (curated from the READMEs).
+ * Stars: GitHub stars of the repository (from repos-database.json), for sorting.
  */
 
 const fs = require('fs');
@@ -184,6 +185,7 @@ async function main() {
         checksum,
         author: repo.owner,
         ...(ports[repoKey(repo.htmlUrl)] ? { port: ports[repoKey(repo.htmlUrl)].port } : {}),
+        ...(Number.isInteger(repo.stars) ? { stars: repo.stars } : {}),
         icon_key: iconKey
       });
     }
