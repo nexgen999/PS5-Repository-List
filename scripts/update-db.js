@@ -250,6 +250,7 @@ function toLatestRelease(releasesData) {
       downloadCount: asset.download_count,
       downloadUrl: asset.browser_download_url,
       contentType: asset.content_type,
+      digest: asset.digest || null,
       updatedAt: asset.updated_at
     }))
   };
