@@ -3,6 +3,23 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "onionhen",
+      "name": "onionHEN",
+      "filename": "OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf",
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf",
+      "description": "Yet another HEN enabler for jailbroken PS5",
+      "last_update": "2026-12-04",
+      "version": "nightly-2026-12-05",
+      "category": "System & Jailbreak",
+      "checksum": "ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b",
+      "author": "aydencharles",
+      "port": 12800,
+      "stars": 671,
+      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+    },
+    {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
       "filename": "PS5_Cooling_System_Center_v2.5.3.elf",
@@ -16,25 +33,8 @@
       "checksum": "c361a8a5f618da2d9954ab649dc961d89fdae175806f3f30f770526161e35295",
       "author": "strongt1me",
       "port": 8086,
-      "stars": 24,
+      "stars": 25,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "onionhen",
-      "name": "onionHEN",
-      "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
-      "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
-      "description": "Yet another HEN enabler for jailbroken PS5",
-      "last_update": "2026-12-03",
-      "version": "v1.0.0-beta2",
-      "category": "System & Jailbreak",
-      "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
-      "author": "aydencharles",
-      "port": 12800,
-      "stars": 668,
-      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
       "id": "ps5-payload-manager",
@@ -49,7 +49,7 @@
       "category": "System & Jailbreak",
       "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
       "author": "itsPLK",
-      "stars": 947,
+      "stars": 948,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -82,7 +82,7 @@
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
       "author": "notmaj0r",
       "port": 7070,
-      "stars": 408,
+      "stars": 409,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
@@ -215,7 +215,7 @@
       "category": "System & Jailbreak",
       "checksum": "a7e5c9e300f88f2730437d2e77e0adfda9c6f8bfd259a3c7643b140ebe2204bd",
       "author": "Soonniicc",
-      "stars": 10,
+      "stars": 11,
       "icon_key": "e24bee50a1961c099fbda75e0dcacf737dd16ba918b2c9d5d2826101a7b59fa7"
     },
     {
@@ -231,7 +231,7 @@
       "category": "System & Jailbreak",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1066,
+      "stars": 1067,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -279,7 +279,7 @@
       "category": "System & Jailbreak",
       "checksum": "2b699d411079a21dba7c39a02993fc0fb21e52f434103e884a0c892fafe56b75",
       "author": "drakmor",
-      "stars": 246,
+      "stars": 247,
       "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },
     {
@@ -295,7 +295,7 @@
       "category": "System & Jailbreak",
       "checksum": "f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
       "author": "EchoStretch",
-      "stars": 413,
+      "stars": 414,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"
     }
   ]
