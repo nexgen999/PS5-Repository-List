@@ -65,6 +65,22 @@
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
+      "id": "ps5-fpsunlocker-gta6",
+      "name": "ps5-fpsunlocker-gta6",
+      "filename": "ViceTuner_v2.0.0.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.0.0/ViceTuner_v2.0.0.elf",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
+      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.0.0/ViceTuner_v2.0.0.elf",
+      "description": "ViceTuner - Unlock FPS/FrameGen and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
+      "last_update": "2026-12-04",
+      "version": "v2.0.0",
+      "category": "PPSA38500",
+      "checksum": "a1053262b03730a0854be070f61cda08379a4201955bb2c2e248714b1ccfaba5",
+      "author": "HSgod",
+      "port": 6160,
+      "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "filename": "ps5upload-13.1.2.elf",
@@ -141,6 +157,7 @@
       "category": "PPSA38500",
       "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
       "author": "Lilpez",
+      "port": 7979,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
