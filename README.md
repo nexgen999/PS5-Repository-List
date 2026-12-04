@@ -13,6 +13,7 @@ Ce dépôt est un fork de [nexgen999/PS5-Repository-List](https://github.com/nex
 * **Catalogues de payloads pour [PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager)** : chaque `.elf` de la dernière release de chaque dépôt listé, dans `json/payload_all.json` et un fichier par catégorie (`json/payload_<catégorie>.json`).
 * **Checksums et icônes** : SHA-256 issu du digest GitHub ; icônes originales de [ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror), sinon l'avatar GitHub du propriétaire (`json/payload_icons.json`).
 * **Ports** : champ `port` (port d'écoute principal du payload sur la PS5), relevé dans les README et maintenu dans `json/repo-ports.json`.
+* **Firmware** : champs `fw_min` / `fw_max` (firmware PS5 pris en charge, majeur*100+mineur, 10.40 -> 1040), uniquement quand l'auteur indique une plage ; maintenus avec la source de chaque indication dans `json/payload-firmware.json`.
 * **Fenêtre Options** : nouvelle section *PS5 Payload Manager* avec toutes les URL des catalogues et des boutons de copie.
 * **Anglais** : l'anglais est la langue par défaut de l'interface, la fenêtre Options est traduite, README et workflow en anglais.
 * **Synchronisation automatique avec l'upstream** : le workflow horaire fusionne les nouveaux commits du dépôt original avant de mettre à jour les données.

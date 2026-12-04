@@ -1,0 +1,338 @@
+{
+  "12-xx-linux-loader": {
+    "fw_min": "12.00",
+    "fw_max": "12.70",
+    "evidence": "README: firmware 12.00, 12.02, 12.20, 12.40, 12.60, 12.70 confirmed; \"If your console is on a firmware outside 12.xx, this build refuses it by design\" (PS5 Phat/Slim)",
+    "url": "https://github.com/Wigglez-sudo/12.xx-linux-loader#readme"
+  },
+  "12-xx-linux-loader-pro-beta-linux-loader-pro-aio": {
+    "fw_min": "12.00",
+    "fw_max": "12.70",
+    "evidence": "README: PS5 Pro only; 12.00, 12.02, 12.20, 12.40, 12.60, 12.70 confirmed working; the AIO picks the table itself",
+    "url": "https://github.com/Wigglez-sudo/12.xx-linux-loader-pro-beta#readme"
+  },
+  "12-xx-linux-loader-pro-beta-ps5-linux-loader-1200-pro": {
+    "fw_min": "12.00",
+    "fw_max": "12.00",
+    "evidence": "README: single-firmware build \"Locked to 12.00\" (PS5 Pro only)",
+    "url": "https://github.com/Wigglez-sudo/12.xx-linux-loader-pro-beta#readme"
+  },
+  "12-xx-linux-loader-pro-beta-ps5-linux-loader-1202-pro": {
+    "fw_min": "12.02",
+    "fw_max": "12.02",
+    "evidence": "README: single-firmware build \"Locked to 12.02\" (PS5 Pro only)",
+    "url": "https://github.com/Wigglez-sudo/12.xx-linux-loader-pro-beta#readme"
+  },
+  "12-xx-linux-loader-pro-beta-ps5-linux-loader-1220-pro": {
+    "fw_min": "12.20",
+    "fw_max": "12.20",
+    "evidence": "README: single-firmware build \"Locked to 12.20\" (PS5 Pro only)",
+    "url": "https://github.com/Wigglez-sudo/12.xx-linux-loader-pro-beta#readme"
+  },
+  "12-xx-linux-loader-pro-beta-ps5-linux-loader-1240-pro": {
+    "fw_min": "12.40",
+    "fw_max": "12.40",
+    "evidence": "README: single-firmware build \"Locked to 12.40\" (PS5 Pro only)",
+    "url": "https://github.com/Wigglez-sudo/12.xx-linux-loader-pro-beta#readme"
+  },
+  "12-xx-linux-loader-pro-beta-ps5-linux-loader-1260-pro": {
+    "fw_min": "12.60",
+    "fw_max": "12.60",
+    "evidence": "README: single-firmware build \"Locked to 12.60\" (PS5 Pro only)",
+    "url": "https://github.com/Wigglez-sudo/12.xx-linux-loader-pro-beta#readme"
+  },
+  "12-xx-linux-loader-pro-beta-ps5-linux-loader-1270-pro": {
+    "fw_min": "12.70",
+    "fw_max": "12.70",
+    "evidence": "README: single-firmware build \"Locked to 12.70\" (PS5 Pro only)",
+    "url": "https://github.com/Wigglez-sudo/12.xx-linux-loader-pro-beta#readme"
+  },
+  "backpork": {
+    "fw_max": "12.00",
+    "evidence": "Release 0.1: \"Rebuilt with the latest SDK to support up to FW 12.0.\" README patch sets make 10.01 libraries work on 7.61; lower firmwares untested",
+    "url": "https://github.com/BestPig/BackPork/releases/tag/0.1"
+  },
+  "echostretch-kstuff-lite": {
+    "fw_min": "1.00",
+    "fw_max": "13.60",
+    "evidence": "Release v1.11: \"Kstuff Lite 1.11 Beta Supports Firmware 1.00-13.60\" (v1.10 was 3.00-12.70)",
+    "url": "https://github.com/EchoStretch/kstuff-lite/releases/tag/v1.11"
+  },
+  "etahen-13-60": {
+    "fw_min": "13.60",
+    "fw_max": "13.60",
+    "evidence": "README: unofficial etaHEN 2.5B Unified with kstuff-lite aaf921e; fixes the PS4 launch-context issue \"on retail PS5 firmware 13.60\"; \"Firmware: 13.60\"",
+    "url": "https://github.com/mushidani/etaHEN-13.60#readme"
+  },
+  "gwen-replay-ps5": {
+    "fw_min": "7.01",
+    "fw_max": "13.60",
+    "evidence": "README: one ELF for exactly 7.01, 10.01, 13.20 Pro and 13.60; \"Other firmware is rejected\" (NOT a continuous range, see tested)",
+    "url": "https://github.com/1010b3rika/GWEN-RePLAY-PS5#supported-firmware"
+  },
+  "hyperhen": {
+    "fw_min": "1.00",
+    "fw_max": "13.60",
+    "evidence": "README: \"67 exact firmware profiles\" from 1.00 to 13.60; \"HyperCore remains unavailable below 3.00\"; restricted kstuff-lite route for 13.40/13.42; author: extra profiles are \"compatibility data, not proof of runtime\"; console-log validation on 5.00",
+    "url": "https://github.com/Michele-M-Media/HYPERHEN#readme"
+  },
+  "kstuff": {
+    "fw_min": "3.00",
+    "fw_max": "10.01",
+    "evidence": "Release v1.6.7: \"Kstuff 3.00-10.01\"; v1.6.6: \"Full support is now available for firmware 3.00 through 10.01\"",
+    "url": "https://github.com/EchoStretch/kstuff/releases/tag/v1.6.7"
+  },
+  "kstuff-lite": {
+    "fw_max": "12.70",
+    "evidence": "Release 1.2-dr-test2 (catalog version): \"Firmware up to 12.70 is supported.\" Lower bound not stated for 1.2 (1.1-dr said 3.00-10.01)",
+    "url": "https://github.com/drakmor/kstuff-lite/releases/tag/1.2-dr-test2"
+  },
+  "kylin-core-release": {
+    "fw_min": "4.03",
+    "fw_max": "13.60",
+    "evidence": "README: \"Jailbroken consoles on 4.0.3 through 13.60\"",
+    "url": "https://github.com/aydencharles/kylin-core-release#readme"
+  },
+  "nanodns-nanodns": {
+    "fw_min": "1.00",
+    "fw_max": "13.60",
+    "evidence": "Release notes: \"FW PS5 1.00-13.60, PS4 1.00-14.02\"",
+    "url": "https://github.com/drakmor/nanoDNS/releases"
+  },
+  "nanodns-nanodns-ps4": {
+    "fw_min": "1.00",
+    "fw_max": "13.60",
+    "evidence": "Release notes: \"FW PS5 1.00-13.60, PS4 1.00-14.02\"",
+    "url": "https://github.com/drakmor/nanoDNS/releases"
+  },
+  "neoenabler": {
+    "fw_min": "4.00",
+    "fw_max": "13.60",
+    "evidence": "README: \"PS4 Pro Mode + High Resolution + 120 HZ + CPU/GPU Clock Boost = FW 4.00 to 13.60\"; 8 GiB mode only on 9.00, 10.01, 12.02 (exp), 12.20, 12.70, 13.00 (exp), 13.20, 13.60; tested 13.20/13.60",
+    "url": "https://github.com/gasb07/NeoEnabler#readme"
+  },
+  "noupdate": {
+    "fw_min": "6.00",
+    "fw_max": "13.60",
+    "evidence": "README: \"Targeted firmware range: PS5 6.xx - 13.60. Currently tested and verified on: PS5 firmware 10.01\"",
+    "url": "https://github.com/zerodayofficial/NoUpdate#firmware-compatibility"
+  },
+  "omnipad-ps5": {
+    "fw_min": "7.00",
+    "fw_max": "13.60",
+    "evidence": "README: \"FW 7.00 - 13.60\"; verified in gameplay on 13.60",
+    "url": "https://github.com/diegobarbosaa/OmniPad-PS5#readme"
+  },
+  "onionhen": {
+    "fw_max": "13.60",
+    "evidence": "Release v0.9.0: \"Adds support for 13.0-13.6 and some 5.50 consoles\"; v1.0 adds the 4.03 OTA home screen; since v1.0 kstuff is NOT bundled (\"Load your own kstuff first\"). Lower bound not stated in the notes read",
+    "url": "https://github.com/aydencharles/onionHEN/releases"
+  },
+  "playbridge": {
+    "fw_min": "13.60",
+    "fw_max": "13.60",
+    "evidence": "README: \"13.60 only\"; the payload checks firmware value 0x13600007, other firmware is refused",
+    "url": "https://github.com/ramalhoboss/PlayBridge#readme"
+  },
+  "plinux5-ng-plinux5-ng": {
+    "fw_min": "13.20",
+    "fw_max": "13.20",
+    "evidence": "README: goal is 8.xx through 13.60 but \"currently only 13.20 is supported\"",
+    "url": "https://github.com/pLabs5/pLinux5-NG#readme"
+  },
+  "plinux5-ng-plinux5-ng-offsets": {
+    "fw_min": "13.20",
+    "fw_max": "13.20",
+    "evidence": "README: goal is 8.xx through 13.60 but \"currently only 13.20 is supported\"",
+    "url": "https://github.com/pLabs5/pLinux5-NG#readme"
+  },
+  "ps5-app-dumper": {
+    "fw_max": "13.60",
+    "evidence": "Release notes: \"Added Support UpTo 13.60\"; web interface tested on 5.10 and 12.00",
+    "url": "https://github.com/EchoStretch/ps5-app-dumper/releases"
+  },
+  "ps5-cleanup": {
+    "fw_min": "4.03",
+    "fw_max": "13.60",
+    "evidence": "README: per user feedback runs on firmware 4.03 to 13.60; tested by the author on 12.00; 5.50, 7.61 and 9.00 have only negative or missing reports",
+    "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup#compatibility"
+  },
+  "ps5-cooling-system-center-pro": {
+    "fw_min": "1.00",
+    "fw_max": "14.22",
+    "evidence": "README: \"FW 1.00 to 14.22 supported\" (built with SDK v0.50); tested on 12.00, user reports for 4.xx-10.xx and 13.60",
+    "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro#readme"
+  },
+  "ps5-date-time-sync": {
+    "fw_max": "13.60",
+    "evidence": "README: built with an SDK package \"containing firmware definitions through PS5 firmware 13.60\"; runtime compatibility not guaranteed",
+    "url": "https://github.com/kerrdec97/ps5-date-time-sync#readme"
+  },
+  "ps5-ezremote-client": {
+    "fw_max": "14.22",
+    "evidence": "Release notes: \"Rebuilt with latest SDK to add support for 14.20 and 14.22\"; lower bound not stated",
+    "url": "https://github.com/cy33hc/ps5-ezremote-client/releases"
+  },
+  "ps5-new-overlay-overlay-payload": {
+    "fw_min": "1.00",
+    "evidence": "README: \"jailbroken PlayStation 5 (FW 1.xx - 10.xx+, kstuff active)\"",
+    "url": "https://github.com/smoxa/ps5-new-overlay#readme"
+  },
+  "ps5-new-overlay-ps5-overlay-kus-v1-0-19": {
+    "fw_min": "1.00",
+    "evidence": "README: \"jailbroken PlayStation 5 (FW 1.xx - 10.xx+, kstuff active)\"",
+    "url": "https://github.com/smoxa/ps5-new-overlay#readme"
+  },
+  "ps5-patchdl": {
+    "fw_min": "1.00",
+    "fw_max": "13.60",
+    "evidence": "README: \"PatchDL should run on firmware 1.00 to 13.60; I've tested it on 11.60 and 13.60.\"",
+    "url": "https://github.com/knutwurst/ps5-patchdl#readme"
+  },
+  "ps5-self-decrypter-ps5-self-decrypter-full-system": {
+    "fw_min": "3.00",
+    "fw_max": "10.01",
+    "evidence": "Release notes: \"Supports 3.00-10.01\" (latest adds 9.05)",
+    "url": "https://github.com/idlesauce/PS5-SELF-Decrypter/releases"
+  },
+  "ps5-self-decrypter-ps5-self-decrypter-game": {
+    "fw_min": "3.00",
+    "fw_max": "10.01",
+    "evidence": "Release notes: \"Supports 3.00-10.01\" (latest adds 9.05)",
+    "url": "https://github.com/idlesauce/PS5-SELF-Decrypter/releases"
+  },
+  "ps5-self-decrypter-ps5-self-decrypter-shellcore": {
+    "fw_min": "3.00",
+    "fw_max": "10.01",
+    "evidence": "Release notes: \"Supports 3.00-10.01\" (latest adds 9.05)",
+    "url": "https://github.com/idlesauce/PS5-SELF-Decrypter/releases"
+  },
+  "ps5-self-decrypter-ps5-self-decrypter-system-common-lib": {
+    "fw_min": "3.00",
+    "fw_max": "10.01",
+    "evidence": "Release notes: \"Supports 3.00-10.01\" (latest adds 9.05)",
+    "url": "https://github.com/idlesauce/PS5-SELF-Decrypter/releases"
+  },
+  "ps5-self-pager-ps5-self-pager-full-system": {
+    "fw_min": "1.00",
+    "fw_max": "13.40",
+    "evidence": "README: \"Supports PS5 firmware 1.00-13.40\"",
+    "url": "https://github.com/idlesauce/ps5-self-pager#readme"
+  },
+  "ps5-self-pager-ps5-self-pager-game": {
+    "fw_min": "1.00",
+    "fw_max": "13.40",
+    "evidence": "README: \"Supports PS5 firmware 1.00-13.40\"",
+    "url": "https://github.com/idlesauce/ps5-self-pager#readme"
+  },
+  "ps5-self-pager-ps5-self-pager-shellcore": {
+    "fw_min": "1.00",
+    "fw_max": "13.40",
+    "evidence": "README: \"Supports PS5 firmware 1.00-13.40\"",
+    "url": "https://github.com/idlesauce/ps5-self-pager#readme"
+  },
+  "ps5-self-pager-ps5-self-pager-system-common-lib": {
+    "fw_min": "1.00",
+    "fw_max": "13.40",
+    "evidence": "README: \"Supports PS5 firmware 1.00-13.40\"",
+    "url": "https://github.com/idlesauce/ps5-self-pager#readme"
+  },
+  "ps5-signal-ps5-signal": {
+    "fw_min": "9.00",
+    "evidence": "README: \"Firmware 9.00 or newer\"; tested on one 13.60 PS5 Pro",
+    "url": "https://github.com/Marice/ps5-signal#readme"
+  },
+  "ps5-signal-ps5-signal-dev": {
+    "fw_min": "9.00",
+    "evidence": "README: \"Firmware 9.00 or newer\"; tested on one 13.60 PS5 Pro",
+    "url": "https://github.com/Marice/ps5-signal#readme"
+  },
+  "ps5-stream8": {
+    "fw_min": "13.60",
+    "fw_max": "13.60",
+    "evidence": "README: \"firmware-specific offsets and is for firmware 13.60 only. Do not inject it on another firmware.\"",
+    "url": "https://github.com/lescanotomas/ps5-stream8#readme"
+  },
+  "ps5-tabshifter": {
+    "fw_min": "5.00",
+    "fw_max": "13.60",
+    "evidence": "README title: \"PS5 TabShifter (Universal FW 5.00 - 13.60)\"",
+    "url": "https://github.com/xvvulcanvx/PS5-TabShifter#readme"
+  },
+  "ps5-theme-ps5-theme": {
+    "fw_max": "13.60",
+    "evidence": "README: \"firmware 13.60 and below\"; tested on 13.42 with etaHEN 2.5B unified",
+    "url": "https://github.com/Blaze414/ps5-theme#firmware-support-and-known-limits"
+  },
+  "ps5-theme-ps5-theme-stop": {
+    "fw_max": "13.60",
+    "evidence": "README: \"firmware 13.60 and below\"; tested on 13.42 with etaHEN 2.5B unified",
+    "url": "https://github.com/Blaze414/ps5-theme#firmware-support-and-known-limits"
+  },
+  "ps5-usb-formatierer": {
+    "fw_min": "1.00",
+    "fw_max": "14.22",
+    "evidence": "README: \"firmware 1.00 to 14.22 thanks to PS5 Payload SDK 0.50, tested with 12.00\"",
+    "url": "https://github.com/strongt1me/ps5-usb-formatierer#readme"
+  },
+  "ps5-web-browser-fullscreen-web-browser-fullscreen-v0-1b": {
+    "fw_min": "4.03",
+    "fw_max": "13.60",
+    "evidence": "Release notes: tested on 4.03, 12.20 and 13.60; fixed offsets contributed for 6.50, 7.00, 7.61, 10.01, 10.20, 11.20, 12.02, 13.00 and others; ShellUI crashes after restoring on 11.60",
+    "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases"
+  },
+  "ps5-web-browser-fullscreen-web-browser-restore-v0-1b": {
+    "fw_min": "4.03",
+    "fw_max": "13.60",
+    "evidence": "Release notes: tested on 4.03, 12.20 and 13.60; fixed offsets contributed for 6.50, 7.00, 7.61, 10.01, 10.20, 11.20, 12.02, 13.00 and others; ShellUI crashes after restoring on 11.60",
+    "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases"
+  },
+  "ps5-webkit-autoloader": {
+    "fw_min": "3.00",
+    "fw_max": "13.60",
+    "evidence": "README: \"Supports firmwares 3.00-13.60\" (Wobkot userland + Relapse/Poops kernel exploit)",
+    "url": "https://github.com/itsPLK/ps5-webkit-autoloader#readme"
+  },
+  "ps5debug-ng": {
+    "fw_min": "3.00",
+    "fw_max": "13.60",
+    "evidence": "README table \"Supported firmwares\": 3.xx through 13.xx (3.00 ... 13.60), all \"Fully Verified\"; unsupported firmware is skipped with a klog message",
+    "url": "https://github.com/Pharaoh2k/ps5debug-NG#supported-firmwares"
+  },
+  "ps5shopappkg": {
+    "fw_min": "1.00",
+    "fw_max": "13.60",
+    "evidence": "README: \"FW 1.00 - 13.60\", \"PS5 max firmware: 13.60\"",
+    "url": "https://github.com/ps5xploit/ps5shopappkg#readme"
+  },
+  "ps5upload": {
+    "fw_min": "1.00",
+    "fw_max": "14.10",
+    "evidence": "README: \"PS5 firmware: 1.00 through 14.10 on every model... Tested on 5.10, 9.60 and 13.60 (14.00 and 14.10 are new in SDK v0.45 and not tested yet). In practice the limit is your jailbreak's ELF loader\"",
+    "url": "https://github.com/phantomptr/ps5upload#readme"
+  },
+  "tachen-tachen-compatibilityuntested": {
+    "fw_min": "1.00",
+    "fw_max": "13.60",
+    "evidence": "README: compatibility ELF has 67 exact firmware profiles from 1.00 to 13.60 incl. 11.40; the 53 added profiles are untested on hardware, below 11.00 is \"theoretical compatibility\". No 14.00+ profile",
+    "url": "https://github.com/GronedWaffel/TacHen#firmware-and-beta-status"
+  },
+  "tachen-tachen11-00-13-60": {
+    "fw_min": "11.00",
+    "fw_max": "13.60",
+    "evidence": "README: original Beta 1 ELF targets 14 profiles on 11.00-13.60, excluding 11.40",
+    "url": "https://github.com/GronedWaffel/TacHen#firmware-and-beta-status"
+  },
+  "wk-store-wk-store-restore-v1-2-4": {
+    "fw_min": "6.00",
+    "fw_max": "13.60",
+    "evidence": "README chains: Wobkot offsets for listed versions 6.00-13.60, Relapse 7.00 to 13.60",
+    "url": "https://github.com/X-F1REBALL-X/wk-store#readme"
+  },
+  "wk-store-wk-store-v1-2-4": {
+    "fw_min": "6.00",
+    "fw_max": "13.60",
+    "evidence": "README chains: Wobkot offsets for listed versions 6.00-13.60, Relapse 7.00 to 13.60",
+    "url": "https://github.com/X-F1REBALL-X/wk-store#readme"
+  }
+}
