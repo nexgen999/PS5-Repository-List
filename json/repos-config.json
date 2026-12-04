@@ -167,6 +167,12 @@
       "name": "ps5_ia",
       "color": "#8080c0",
       "parentId": null
+    },
+    {
+      "id": "cat-PPSA38500",
+      "name": "PPSA38500",
+      "color": "#ff2e88",
+      "parentId": null
     }
   ],
   "repos": [
@@ -2041,6 +2047,22 @@
     {
       "url": "https://github.com/Warhead500metalmonster/ps-stream",
       "categoryId": "cat-pc_apps"
+    },
+    {
+      "url": "https://github.com/Lilpez/LPZ-Framegen",
+      "categoryId": "cat-PPSA38500"
+    },
+    {
+      "url": "https://github.com/Kuroosh/vice-mod-menu-ps5",
+      "categoryId": "cat-PPSA38500"
+    },
+    {
+      "url": "https://github.com/Swordpdf/ps5-mvfg",
+      "categoryId": "cat-PPSA38500"
+    },
+    {
+      "url": "https://github.com/ZiZc3/VI-Patch",
+      "categoryId": "cat-PPSA38500"
     }
   ]
 }

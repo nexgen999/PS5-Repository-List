@@ -64,6 +64,10 @@ const CATEGORY_MAP = {
 const DEFAULT_CATEGORY = 'Utilities & Tools';
 
 const slug = (s) => String(s).toLowerCase().replace(/\.elf$/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+// Game lists (title ID categories such as PPSA38500) always win over the mirror's category.
+const GAME_CATEGORIES = { 'cat-PPSA38500': 'PPSA38500' };
+const categoryFor = (repo, mirrorEntry) => GAME_CATEGORIES[repo.categoryId] ||
+  (mirrorEntry ? mirrorEntry.category : (CATEGORY_MAP[repo.categoryId] || DEFAULT_CATEGORY));
 const repoKey = (url) => String(url || '').toLowerCase().split('/').slice(3, 5).join('/');
 const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
 
@@ -176,7 +180,7 @@ async function main() {
         description: repo.description || '',
         last_update: (rel.publishedAt || asset.updatedAt || '').slice(0, 10),
         version: rel.tagName,
-        category: mirrorEntry ? mirrorEntry.category : (CATEGORY_MAP[repo.categoryId] || DEFAULT_CATEGORY),
+        category: categoryFor(repo, mirrorEntry),
         checksum,
         author: repo.owner,
         ...(ports[repoKey(repo.htmlUrl)] ? { port: ports[repoKey(repo.htmlUrl)].port } : {}),
