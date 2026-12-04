@@ -3,6 +3,22 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "pldmgr",
+      "name": "PLDMGR-NG",
+      "filename": "pldmgr-ng_v0.7.1.elf",
+      "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.1/pldmgr-ng_v0.7.1.elf",
+      "source": "https://github.com/corgan2222/ps5-payload-manager/releases",
+      "source_direct": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.1/pldmgr-ng_v0.7.1.elf",
+      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
+      "last_update": "2026-12-04",
+      "version": "v0.7.1",
+      "category": "Utilities & Tools",
+      "checksum": "b7b694fe979f1e1168d0eed3c805f84231dac647c47ccc574e5c60abe1edb46f",
+      "author": "corgan2222",
+      "stars": 1,
+      "icon_key": "8091abbd1d312a7cc1ec3d4e7244b58eedd6a5454f061e0fac6c181cf5353f95"
+    },
+    {
       "id": "octet-octet-2-2-0",
       "name": "octet (octet-2.2.0.elf)",
       "filename": "octet-2.2.0.elf",

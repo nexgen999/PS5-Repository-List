@@ -19,6 +19,22 @@
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
+      "id": "solanum",
+      "name": "Solanum",
+      "filename": "shadowmountplus.elf",
+      "url": "https://github.com/Oliv3rmoon/Solanum/releases/download/1.0.0/shadowmountplus.elf",
+      "source": "https://github.com/Oliv3rmoon/Solanum/releases",
+      "source_direct": "https://github.com/Oliv3rmoon/Solanum/releases/download/1.0.0/shadowmountplus.elf",
+      "description": "A store for open-source PS5 homebrew: installs and updates the apps of the open Solanum catalog from their own GitHub releases. A Nightshade app.",
+      "last_update": "2026-12-04",
+      "version": "1.0.0",
+      "category": "Games",
+      "checksum": "02314b3df7ae6e36d0f303c4e4d1d56f3620e859d877224c81d6cb8ed8eb47e6",
+      "author": "Oliv3rmoon",
+      "stars": 16,
+      "icon_key": "f4d021d4d5ffac61c4085f581399f24896029e53c14fb94c533044870325495e"
+    },
+    {
       "id": "alembic",
       "name": "Alembic",
       "filename": "alembic-v0.8.0.elf",
@@ -113,7 +129,7 @@
       "category": "Games",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1730,
+      "stars": 1729,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -129,7 +145,7 @@
       "category": "Games",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1730,
+      "stars": 1729,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -145,7 +161,7 @@
       "category": "Games",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1730,
+      "stars": 1729,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -195,7 +211,7 @@
       "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
       "author": "saawant12",
       "port": 34177,
-      "stars": 1514,
+      "stars": 1515,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -227,7 +243,7 @@
       "category": "Games",
       "checksum": "f91922d10437855f177034aa14d75a58fb6473bfb4840dadf4e8eb91d515f4fd",
       "author": "darkxex",
-      "stars": 124,
+      "stars": 123,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -474,7 +490,7 @@
       "checksum": "e29d2c8c3c1f8718af8706db09b845d3732cef22058931a8b5d590f530382cde",
       "author": "gameboy829",
       "port": 5911,
-      "stars": 119,
+      "stars": 120,
       "icon_key": "1b4f9c66250990935ecdff0808679008beebd2da2ff1f3e130d0154a9f328c68"
     },
     {
@@ -591,7 +607,7 @@
       "checksum": "7f5245f2db67b131c6f9e991b731117c2c730923a9dd65a2d82b36f2e2b91545",
       "author": "aydencharles",
       "port": 9023,
-      "stars": 109,
+      "stars": 110,
       "icon_key": "a90b545c339b5f19421fed81f67dc04a481f40866aa8deb0dfe573870ca9ef6b"
     },
     {
