@@ -15,6 +15,7 @@
       "category": "Games",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
+      "stars": 1133,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -31,6 +32,7 @@
       "checksum": "e4ec1b18440be390dffaf1cf75f3efed3c6f7b8bd341e58243ae4ca17e778e47",
       "author": "fthdgn-gh",
       "port": 5940,
+      "stars": 89,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -46,6 +48,7 @@
       "category": "Games",
       "checksum": "a7d726767f8e275ae1dc55cf60c3df6b89549b76b70594fe3b62cf9f2da77768",
       "author": "abasow",
+      "stars": 20,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -61,6 +64,7 @@
       "category": "Games",
       "checksum": "c1902688add945de0a029302cdef80b5328a6cc7f8d1d14e254329110cc907c7",
       "author": "MisterTemaki",
+      "stars": 15,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -77,6 +81,7 @@
       "checksum": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac",
       "author": "quer3q",
       "port": 8095,
+      "stars": 649,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -92,6 +97,7 @@
       "category": "Games",
       "checksum": "cd39f39c70aa535da901f3efe967905bd5a2da1f1c172ba2c663742e7059d867",
       "author": "aarvsn",
+      "stars": 89,
       "icon_key": "b3f4a55ea9aa6abd9110fe38fa4b218b4fe77f9250d1c8f2bf6e6fbd9842c00f"
     },
     {
@@ -107,6 +113,7 @@
       "category": "Games",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
+      "stars": 1730,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -122,6 +129,7 @@
       "category": "Games",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
+      "stars": 1730,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -137,6 +145,7 @@
       "category": "Games",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
+      "stars": 1730,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -152,6 +161,7 @@
       "category": "Games",
       "checksum": "e6a77df6fca3e23e59bd9be65c2da9fb03e793a38902c66b4208ca29287a11a1",
       "author": "rdiol12",
+      "stars": 50,
       "icon_key": "e1b4957b1ddae5684b2ea918501f79c4539477a5d047b05bad6e378ae22866df"
     },
     {
@@ -168,6 +178,7 @@
       "checksum": "0be44a3d2f5f60550167844da991aafa859f733358077a1e45ee6cb77c1c064a",
       "author": "gasb07",
       "port": 8765,
+      "stars": 256,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
@@ -184,6 +195,7 @@
       "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
       "author": "saawant12",
       "port": 34177,
+      "stars": 1514,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -199,6 +211,7 @@
       "category": "Games",
       "checksum": "e7786fd8eb9abf14d9f0442a7103aab8a5dd34dda1388a54e5245b69f3354844",
       "author": "MisterTemaki",
+      "stars": 4,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -214,6 +227,7 @@
       "category": "Games",
       "checksum": "f91922d10437855f177034aa14d75a58fb6473bfb4840dadf4e8eb91d515f4fd",
       "author": "darkxex",
+      "stars": 124,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -230,6 +244,7 @@
       "checksum": "257cce632b9ad701094dad3f8c0206ff87ab6b417415a57ebfd558c5ee3b0c50",
       "author": "knutwurst",
       "port": 12880,
+      "stars": 344,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
     },
     {
@@ -246,6 +261,7 @@
       "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
       "author": "gasb07",
       "port": 8770,
+      "stars": 252,
       "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
     },
     {
@@ -261,6 +277,7 @@
       "category": "Games",
       "checksum": "cc666b4a6282ad3c49182e28e7356934b444d661372d450a42521a34ce39a41e",
       "author": "MisterTemaki",
+      "stars": 18,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -277,6 +294,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
+      "stars": 1657,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -292,6 +310,7 @@
       "category": "Games",
       "checksum": "605de0fa37d359a7fb0b20da14c8628f5428358ef67454d147b71da4a4380d3a",
       "author": "Tenten1824",
+      "stars": 0,
       "icon_key": "c636f30ad415940120de42f5343d60dcf7e925eafd329cddf896498a4516ba69"
     },
     {
@@ -308,6 +327,7 @@
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
       "author": "notmaj0r",
       "port": 9999,
+      "stars": 340,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -323,6 +343,7 @@
       "category": "Games",
       "checksum": "ce59bc04e405bac3418ac0d199e83d00f144fdfddc5996dde6372019a46e6407",
       "author": "Oliv3rmoon",
+      "stars": 1,
       "icon_key": "f4d021d4d5ffac61c4085f581399f24896029e53c14fb94c533044870325495e"
     },
     {
@@ -338,6 +359,7 @@
       "category": "Games",
       "checksum": "8af6c1b1a83caadd83e2e1dbdf4f5decd1aa3b6dfd02951672b11df960f9bff2",
       "author": "ZiZc3",
+      "stars": 5,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -353,6 +375,7 @@
       "category": "Games",
       "checksum": "bb3d2fcb53500551bf9b0314444939fee08970c29ef11f07bbe12737bd8c9c83",
       "author": "MisterTemaki",
+      "stars": 69,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -368,6 +391,7 @@
       "category": "Games",
       "checksum": "a535c696d65f38674ab76505c75eff54657fe3d0ca5f4eaab1352eb352236b59",
       "author": "MisterTemaki",
+      "stars": 2,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -384,6 +408,7 @@
       "checksum": "f7c10fc6988375070f5207c9a33c8a29fe68e047bd95b7309f9073d0fa4393ae",
       "author": "louro2023",
       "port": 8081,
+      "stars": 5,
       "icon_key": "9a4ad6e33224cd9a01833e06bb445008d9e33030c3ba5cd2f6df2fd9a2d3f036"
     },
     {
@@ -399,6 +424,7 @@
       "category": "Games",
       "checksum": "0afc6b15767e79ed40201b77bd21f1c5272430cd2d8ad7a062d69450884a1c1a",
       "author": "MisterTemaki",
+      "stars": 3,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -414,6 +440,7 @@
       "category": "Games",
       "checksum": "4a0250329e63b376f620511c4b6e2c6a2eb959e056824abde27947bf53f07b59",
       "author": "BrinooTk",
+      "stars": 426,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -430,6 +457,7 @@
       "checksum": "ffc0956937077c29d7afdf60c9a01b62fa23034d2b50013608139b57f8b90d16",
       "author": "exFAT2AMPR",
       "port": 6972,
+      "stars": 31,
       "icon_key": "9042ba39880b13d6300f627cf8bb691ab6caab0393e722af98bd82d716a41274"
     },
     {
@@ -446,6 +474,7 @@
       "checksum": "e29d2c8c3c1f8718af8706db09b845d3732cef22058931a8b5d590f530382cde",
       "author": "gameboy829",
       "port": 5911,
+      "stars": 119,
       "icon_key": "1b4f9c66250990935ecdff0808679008beebd2da2ff1f3e130d0154a9f328c68"
     },
     {
@@ -461,6 +490,7 @@
       "category": "Games",
       "checksum": "556ae30754a97a6380eba97dc876820f2cb9115c612587befacf1e2ef6ba18ee",
       "author": "ps5xploit",
+      "stars": 47,
       "icon_key": "14a92757ec19ff3bf05036beb055fc3293657d2ee8a8344fb16a2bf3bd478f3b"
     },
     {
@@ -477,6 +507,7 @@
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "author": "itsPLK",
       "port": 8844,
+      "stars": 298,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
@@ -492,6 +523,7 @@
       "category": "Games",
       "checksum": "0f2b246193b4799fb0ded8740952f8139de9fc4fa2b3d557b5e02892c4ba5dda",
       "author": "StonedModder",
+      "stars": 13,
       "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
@@ -508,6 +540,7 @@
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "author": "Loopayeh",
       "port": 12800,
+      "stars": 241,
       "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {
@@ -524,6 +557,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
+      "stars": 214,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -540,6 +574,7 @@
       "checksum": "5fec05b8a3cb89bafbc97970d5d68d9f31e6fcde873b5523243890e50836592b",
       "author": "gcoding97",
       "port": 5910,
+      "stars": 114,
       "icon_key": "11098c0519b5060967dddca1531dc0b972b47acb1bd1721df0f2303ca9453511"
     },
     {
@@ -556,6 +591,7 @@
       "checksum": "7f5245f2db67b131c6f9e991b731117c2c730923a9dd65a2d82b36f2e2b91545",
       "author": "aydencharles",
       "port": 9023,
+      "stars": 109,
       "icon_key": "a90b545c339b5f19421fed81f67dc04a481f40866aa8deb0dfe573870ca9ef6b"
     },
     {
@@ -572,6 +608,7 @@
       "checksum": "4f04464283a6a551883e40e36b59134ecad0e38ecbb7ea89cbec3f91a3bd9122",
       "author": "tsuramatsu1",
       "port": 6971,
+      "stars": 126,
       "icon_key": "55a68cbdfde355c5d7210dbf73d72b04b4db89fa34b7f72fe7e105ebfed4ce8c"
     },
     {
@@ -588,6 +625,7 @@
       "checksum": "e55e90aaade13b6e0d4316c1597ef90a21b67a06475c3e25de054224bc1e941b",
       "author": "juma-sayeh",
       "port": 5910,
+      "stars": 299,
       "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {
@@ -603,6 +641,7 @@
       "category": "Games",
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
       "author": "BestPig",
+      "stars": 300,
       "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     }
   ]
