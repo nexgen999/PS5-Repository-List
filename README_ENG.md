@@ -1,5 +1,7 @@
 # PS5 Repository List
 
+🇫🇷 **Version française : [README.md](README.md)**
+
 Welcome to **PS5 Repository List**, a centralized and automated platform designed to track, organize and present the essential GitHub repositories of the PS5 ecosystem (homebrews, emulators, development tools and utilities).
 
 ---
@@ -47,7 +49,7 @@ The web interface is the showcase of the project. It dynamically loads `repos-da
 * A card layout grouped by visual categories.
 * Badges for GitHub stars, versions, and direct links to the repositories.
 * A modern, responsive design (mobile and desktop).
-* In **Options**, a *PS5 Payload Manager* section lists all `payload_*.json` catalog URLs with copy buttons (`assets/payload-links.js`, kept outside the prebuilt bundle so upstream updates merge cleanly).
+* In **Options**, a *PS5 Payload Manager* section lists all `payload_*.json` catalog URLs with copy buttons (`assets/site-extras.js`, kept outside the prebuilt bundle so upstream updates merge cleanly). The same script translates the French texts hardcoded in the Options dialog to English; the site defaults to English until the visitor picks a language.
 
 ### 2. The JSON files (`json/`)
 * **`repos-config.json`**: This is the source file you edit. It defines the **categories** (with their id, name and display color) and the list of **repositories** (GitHub URL and associated category).

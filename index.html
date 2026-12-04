@@ -4,17 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
     <title>PS5 Repository List - Hub & Release Tracker</title>
-    <meta name="description" content="Portail universel et optimisé pour les dépôts PS5 : compatible Mobile, Tablette, PC et PlayStation 5 avec affichage adaptatif, API dynamique et multilingue." />
+    <meta name="description" content="Universal portal for PS5 repositories: works on mobile, tablet, PC and PlayStation 5 with adaptive layout, dynamic API and multilingual UI." />
     <meta property="og:title" content="PS5 Repository List - Hub & Release Tracker" />
-    <meta property="og:description" content="Portail universel et optimisé pour les dépôts PS5 : compatible Mobile, Tablette, PC et PlayStation 5 avec affichage adaptatif, API dynamique et multilingue." />
+    <meta property="og:description" content="Universal portal for PS5 repositories: works on mobile, tablet, PC and PlayStation 5 with adaptive layout, dynamic API and multilingual UI." />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&family=Fira+Code:wght@400;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Orbitron:wght@600;700;800&family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- English as default language (only when the visitor has not chosen one yet) -->
+    <script>try{if(!localStorage.getItem('ps5_repo_preferences_v2'))localStorage.setItem('ps5_repo_preferences_v2','{"lang":"en"}')}catch(e){}</script>
     <script type="module" crossorigin src="./assets/index.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index.css">
-    <script defer src="./assets/payload-links.js"></script>
+    <script defer src="./assets/site-extras.js"></script>
   </head>
   <body>
     <div id="root"></div>
