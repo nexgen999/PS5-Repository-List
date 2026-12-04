@@ -129,6 +129,21 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
+      "id": "noupdate",
+      "name": "NoUpdate",
+      "filename": "NoUpdate.elf",
+      "url": "https://github.com/zerodayofficial/NoUpdate/releases/download/v1.0.0/NoUpdate.elf",
+      "source": "https://github.com/zerodayofficial/NoUpdate/releases",
+      "source_direct": "https://github.com/zerodayofficial/NoUpdate/releases/download/v1.0.0/NoUpdate.elf",
+      "description": "",
+      "last_update": "2026-11-21",
+      "version": "v1.0.0",
+      "category": "Utilities & Tools",
+      "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
+      "author": "zerodayofficial",
+      "icon_key": "dfde01f3d9e5bcdd4588db68fe304252a73693b8839e95fb856580288e24ee46"
+    },
+    {
       "id": "hearbridge-ps5",
       "name": "HearBridge-PS5",
       "filename": "HearBridge-1.4.3.elf",
