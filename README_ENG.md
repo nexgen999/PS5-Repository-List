@@ -12,6 +12,7 @@ This is a fork of [nexgen999/PS5-Repository-List](https://github.com/nexgen999/P
 
 * **Payload catalogs for [PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager)**: every `.elf` from the latest release of each listed repository, in `json/payload_all.json` plus one file per category (`json/payload_<category>.json`).
 * **Checksums and icons**: SHA-256 from GitHub's asset digest; original icons from [ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror), otherwise the owner's GitHub avatar (`json/payload_icons.json`).
+* **Ports**: a `port` field (the main port the payload listens on, on the PS5), taken from the READMEs and kept in `json/repo-ports.json`.
 * **Options dialog**: new *PS5 Payload Manager* section with all catalog URLs and copy buttons.
 * **English**: English is the default UI language, the Options dialog is translated, English README and workflow.
 * **Automatic upstream sync**: the hourly workflow merges new commits from the original repository before updating the data.

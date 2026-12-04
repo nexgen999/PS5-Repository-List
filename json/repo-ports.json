@@ -1,0 +1,665 @@
+{
+  "0xz3n0x/bluev": {
+    "port": 7733,
+    "protocol": "http",
+    "purpose": "control page",
+    "confidence": "high",
+    "evidence": "`http://<console-ip>:7733`"
+  },
+  "abcde6543/ps5-ntfs-browser": {
+    "port": 8085,
+    "protocol": "http",
+    "purpose": "NTFS file browser web UI",
+    "confidence": "high",
+    "evidence": "make PORT=9090 # different HTTP port (default 8085)"
+  },
+  "al-azif/chukei-dns": {
+    "port": 53,
+    "protocol": "dns",
+    "purpose": "DNS server (UDP and TCP), configurable via dns_port",
+    "confidence": "high",
+    "evidence": "--dns-port <port> Port for the DNS server (default: 53"
+  },
+  "arwebse/librepadps5": {
+    "port": 8096,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "open http://<PS5_IP>:8096/"
+  },
+  "aydencharles/kylin-core-release": {
+    "port": 9023,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "serves a local web UI on port 9023"
+  },
+  "aydencharles/onionhen": {
+    "port": 12800,
+    "protocol": "http",
+    "purpose": "WebUI / PKG installer",
+    "confidence": "medium",
+    "more_ports": [
+      9020
+    ],
+    "evidence": "default WebUI URL is http://<console>:12800"
+  },
+  "blaze414/ps5-theme": {
+    "port": 8095,
+    "protocol": "http",
+    "purpose": "theme manager web UI",
+    "confidence": "high",
+    "evidence": "starts the manager on port **8095**"
+  },
+  "bps2414/visor-ps5": {
+    "port": 8744,
+    "protocol": "http",
+    "purpose": "app launch HTTP endpoint",
+    "confidence": "medium",
+    "evidence": "curl http://<ps5-ip>:8744/"
+  },
+  "coru182/ps5-control-hub": {
+    "port": 8099,
+    "protocol": "http",
+    "purpose": "settings page",
+    "confidence": "high",
+    "evidence": "Settings page at `http://PS5-IP:8099`"
+  },
+  "cpypwn/elf2jb": {
+    "port": 8088,
+    "protocol": "http",
+    "purpose": "host status/instructions page",
+    "confidence": "medium",
+    "evidence": "open `http://your-ps5-ip:8088`"
+  },
+  "cy33hc/ps5-ezremote-client": {
+    "port": 6701,
+    "protocol": "http",
+    "purpose": "ezRemote web UI / start_client",
+    "confidence": "medium",
+    "evidence": "http://<PS5 IP>:6701/start_client.html"
+  },
+  "diegobarbosaa/omnipad-ps5": {
+    "port": 8095,
+    "protocol": "http",
+    "purpose": "web dashboard/REST API",
+    "confidence": "high",
+    "more_ports": [
+      9045
+    ],
+    "evidence": "Dark UI dashboard on port 8095"
+  },
+  "drakmor/ftpsrv": {
+    "port": 2121,
+    "protocol": "ftp",
+    "purpose": "FTP server",
+    "confidence": "high",
+    "evidence": "The FTP server accepts connection on port 2121."
+  },
+  "drakmor/nanodns": {
+    "port": 53,
+    "protocol": "dns",
+    "purpose": "DNS proxy",
+    "confidence": "high",
+    "evidence": "listens on ... port `53`"
+  },
+  "drakmor/shadowmountplus": {
+    "port": 10101,
+    "protocol": "http",
+    "purpose": "web interface/API",
+    "confidence": "high",
+    "evidence": "`10101` is the default port"
+  },
+  "earthonion/garlic-savemgr": {
+    "port": 8082,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "Open `http://<ps5-ip>:8082` in your browser"
+  },
+  "echostretch/ps5-app-dumper": {
+    "port": 8081,
+    "protocol": "http",
+    "purpose": "web UI (first port tried)",
+    "confidence": "high",
+    "evidence": "`web_port` | `8081`"
+  },
+  "eladharels/ps5-60fps": {
+    "port": 8060,
+    "protocol": "http",
+    "purpose": "web page",
+    "confidence": "high",
+    "evidence": "fps60 serves its page on port 8060"
+  },
+  "eladharels/ps5-netdis": {
+    "port": 8070,
+    "protocol": "http",
+    "purpose": "web page",
+    "confidence": "high",
+    "evidence": "NetDis serves its page on port 8070"
+  },
+  "elmonomalvad0/any-pad": {
+    "port": 8095,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "open http://<console-ip>:8095"
+  },
+  "etahen/etahen": {
+    "port": 1337,
+    "protocol": "ftp",
+    "purpose": "optional FTP server",
+    "confidence": "medium",
+    "more_ports": [
+      12800,
+      9090,
+      9081,
+      8000
+    ],
+    "evidence": "Klog server on port 9081 / FTP server on port 1337"
+  },
+  "euphoric-dev/homehider": {
+    "port": 8090,
+    "protocol": "http",
+    "purpose": "menu web UI",
+    "confidence": "high",
+    "evidence": "Port 8090 is busy"
+  },
+  "exfat2ampr/exfat2ampr": {
+    "port": 6972,
+    "protocol": "http",
+    "purpose": "engine web page",
+    "confidence": "medium",
+    "evidence": "la page web du moteur ... port 6972"
+  },
+  "fthdgn-gh/alembic": {
+    "port": 5940,
+    "protocol": "http",
+    "purpose": "web page / engine API",
+    "confidence": "high",
+    "evidence": "any browser on your network at `http://<console-ip>:5940`"
+  },
+  "gameboy829/ps5-lz4-game-compressor": {
+    "port": 5911,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "medium",
+    "evidence": "http://<PS5_IP>:5911/"
+  },
+  "gasb07/neoenabler": {
+    "port": 8765,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "Open `http://<PS5 IP>:8765`"
+  },
+  "gasb07/ps4mount": {
+    "port": 8770,
+    "protocol": "http",
+    "purpose": "web panel",
+    "confidence": "high",
+    "evidence": "browse to `http://<PS5 IP>:8770`"
+  },
+  "gcoding97/ps5-game-compressor": {
+    "port": 5910,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "http://<PS5_IP>:5910/"
+  },
+  "ghost1372/playtime": {
+    "port": 7788,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "open http://<ps5-ip>:7788"
+  },
+  "griches/ps5_devtools": {
+    "port": 9113,
+    "protocol": "http",
+    "purpose": "crash dashboard",
+    "confidence": "high",
+    "evidence": "One HTTP request per connection on port 9113"
+  },
+  "gronedwaffel/tachen": {
+    "port": 8780,
+    "protocol": "http",
+    "purpose": "web interface",
+    "confidence": "high",
+    "more_ports": [
+      2122
+    ],
+    "evidence": "built-in FTP share is on port 2122"
+  },
+  "igorwojda/ps5-disk-space-analyzer": {
+    "port": 8833,
+    "protocol": "http",
+    "purpose": "web UI and API",
+    "confidence": "high",
+    "evidence": "http://192.168.1.20:8833/"
+  },
+  "illusionyy/ps-patch-system": {
+    "port": 23900,
+    "protocol": "http",
+    "purpose": "patch management web UI",
+    "confidence": "high",
+    "evidence": "local http server ... http://127.0.0.1:23900"
+  },
+  "itsblurf/bfpilot": {
+    "port": 5905,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "Open `http://<PS5_IP>:5905/`"
+  },
+  "itsplk/ps5-pkg-manager": {
+    "port": 8844,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "Open `http://[PS5_IP]:8844`"
+  },
+  "juma-sayeh/ps5-file-explorer": {
+    "port": 5905,
+    "protocol": "http",
+    "purpose": "Browser-based file manager web UI and /api/status",
+    "confidence": "high",
+    "evidence": "starts a browser-based file manager on port `5905`"
+  },
+  "juma-sayeh/ps5-game-compressor": {
+    "port": 5910,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "http://<PS5_IP>:5910/"
+  },
+  "knutwurst/ps5-patchdl": {
+    "port": 12880,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "medium",
+    "evidence": "notification with the address, e.g. http://192.168.0.42:12880/"
+  },
+  "lescanotomas/ps5-stream8": {
+    "port": 9070,
+    "protocol": "tcp",
+    "purpose": "Stream8 payload media stream",
+    "confidence": "medium",
+    "evidence": "Stream8 payload, TCP :9070"
+  },
+  "lishersong/ps5-mango": {
+    "port": 2026,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "medium",
+    "evidence": "http://<ps5-ip>:2026/"
+  },
+  "loopayeh/pkg-sender": {
+    "port": 12800,
+    "protocol": "http",
+    "purpose": "pkg-receiver API/web",
+    "confidence": "high",
+    "evidence": "stays listening on 12800"
+  },
+  "louro2023/hldrive": {
+    "port": 8081,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "acesse http://IP_DO_PS5:8081"
+  },
+  "manos555555/ps5-suite": {
+    "port": 17382,
+    "protocol": "http",
+    "purpose": "on-console web UI",
+    "confidence": "medium",
+    "more_ports": [
+      9113,
+      13801
+    ],
+    "evidence": "dashboard (default port 17382); Suite TCP/UDP 9113, PKG 13801"
+  },
+  "marice/ps5-exporter": {
+    "port": 9100,
+    "protocol": "http",
+    "purpose": "Prometheus /metrics",
+    "confidence": "high",
+    "evidence": "serves `GET /metrics` on port 9100"
+  },
+  "marice/ps5-signal": {
+    "port": 9150,
+    "protocol": "http",
+    "purpose": "beep/LED HTTP API (localhost only)",
+    "confidence": "high",
+    "evidence": "listens on 127.0.0.1:9150"
+  },
+  "marice/ps5-smbd": {
+    "port": 445,
+    "protocol": "tcp",
+    "purpose": "SMB file sharing",
+    "confidence": "high",
+    "more_ports": [
+      137,
+      5355,
+      5353,
+      3702,
+      5357
+    ],
+    "evidence": "SMB on port 445 runs regardless"
+  },
+  "michele-m-media/hyperhen": {
+    "port": 12800,
+    "protocol": "http",
+    "purpose": "WebUI",
+    "confidence": "medium",
+    "more_ports": [
+      9020,
+      2121,
+      3232
+    ],
+    "evidence": "default WebUI URL is `http://<console>:12800`"
+  },
+  "miladrtx/breeze": {
+    "port": 2878,
+    "protocol": "http",
+    "purpose": "fan curve web UI",
+    "confidence": "medium",
+    "evidence": "Turn the curve on at http://<PS5-IP>:2878"
+  },
+  "miladrtx/glint": {
+    "port": 7231,
+    "protocol": "http",
+    "purpose": "HTTP API and dashboard",
+    "confidence": "high",
+    "evidence": "HTTP API on port **7231**"
+  },
+  "naye1120/nayeplmtools": {
+    "port": 8911,
+    "protocol": "http",
+    "purpose": "web panel",
+    "confidence": "high",
+    "evidence": "面板默认监听 http://<PS5 IP>:8911"
+  },
+  "nikobellikjr31/ps5-custom-tool-manager-": {
+    "port": 8089,
+    "protocol": "http",
+    "purpose": "Web UI tool manager",
+    "confidence": "high",
+    "evidence": "Serveur web local sur le port `8089`."
+  },
+  "notmaj0r/cheatrunner": {
+    "port": 9999,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "http://<PS5-IP>:9999"
+  },
+  "notmaj0r/prosperomgr": {
+    "port": 7070,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "medium",
+    "evidence": "http://<PS5-IP>:7070"
+  },
+  "owendswang/ps5-aria2": {
+    "port": 6800,
+    "protocol": "http",
+    "purpose": "aria2 RPC + AriaNg",
+    "confidence": "high",
+    "evidence": "RPC: http://PS5_IP:6800/jsonrpc"
+  },
+  "owendswang/ps5-web-file-manager": {
+    "port": 8888,
+    "protocol": "http",
+    "purpose": "web file manager UI",
+    "confidence": "high",
+    "evidence": "runs an HTTP UI starting at port `8888`"
+  },
+  "phantomptr/ps5upload": {
+    "port": 9120,
+    "protocol": "tcp",
+    "purpose": "AVA1 encrypted upload connection",
+    "confidence": "medium",
+    "evidence": "AVA1 (Noise-encrypted, port 9120) / payload/ps5upload.elf"
+  },
+  "pharaoh2k/ps5debug-ng": {
+    "port": 744,
+    "protocol": "tcp",
+    "purpose": "debugger command server",
+    "confidence": "high",
+    "more_ports": [
+      755,
+      3232,
+      1010
+    ],
+    "evidence": "TCP server :744 / debug async :755 / klog forward :3232 / UDP bcast :1010"
+  },
+  "ps5-payload-dev/elfldr": {
+    "port": 9021,
+    "protocol": "tcp",
+    "purpose": "ELF payload loader",
+    "confidence": "medium",
+    "evidence": "nc ... $PS5_HOST 9021 < payload.elf"
+  },
+  "ps5-payload-dev/ftpsrv": {
+    "port": 2121,
+    "protocol": "ftp",
+    "purpose": "FTP server",
+    "confidence": "high",
+    "evidence": "The FTP server accepts connection on port 2121."
+  },
+  "ps5-payload-dev/gdbsrv": {
+    "port": 2159,
+    "protocol": "tcp",
+    "purpose": "GDB remote server",
+    "confidence": "high",
+    "evidence": "The server accepts connections on port 2159"
+  },
+  "ps5-payload-dev/klogsrv": {
+    "port": 3232,
+    "protocol": "tcp",
+    "purpose": "klog stream",
+    "confidence": "high",
+    "evidence": "sockets connected on port 3232"
+  },
+  "ps5-payload-dev/shsrv": {
+    "port": 2323,
+    "protocol": "telnet",
+    "purpose": "shell server",
+    "confidence": "high",
+    "evidence": "telnet $PS5_HOST 2323"
+  },
+  "ps5-payload-dev/websrv": {
+    "port": 8080,
+    "protocol": "http",
+    "purpose": "web server",
+    "confidence": "high",
+    "evidence": "http://ps5:8080/index.html"
+  },
+  "quer3q/ps5-dump-forge": {
+    "port": 8095,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "http://<ps5-ip>:8095"
+  },
+  "ramalhoboss/playbridge": {
+    "port": 9076,
+    "protocol": "tcp",
+    "purpose": "PC session connection",
+    "confidence": "medium",
+    "more_ports": [
+      9077,
+      9078
+    ],
+    "evidence": "connects on port **9076**; control port, 9077; UDP port 9078"
+  },
+  "s0liton/rommps": {
+    "port": 8780,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "Set it up at `http://<ps5-ip>:8780`"
+  },
+  "saawant12/orbit-store-ps5": {
+    "port": 34177,
+    "protocol": "tcp",
+    "purpose": "service for paired phones/devices",
+    "confidence": "medium",
+    "evidence": "Orbit uses TCP port **34177**"
+  },
+  "seregonwar/memdbg": {
+    "port": 9020,
+    "protocol": "tcp",
+    "purpose": "debug/memory API",
+    "confidence": "high",
+    "more_ports": [
+      9023,
+      9022
+    ],
+    "evidence": "connect the frontend to the console IP on TCP port 9020. UDP logs use port 9023; discovery uses UDP port 9022"
+  },
+  "seregonwar/psxterm": {
+    "port": 2323,
+    "protocol": "tcp",
+    "purpose": "psxtermd terminal server",
+    "confidence": "medium",
+    "evidence": "psxtermd # port 2323"
+  },
+  "seregonwar/zftpd": {
+    "port": 2121,
+    "protocol": "ftp",
+    "purpose": "FTP server",
+    "confidence": "medium",
+    "more_ports": [
+      8888
+    ],
+    "evidence": "`-p <PORT>`  (default 2121)"
+  },
+  "smoxa/ps5-new-overlay": {
+    "port": 8585,
+    "protocol": "http",
+    "purpose": "web control panel",
+    "confidence": "high",
+    "evidence": "Built-in Web Control Panel (Port 8585)"
+  },
+  "stonedmodder/ps-discordpresence": {
+    "port": 9878,
+    "protocol": "http",
+    "purpose": "Status API (/api/status) served by PS5 payload",
+    "confidence": "medium",
+    "evidence": "The bridge reads `http://<ps5-host>:9878/api/status`"
+  },
+  "stonedmodder/ps-game-state-lib": {
+    "port": 9877,
+    "protocol": "tcp",
+    "purpose": "Game state daemon queried by host tools",
+    "confidence": "high",
+    "evidence": "It listens on TCP port `9877`."
+  },
+  "strongt1me/ps5-cooling-system-center-pro": {
+    "port": 8086,
+    "protocol": "http",
+    "purpose": "web app",
+    "confidence": "high",
+    "evidence": "`http://<PS5-IP>:8086`"
+  },
+  "strongt1me/ps5-usb-formatierer": {
+    "port": 8090,
+    "protocol": "http",
+    "purpose": "web interface",
+    "confidence": "medium",
+    "evidence": "at `http://<PS5-IP>:8090` also on your phone or PC"
+  },
+  "sub0x00001/octet": {
+    "port": 8090,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "Open **http://<console IP>:8090**"
+  },
+  "sweenyxsky-oss/ps5-network-mounting": {
+    "port": 18080,
+    "protocol": "http",
+    "purpose": "control panel",
+    "confidence": "high",
+    "evidence": "HTTP server on `0.0.0.0:18080`"
+  },
+  "thecriicom/omega-dashboard": {
+    "port": 9095,
+    "protocol": "http",
+    "purpose": "phone remote web page",
+    "confidence": "high",
+    "evidence": "the daemon serves a web page on port 9095"
+  },
+  "theradziu/ps5-bdclone": {
+    "port": 8081,
+    "protocol": "http",
+    "purpose": "web monitor",
+    "confidence": "high",
+    "evidence": "built-in lightweight HTTP status server on port `8081`"
+  },
+  "tsuramatsu1/apr-emu-updater": {
+    "port": 6971,
+    "protocol": "http",
+    "purpose": "updater web page",
+    "confidence": "high",
+    "evidence": "listening on http://192.168.1.20:6971/"
+  },
+  "x-f1reball-x/elf-launcher": {
+    "port": 1000,
+    "protocol": "http",
+    "purpose": "payload catalog page",
+    "confidence": "high",
+    "evidence": "`http://<PS5 IP>:1000` from your phone or PC"
+  },
+  "x-f1reball-x/hearbridge-browser": {
+    "port": 8096,
+    "protocol": "http",
+    "purpose": "audio stream web UI",
+    "confidence": "high",
+    "evidence": "http://<console-ip>:8096"
+  },
+  "x-f1reball-x/hearbridge-ps5": {
+    "port": 6767,
+    "protocol": "http",
+    "purpose": "web UI",
+    "confidence": "high",
+    "evidence": "Open **http://<console-ip>:6767**"
+  },
+  "x1nons/prefbar": {
+    "port": 8998,
+    "protocol": "http",
+    "purpose": "Web Control Center",
+    "confidence": "high",
+    "evidence": "http://<PS5-IP>:8998/"
+  },
+  "xvvulcanvx/ps5-tabshifter": {
+    "port": 9095,
+    "protocol": "http",
+    "purpose": "web UI / update API",
+    "confidence": "high",
+    "evidence": "open `http://<PS5_IP>:9095/` in any browser"
+  },
+  "xxbneutzernamexx/ps5-cleanup": {
+    "port": 9100,
+    "protocol": "http",
+    "purpose": "browser page (next free up to 9109)",
+    "confidence": "medium",
+    "evidence": "usually port 9100, otherwise the next free one up to 9109"
+  },
+  "xxd3v3l0p3rxx/blackwiresmb": {
+    "port": 5918,
+    "protocol": "http",
+    "purpose": "health/web endpoint",
+    "confidence": "medium",
+    "evidence": "http://<PS5-address>:5918/health"
+  },
+  "zizc3/vlc": {
+    "port": 8080,
+    "protocol": "http",
+    "purpose": "phone/PC file transfer page",
+    "confidence": "medium",
+    "evidence": "open `http://<ps5-ip>:8080` in any browser"
+  }
+}

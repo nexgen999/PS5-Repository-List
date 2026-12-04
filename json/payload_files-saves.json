@@ -15,6 +15,7 @@
       "category": "Files & Saves",
       "checksum": "c615c506151f663187b8d8e1641ae14965a8dcfe05a8ce293a1c362ae874d03f",
       "author": "earthonion",
+      "port": 8082,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -60,6 +61,7 @@
       "category": "Files & Saves",
       "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
       "author": "owendswang",
+      "port": 8888,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -75,6 +77,7 @@
       "category": "Files & Saves",
       "checksum": "6acc2972d358dfc92b5ac66cf8cb9ca8613c096bde56ce790077a6831fb17825",
       "author": "owendswang",
+      "port": 8888,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -105,6 +108,7 @@
       "category": "Files & Saves",
       "checksum": "4add7a06623e276e320ee67b9d43f1929e9a370273b60e9253717af52da7e04b",
       "author": "LisherSong",
+      "port": 2026,
       "icon_key": "7ca468324bb38c8ecbc69dad0b444fbadf61e987bfa4ac940b8cf10dc2102c90"
     },
     {
@@ -120,6 +124,7 @@
       "category": "Files & Saves",
       "checksum": "b9226a4321de09d434579d651b9fdbb5ce0ccbe5c65f86bb2e951c324da4df9f",
       "author": "ItsBlurf",
+      "port": 5905,
       "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
     },
     {
@@ -165,6 +170,7 @@
       "category": "Files & Saves",
       "checksum": "1013c23b12980e1bc97decc150c8cd5abc8447dc03cf86dbd106266dd000a6e1",
       "author": "juma-sayeh",
+      "port": 5905,
       "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {
@@ -180,6 +186,7 @@
       "category": "Files & Saves",
       "checksum": "6d4b905b42727dddeaedddb2a657ed0d4e7110ddd068a6daab0aafb2ba32604b",
       "author": "juma-sayeh",
+      "port": 5905,
       "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {
