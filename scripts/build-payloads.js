@@ -69,6 +69,7 @@ const slug = (s) => String(s).toLowerCase().replace(/\.elf$/, '').replace(/[^a-z
 const GAME_CATEGORIES = { 'cat-PPSA38500': 'PPSA38500' };
 const categoryFor = (repo, mirrorEntry) => GAME_CATEGORIES[repo.categoryId] ||
   (mirrorEntry ? mirrorEntry.category : (CATEGORY_MAP[repo.categoryId] || DEFAULT_CATEGORY));
+const SELF_REPO = 'corgan2222/ps5-payload-manager';
 const repoKey = (url) => String(url || '').toLowerCase().split('/').slice(3, 5).join('/');
 const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
 
@@ -161,6 +162,9 @@ async function main() {
     for (const asset of elfs) {
       let id = elfs.length > 1 ? `${slug(repo.name)}-${slug(asset.name)}` : slug(repo.name);
       if (payloads.some((p) => p.id === id)) id = `${slug(repo.owner)}-${id}`; // forks with same repo name
+      // PLDMGR-NG updates itself from the entry with id "pldmgr" in this catalog.
+      const isSelf = repoKey(repo.htmlUrl) === SELF_REPO && /^pldmgr/i.test(asset.name);
+      if (isSelf) id = 'pldmgr';
 
       let checksum = (asset.digest || '').replace(/^sha256:/, '') || previous[asset.downloadUrl] || null;
       if (!checksum) {
@@ -173,7 +177,7 @@ async function main() {
 
       payloads.push({
         id,
-        name: elfs.length > 1 ? `${repo.name} (${asset.name})` : repo.name,
+        name: isSelf ? 'PLDMGR-NG' : elfs.length > 1 ? `${repo.name} (${asset.name})` : repo.name,
         filename: asset.name,
         url: asset.downloadUrl,
         source: `${repo.htmlUrl}/releases`,
