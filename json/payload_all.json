@@ -1,5 +1,6 @@
 {
   "name": "PS5 Payloads",
+  "icons_url": "payload_icons.json",
   "payloads": [
     {
       "id": "garlic-savemgr",
@@ -11,11 +12,10 @@
       "description": "A Local Save Manager for your PS5",
       "last_update": "2026-12-04",
       "version": "v2.0.3",
-      "category": "ps5_saves",
+      "category": "Files & Saves",
       "checksum": "c615c506151f663187b8d8e1641ae14965a8dcfe05a8ce293a1c362ae874d03f",
-      "stars": 269,
-      "owner": "earthonion",
-      "icon": "https://avatars.githubusercontent.com/u/3332298?v=4"
+      "author": "earthonion",
+      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
       "id": "ps5upload",
@@ -27,11 +27,10 @@
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-04",
       "version": "v13.1.1",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "2b232b218a1d980ce307e8ff360cfd08e0cecaaa55a180a01a2f00f91b54b7b9",
-      "stars": 1644,
-      "owner": "phantomptr",
-      "icon": "https://avatars.githubusercontent.com/u/254021847?v=4"
+      "author": "phantomptr",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "rommps-romm-sync",
@@ -43,11 +42,10 @@
       "description": "A RomM server client for jailbroken PS5s. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to quickly support new emulators as they release on the console.",
       "last_update": "2026-12-04",
       "version": "dev-build",
-      "category": "ps5_cloud_gaming",
+      "category": "Networking & Servers",
       "checksum": "b139b8701847643caef7a21a486b083804cab5da5423019b3397e5987a12d630",
-      "stars": 130,
-      "owner": "s0liton",
-      "icon": "https://avatars.githubusercontent.com/u/8346634?v=4"
+      "author": "s0liton",
+      "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
       "id": "rommps-romm-sync-ps4",
@@ -59,11 +57,10 @@
       "description": "A RomM server client for jailbroken PS5s. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to quickly support new emulators as they release on the console.",
       "last_update": "2026-12-04",
       "version": "dev-build",
-      "category": "ps5_cloud_gaming",
+      "category": "Networking & Servers",
       "checksum": "093a4db5ce63739359c6b536116c1f691411ff041453b84d81a832a86b87f53d",
-      "stars": 130,
-      "owner": "s0liton",
-      "icon": "https://avatars.githubusercontent.com/u/8346634?v=4"
+      "author": "s0liton",
+      "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
       "id": "alembic",
@@ -75,11 +72,10 @@
       "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC.",
       "last_update": "2026-12-03",
       "version": "v0.8.0",
-      "category": "ps5_game_dump",
+      "category": "Games",
       "checksum": "e4ec1b18440be390dffaf1cf75f3efed3c6f7b8bd341e58243ae4ca17e778e47",
-      "stars": 88,
-      "owner": "fthdgn-gh",
-      "icon": "https://avatars.githubusercontent.com/u/12116697?v=4"
+      "author": "fthdgn-gh",
+      "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
       "id": "octet-octet-2-2-0",
@@ -91,11 +87,10 @@
       "description": "Controller adapters, receivers and USB pads as extra DualSense pads on a jailbroken PS5 (13.60): 8BitDo USB Wireless Adapter 2 (almost any Bluetooth pad), Xbox 360 Wireless Receiver (up to 4 pads or the Racing Wheel), 8BitDo Ultimate 2C dongle, wired XInput and Switch Pro. Rumble in PS4 games, up to 4 pads, settings page.",
       "last_update": "2026-12-03",
       "version": "v2.2.0",
-      "category": "ps5_pad_utility",
+      "category": "Utilities & Tools",
       "checksum": "0a05fab160a53cc19e7e46e1f365eec55c38ae9f8019159091787b75d7722562",
-      "stars": 23,
-      "owner": "sub0x00001",
-      "icon": "https://avatars.githubusercontent.com/u/338603243?v=4"
+      "author": "sub0x00001",
+      "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
     },
     {
       "id": "octet-octet-probe",
@@ -107,11 +102,10 @@
       "description": "Controller adapters, receivers and USB pads as extra DualSense pads on a jailbroken PS5 (13.60): 8BitDo USB Wireless Adapter 2 (almost any Bluetooth pad), Xbox 360 Wireless Receiver (up to 4 pads or the Racing Wheel), 8BitDo Ultimate 2C dongle, wired XInput and Switch Pro. Rumble in PS4 games, up to 4 pads, settings page.",
       "last_update": "2026-12-03",
       "version": "v2.2.0",
-      "category": "ps5_pad_utility",
+      "category": "Utilities & Tools",
       "checksum": "748c0e291546054822608cdbe83668833c55901c1b3808b51b150fe102d131be",
-      "stars": 23,
-      "owner": "sub0x00001",
-      "icon": "https://avatars.githubusercontent.com/u/338603243?v=4"
+      "author": "sub0x00001",
+      "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
     },
     {
       "id": "onionhen",
@@ -123,11 +117,10 @@
       "description": "Yet another HEN enabler for jailbroken PS5",
       "last_update": "2026-12-03",
       "version": "v1.0.0-beta2",
-      "category": "ps5_hen_loader",
+      "category": "System & Jailbreak",
       "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
-      "stars": 663,
-      "owner": "aydencharles",
-      "icon": "https://avatars.githubusercontent.com/u/222953547?v=4"
+      "author": "aydencharles",
+      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
       "id": "ps5-control-hub-ps5-kbm-bridge-v019",
@@ -139,11 +132,10 @@
       "description": "Mouse and keyboard support for unsupported PS5 games",
       "last_update": "2026-12-03",
       "version": "v0.19",
-      "category": "ps5_pad_utility",
+      "category": "Utilities & Tools",
       "checksum": "98f2fa914cf1b1cc65e15391a3b9df667c49fa405e1e852c2536b8e365d8a797",
-      "stars": 39,
-      "owner": "coru182",
-      "icon": "https://avatars.githubusercontent.com/u/62523397?v=4"
+      "author": "coru182",
+      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
       "id": "ps5-control-hub-ps5-kbm-diag-v019",
@@ -155,11 +147,10 @@
       "description": "Mouse and keyboard support for unsupported PS5 games",
       "last_update": "2026-12-03",
       "version": "v0.19",
-      "category": "ps5_pad_utility",
+      "category": "Utilities & Tools",
       "checksum": "a1de4332d480c52935a1c3c01a8b35049a7134de0b76a656062ef2a18402e19a",
-      "stars": 39,
-      "owner": "coru182",
-      "icon": "https://avatars.githubusercontent.com/u/62523397?v=4"
+      "author": "coru182",
+      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
       "id": "ps5-cooling-system-center-pro",
@@ -171,11 +162,10 @@
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "last_update": "2026-12-03",
       "version": "v2.5.1",
-      "category": "ps5_fan",
+      "category": "System & Jailbreak",
       "checksum": "c2e878f2b636a34381fa75849fade536f87f497cdcf8a97cdb1f0d43bac03508",
-      "stars": 23,
-      "owner": "strongt1me",
-      "icon": "https://avatars.githubusercontent.com/u/279990554?v=4"
+      "author": "strongt1me",
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "onix-hub",
@@ -187,11 +177,10 @@
       "description": "PS5 image & PKG tool: build, unpack, patch and manage PKG / FFPKG / exFAT images, with a built-in file and image manager, from a web GUI (AZ/TR/RU/EN).",
       "last_update": "2026-12-02",
       "version": "v18",
-      "category": "ps5_game_dump",
+      "category": "Games",
       "checksum": "a7d726767f8e275ae1dc55cf60c3df6b89549b76b70594fe3b62cf9f2da77768",
-      "stars": 19,
-      "owner": "abasow",
-      "icon": "https://avatars.githubusercontent.com/u/122549710?v=4"
+      "author": "abasow",
+      "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
       "id": "playden-ps5",
@@ -203,11 +192,10 @@
       "description": "Play your Steam library's Windows games on a jailbroken PS5.",
       "last_update": "2026-12-02",
       "version": "v0.13.0-beta.2",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
-      "stars": 1133,
-      "owner": "leolobato",
-      "icon": "https://avatars.githubusercontent.com/u/134285?v=4"
+      "author": "leolobato",
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
       "id": "ps5-bazzite-deck",
@@ -219,11 +207,10 @@
       "description": "Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5",
       "last_update": "2026-12-02",
       "version": "v3.4.3",
-      "category": "ps5_linux",
+      "category": "Loaders",
       "checksum": "77f7a6c2c8ced3328694ab82f8fe6502f4115a527dd6007e4c858771b613a2d4",
-      "stars": 651,
-      "owner": "VivaLaVent",
-      "icon": "https://avatars.githubusercontent.com/u/62951130?v=4"
+      "author": "VivaLaVent",
+      "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
       "id": "garlic-worker-garlic-worker-ps4",
@@ -235,11 +222,10 @@
       "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
       "last_update": "2026-12-01",
       "version": "v1.7.2",
-      "category": "ps5_saves",
+      "category": "Files & Saves",
       "checksum": "4fc8c5def618a15826c52bc04dfac8597be02488835fd1b2ab70300fbe9aa24d",
-      "stars": 21,
-      "owner": "earthonion",
-      "icon": "https://avatars.githubusercontent.com/u/3332298?v=4"
+      "author": "earthonion",
+      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
       "id": "garlic-worker-garlic-worker-ps5",
@@ -251,11 +237,10 @@
       "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
       "last_update": "2026-12-01",
       "version": "v1.7.2",
-      "category": "ps5_saves",
+      "category": "Files & Saves",
       "checksum": "c46ca845a03822c5c587b5fc0bc013587931d739d8c11bd9db0faf883a7c9381",
-      "stars": 21,
-      "owner": "earthonion",
-      "icon": "https://avatars.githubusercontent.com/u/3332298?v=4"
+      "author": "earthonion",
+      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
       "id": "ps5-usb-formatierer",
@@ -267,11 +252,10 @@
       "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
       "last_update": "2026-12-01",
       "version": "v2.6.74",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "996982f49f7320b27b19fb7f93aeedebd084ddb54c31e67fedec06b7f65979fb",
-      "stars": 15,
-      "owner": "strongt1me",
-      "icon": "https://avatars.githubusercontent.com/u/279990554?v=4"
+      "author": "strongt1me",
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "ps5-payload-manager",
@@ -283,11 +267,10 @@
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "last_update": "2026-11-30",
       "version": "v0.6.5",
-      "category": "ps5_hen_loader",
+      "category": "System & Jailbreak",
       "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
-      "stars": 943,
-      "owner": "itsPLK",
-      "icon": "https://avatars.githubusercontent.com/u/209955039?v=4"
+      "author": "itsPLK",
+      "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
       "id": "autokstuff",
@@ -299,11 +282,10 @@
       "description": "Automatically pause Kstuff when running homebrew games on your PS5 using the Kstuff",
       "last_update": "2026-11-29",
       "version": "v1.5",
-      "category": "ps5_kstuff",
+      "category": "System & Jailbreak",
       "checksum": "940e145830571ce733e24b4e82b31bc13219ef8f5921c98927fa73c698307600",
-      "stars": 19,
-      "owner": "sunnyqeen",
-      "icon": "https://avatars.githubusercontent.com/u/649698?v=4"
+      "author": "sunnyqeen",
+      "icon_key": "8078da88d254f6b7fa0baf2f17b39415d1247c7defbc147dbaab6d0a1c77f155"
     },
     {
       "id": "genplusgxps5",
@@ -315,11 +297,10 @@
       "description": "Port of Genesis-Plus-GX for PS5",
       "last_update": "2026-11-29",
       "version": "v2.2.2",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "c1902688add945de0a029302cdef80b5328a6cc7f8d1d14e254329110cc907c7",
-      "stars": 15,
-      "owner": "MisterTemaki",
-      "icon": "https://avatars.githubusercontent.com/u/18176348?v=4"
+      "author": "MisterTemaki",
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "ps5-dump-forge",
@@ -331,11 +312,10 @@
       "description": "A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself.",
       "last_update": "2026-11-29",
       "version": "v0.6.1",
-      "category": "ps5_game_dump",
+      "category": "Games",
       "checksum": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac",
-      "stars": 645,
-      "owner": "quer3q",
-      "icon": "https://avatars.githubusercontent.com/u/63728788?v=4"
+      "author": "quer3q",
+      "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
       "id": "ps5debug-ng",
@@ -347,11 +327,10 @@
       "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. GPL-3.",
       "last_update": "2026-11-29",
       "version": "1.3.3",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
-      "stars": 209,
-      "owner": "OpenSourcereR-dev",
-      "icon": "https://avatars.githubusercontent.com/u/5753365?v=4"
+      "author": "OpenSourcereR-dev",
+      "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
     },
     {
       "id": "ps5droid",
@@ -363,11 +342,10 @@
       "description": "Android games on your PS5",
       "last_update": "2026-11-29",
       "version": "v1.0.7",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "cd39f39c70aa535da901f3efe967905bd5a2da1f1c172ba2c663742e7059d867",
-      "stars": 89,
-      "owner": "aarvsn",
-      "icon": "https://avatars.githubusercontent.com/u/234900867?v=4"
+      "author": "aarvsn",
+      "icon_key": "b3f4a55ea9aa6abd9110fe38fa4b218b4fe77f9250d1c8f2bf6e6fbd9842c00f"
     },
     {
       "id": "ps5sx2-ps5sx2installer",
@@ -379,11 +357,10 @@
       "description": "A port of PCSX2 for PS5",
       "last_update": "2026-11-29",
       "version": "vk-285-355",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
-      "stars": 1729,
-      "owner": "Swordpdf",
-      "icon": "https://avatars.githubusercontent.com/u/201261494?v=4"
+      "author": "Swordpdf",
+      "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
       "id": "ps5sx2-ps5sxhelper",
@@ -395,11 +372,10 @@
       "description": "A port of PCSX2 for PS5",
       "last_update": "2026-11-29",
       "version": "vk-285-355",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
-      "stars": 1729,
-      "owner": "Swordpdf",
-      "icon": "https://avatars.githubusercontent.com/u/201261494?v=4"
+      "author": "Swordpdf",
+      "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
       "id": "ps5sx2-ps5sxhelper-no-data-mount",
@@ -411,11 +387,10 @@
       "description": "A port of PCSX2 for PS5",
       "last_update": "2026-11-29",
       "version": "vk-285-355",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
-      "stars": 1729,
-      "owner": "Swordpdf",
-      "icon": "https://avatars.githubusercontent.com/u/201261494?v=4"
+      "author": "Swordpdf",
+      "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
       "id": "ps5-cleanup",
@@ -427,11 +402,10 @@
       "description": "Clean up a jailbroken PS5 like new, no reinstall.",
       "last_update": "2026-11-28",
       "version": "v1.4",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "b696f850b31dabd63b3942327a58c0ca65056bda8b3fe74c695e1792f80cb114",
-      "stars": 160,
-      "owner": "xXBneutzerNameXx",
-      "icon": "https://avatars.githubusercontent.com/u/223144107?v=4"
+      "author": "xXBneutzerNameXx",
+      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
       "id": "ps5library",
@@ -443,11 +417,10 @@
       "description": "Native PS5Library console storefront. Frontend source and automated ELF builds.",
       "last_update": "2026-11-28",
       "version": "v0.2.109",
-      "category": "ps5_freeshop",
+      "category": "Games",
       "checksum": "e6a77df6fca3e23e59bd9be65c2da9fb03e793a38902c66b4208ca29287a11a1",
-      "stars": 50,
-      "owner": "rdiol12",
-      "icon": "https://avatars.githubusercontent.com/u/90111760?v=4"
+      "author": "rdiol12",
+      "icon_key": "e1b4957b1ddae5684b2ea918501f79c4539477a5d047b05bad6e378ae22866df"
     },
     {
       "id": "zftpd-zftpd-ps4-v1-7-1",
@@ -459,11 +432,10 @@
       "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
       "last_update": "2026-11-27",
       "version": "v1.7.1",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "92f379841cf00f1ab813e64a47885c5a3797b0774bec9b631a6577914bcfaa79",
-      "stars": 144,
-      "owner": "seregonwar",
-      "icon": "https://avatars.githubusercontent.com/u/109359355?v=4"
+      "author": "seregonwar",
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
       "id": "zftpd-zftpd-ps4-zhttp-v1-7-1",
@@ -475,11 +447,10 @@
       "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
       "last_update": "2026-11-27",
       "version": "v1.7.1",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "d7eddc1b4ca374d1b4a4ab2aeaad45e13202a1e32fe78722485cc11877388be9",
-      "stars": 144,
-      "owner": "seregonwar",
-      "icon": "https://avatars.githubusercontent.com/u/109359355?v=4"
+      "author": "seregonwar",
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
       "id": "zftpd-zftpd-ps5-v1-7-1",
@@ -491,11 +462,10 @@
       "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
       "last_update": "2026-11-27",
       "version": "v1.7.1",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1",
-      "stars": 144,
-      "owner": "seregonwar",
-      "icon": "https://avatars.githubusercontent.com/u/109359355?v=4"
+      "author": "seregonwar",
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
       "id": "zftpd-zftpd-ps5-zhttp-v1-7-1",
@@ -507,11 +477,10 @@
       "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
       "last_update": "2026-11-27",
       "version": "v1.7.1",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf",
-      "stars": 144,
-      "owner": "seregonwar",
-      "icon": "https://avatars.githubusercontent.com/u/109359355?v=4"
+      "author": "seregonwar",
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
       "id": "ps5-playkaraoke-player",
@@ -523,11 +492,10 @@
       "description": "Karaoke player for jailbroken PS5: CDG and MP4, real-time key change, singer rotation and song requests from phones via QR code.",
       "last_update": "2026-11-26",
       "version": "v0.3.0",
-      "category": "ps5_audio_utility",
+      "category": "Utilities & Tools",
       "checksum": "5391b4c829e162a37698155d05a1d86ceb9b2f816b1076c7da40e4848f64388e",
-      "stars": 6,
-      "owner": "PlayKaraoke",
-      "icon": "https://avatars.githubusercontent.com/u/341722506?v=4"
+      "author": "PlayKaraoke",
+      "icon_key": "7c13582e4c0aea4b90325f40bb5215ea620d71c6f72b0940432191aafd0c2539"
     },
     {
       "id": "ps5-web-file-manager-web-file-mgr-v1-15",
@@ -539,11 +507,10 @@
       "description": "A file manager for PS5 with a web UI.",
       "last_update": "2026-11-26",
       "version": "v1.15",
-      "category": "ps5_file_explorer",
+      "category": "Files & Saves",
       "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
-      "stars": 411,
-      "owner": "owendswang",
-      "icon": "https://avatars.githubusercontent.com/u/9076865?v=4"
+      "author": "owendswang",
+      "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
       "id": "ps5-web-file-manager-wfm-7zip-helper",
@@ -555,11 +522,10 @@
       "description": "A file manager for PS5 with a web UI.",
       "last_update": "2026-11-26",
       "version": "v1.15",
-      "category": "ps5_file_explorer",
+      "category": "Files & Saves",
       "checksum": "6acc2972d358dfc92b5ac66cf8cb9ca8613c096bde56ce790077a6831fb17825",
-      "stars": 411,
-      "owner": "owendswang",
-      "icon": "https://avatars.githubusercontent.com/u/9076865?v=4"
+      "author": "owendswang",
+      "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
       "id": "common-fps-for-ps5",
@@ -571,11 +537,10 @@
       "description": "Common FPS for PS5 v1.0.0  First public stable release.  Universal real-time FPS overlay for PS4 and PS5 games on PS5.  This release includes both a standalone ELF and an etaHEN plugin.",
       "last_update": "2026-11-25",
       "version": "v1.2.6",
-      "category": "PS5_Overlay",
+      "category": "Monitoring & Debugging",
       "checksum": "9b647d6f38d395beaf613c1311d41bda72216cfc381fb17ec62ed4b6943eef5a",
-      "stars": 45,
-      "owner": "porhe911",
-      "icon": "https://avatars.githubusercontent.com/u/114869553?v=4"
+      "author": "porhe911",
+      "icon_key": "21a41aa8f9e3727b9a48d2ccd4727b8466cd8e9af3f31fc8d6e06e37ebfc790e"
     },
     {
       "id": "mediaplayerclassicps5",
@@ -587,11 +552,10 @@
       "description": "Media Player Classic Home Cinema as a native PS5 app (FFmpeg)",
       "last_update": "2026-11-25",
       "version": "v1.7.1",
-      "category": "ps5_video_player",
+      "category": "Utilities & Tools",
       "checksum": "1763401f7d4c5adaeb1e192e21d61e55bcc53b70da6b3cd88d5731c7459503d3",
-      "stars": 14,
-      "owner": "MisterTemaki",
-      "icon": "https://avatars.githubusercontent.com/u/18176348?v=4"
+      "author": "MisterTemaki",
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "neoenabler",
@@ -603,11 +567,10 @@
       "description": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
       "last_update": "2026-11-25",
       "version": "v0.7.1-experimental",
-      "category": "ps5_game_dump",
+      "category": "Games",
       "checksum": "0be44a3d2f5f60550167844da991aafa859f733358077a1e45ee6cb77c1c064a",
-      "stars": 256,
-      "owner": "gasb07",
-      "icon": "https://avatars.githubusercontent.com/u/6545051?v=4"
+      "author": "gasb07",
+      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
       "id": "ps5-cachyos",
@@ -619,11 +582,10 @@
       "description": "Ready-to-flash CachyOS image for jailbroken PS5: SteamOS-style Gaming Mode, 1440p 144 Hz, HDR, FreeSync",
       "last_update": "2026-11-25",
       "version": "image-2026-11-26",
-      "category": "ps5_linux",
+      "category": "Loaders",
       "checksum": "779b341d3697526db6efb2ddc78212daa04d86694096eb86b9855f9b732c4ee3",
-      "stars": 105,
-      "owner": "abrocoma",
-      "icon": "https://avatars.githubusercontent.com/u/347972348?v=4"
+      "author": "abrocoma",
+      "icon_key": "0d1104152e323fafacca123beb7bcc68eb4d3f667037a80c66b5e94837246ed4"
     },
     {
       "id": "psxterm-psxtermd-ps4",
@@ -635,11 +597,10 @@
       "description": "Remote interactive terminal environment for exploited PlayStation 4 and PlayStation 5 systems.",
       "last_update": "2026-11-24",
       "version": "nightly-20261124-g75643a5-r45331343568",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "4eefe9980649deb3085a8413a8d8b15eccd86c2504ad389467ab83edb9aedf08",
-      "stars": 17,
-      "owner": "seregonwar",
-      "icon": "https://avatars.githubusercontent.com/u/109359355?v=4"
+      "author": "seregonwar",
+      "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
     {
       "id": "psxterm-psxtermd-ps5",
@@ -651,11 +612,10 @@
       "description": "Remote interactive terminal environment for exploited PlayStation 4 and PlayStation 5 systems.",
       "last_update": "2026-11-24",
       "version": "nightly-20261124-g75643a5-r45331343568",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "495bdd0f9120e202cf1539a83aff2f7979b0c34afc2ce44eefd1ee6716a2db67",
-      "stars": 17,
-      "owner": "seregonwar",
-      "icon": "https://avatars.githubusercontent.com/u/109359355?v=4"
+      "author": "seregonwar",
+      "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
     {
       "id": "orbit-store-ps5",
@@ -667,11 +627,10 @@
       "description": "A modern PS5 download manager with a native TV app, phone controls and Orbit Zero for Mac, Windows and Linux.",
       "last_update": "2026-11-23",
       "version": "v1.9.7",
-      "category": "ps5_freeshop",
+      "category": "Games",
       "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
-      "stars": 1514,
-      "owner": "saawant12",
-      "icon": "https://avatars.githubusercontent.com/u/148706913?v=4"
+      "author": "saawant12",
+      "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
       "id": "ps5-webkit-autoloader",
@@ -683,11 +642,10 @@
       "description": "An automated payload loader for exploited PS5 consoles",
       "last_update": "2026-11-23",
       "version": "v0.8.4",
-      "category": "ps5-webkit-autoloader",
+      "category": "Loaders",
       "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6",
-      "stars": 1804,
-      "owner": "itsPLK",
-      "icon": "https://avatars.githubusercontent.com/u/209955039?v=4"
+      "author": "itsPLK",
+      "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
     },
     {
       "id": "ps5-ntfs-browser",
@@ -699,11 +657,10 @@
       "description": "PS5-NTFS-BROWSER",
       "last_update": "2026-11-22",
       "version": "v1.4.0",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "e2e0b1f6b3501edf703a25fdafb0b08b3e1b9568de11c581a42b1fc953d35fb0",
-      "stars": 39,
-      "owner": "abcde6543",
-      "icon": "https://avatars.githubusercontent.com/u/347891874?v=4"
+      "author": "abcde6543",
+      "icon_key": "770b59ec9c9477cb4bdf22b8af6c78c118ca1a11ebb415102714806d6fd29d0c"
     },
     {
       "id": "fceummps5",
@@ -715,11 +672,10 @@
       "description": "Port of FCEUmm for PS5",
       "last_update": "2026-11-20",
       "version": "v1.2",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "e7786fd8eb9abf14d9f0442a7103aab8a5dd34dda1388a54e5245b69f3354844",
-      "stars": 4,
-      "owner": "MisterTemaki",
-      "icon": "https://avatars.githubusercontent.com/u/18176348?v=4"
+      "author": "MisterTemaki",
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "elfldr",
@@ -731,11 +687,10 @@
       "description": "An ELF loader for jailbroken PS5s that accepts payloads on port 9021",
       "last_update": "2026-11-19",
       "version": "v0.28",
-      "category": "ps5_server",
+      "category": "Loaders",
       "checksum": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458",
-      "stars": 207,
-      "owner": "ps5-payload-dev",
-      "icon": "https://avatars.githubusercontent.com/u/166182419?v=4"
+      "author": "ps5-payload-dev",
+      "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
       "id": "hearbridge-ps5",
@@ -747,11 +702,10 @@
       "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
       "last_update": "2026-11-19",
       "version": "v1.4.3",
-      "category": "ps5_audio_utility",
+      "category": "Utilities & Tools",
       "checksum": "cc3ed39ee208ab76d0da2b3e99596a7037474f6d7238f98452c23130bdc7f379",
-      "stars": 243,
-      "owner": "X-F1REBALL-X",
-      "icon": "https://avatars.githubusercontent.com/u/55192632?v=4"
+      "author": "X-F1REBALL-X",
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "ps5-ezremote-client",
@@ -763,11 +717,10 @@
       "description": "",
       "last_update": "2026-11-18",
       "version": "2.22",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "ae5b9593ef9f94b9b8a9eeed794119009d716cb4c32039ec750c5167ad7943da",
-      "stars": 87,
-      "owner": "cy33hc",
-      "icon": "https://avatars.githubusercontent.com/u/4947747?v=4"
+      "author": "cy33hc",
+      "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
     },
     {
       "id": "wk-store-wk-store-restore-v1-2-4",
@@ -779,11 +732,10 @@
       "description": "PS5 jailbreak installed on the Store tile. Runs Relapse from the home screen, then opens Elf Launcher.",
       "last_update": "2026-11-18",
       "version": "v1.2.4",
-      "category": "ps5-webkit-autoloader",
+      "category": "Loaders",
       "checksum": "f58603b88d247c54d4d627c211549d3d25ea7fcf7a2f0706cad5329afdc21f86",
-      "stars": 50,
-      "owner": "X-F1REBALL-X",
-      "icon": "https://avatars.githubusercontent.com/u/55192632?v=4"
+      "author": "X-F1REBALL-X",
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "wk-store-wk-store-v1-2-4",
@@ -795,11 +747,10 @@
       "description": "PS5 jailbreak installed on the Store tile. Runs Relapse from the home screen, then opens Elf Launcher.",
       "last_update": "2026-11-18",
       "version": "v1.2.4",
-      "category": "ps5-webkit-autoloader",
+      "category": "Loaders",
       "checksum": "b1745b94445ffcc348dfd96158433b4ef8981917ad4c2da664828dbc4487b088",
-      "stars": 50,
-      "owner": "X-F1REBALL-X",
-      "icon": "https://avatars.githubusercontent.com/u/55192632?v=4"
+      "author": "X-F1REBALL-X",
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "playbridge",
@@ -811,11 +762,10 @@
       "description": "Your PS5 games, video and audio on your Windows PC, at up to 4K, with GPU video, Gaming Mode and instant replay. Open Payload Manager, launch PlayBridge, and connect. Tested on firmware 13.60.",
       "last_update": "2026-11-17",
       "version": "v1.9.0",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "cd2c2b3e5b681361a1e195495cefc2f4eed995d961548b9457493daf225dd505",
-      "stars": 43,
-      "owner": "ramalhoboss",
-      "icon": "https://avatars.githubusercontent.com/u/80594976?v=4"
+      "author": "ramalhoboss",
+      "icon_key": "91f952028ff752a170446d70e285200117627d42572836cf7bccdfb388248c06"
     },
     {
       "id": "swanstationps5",
@@ -827,11 +777,10 @@
       "description": "SwanStationPS5: a PlayStation 1 emulator running natively on jailbroken PS5, based on SwanStation.  https://discord.gg/Drx8tsqq3B",
       "last_update": "2026-11-17",
       "version": "1.6.6",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "f91922d10437855f177034aa14d75a58fb6473bfb4840dadf4e8eb91d515f4fd",
-      "stars": 124,
-      "owner": "darkxex",
-      "icon": "https://avatars.githubusercontent.com/u/17991404?v=4"
+      "author": "darkxex",
+      "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
       "id": "prosperomgr",
@@ -843,11 +792,10 @@
       "description": "All-In-One manager for your PS5!",
       "last_update": "2026-11-15",
       "version": "v1.2.1",
-      "category": "ps5_hen_loader",
+      "category": "System & Jailbreak",
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
-      "stars": 409,
-      "owner": "notmaj0r",
-      "icon": "https://avatars.githubusercontent.com/u/253086874?v=4"
+      "author": "notmaj0r",
+      "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
       "id": "orbit-play-ps5",
@@ -859,11 +807,10 @@
       "description": "Remote Play for jailbroken PS5s on Mac, Windows and Linux. Play at home without PSN sign-in, or away from home over a direct, encrypted connection. Supports local PS5 accounts and sets up Remote Play for you.",
       "last_update": "2026-11-14",
       "version": "v0.8.1",
-      "category": "PS5_Remote",
+      "category": "Networking & Servers",
       "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
-      "stars": 55,
-      "owner": "saawant12",
-      "icon": "https://avatars.githubusercontent.com/u/148706913?v=4"
+      "author": "saawant12",
+      "icon_key": "a034c5341fb8048dbf310ddf93e3bd0d43223c73594898807e30d44f043682f3"
     },
     {
       "id": "ps5-patchdl",
@@ -875,11 +822,10 @@
       "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
       "last_update": "2026-11-14",
       "version": "v0.3.13",
-      "category": "ps5_game_dump",
+      "category": "Games",
       "checksum": "257cce632b9ad701094dad3f8c0206ff87ab6b417415a57ebfd558c5ee3b0c50",
-      "stars": 344,
-      "owner": "knutwurst",
-      "icon": "https://avatars.githubusercontent.com/u/36196269?v=4"
+      "author": "knutwurst",
+      "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
     },
     {
       "id": "memdbg-memdbg-ps4",
@@ -891,11 +837,10 @@
       "description": "MemDBG is a high-performance memory debugging and inspection suite designed for PlayStation 4 and PlayStation 5 homebrew research environments.",
       "last_update": "2026-11-13",
       "version": "nightly-20261112-g6e31144",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "1bbc659ebc82c309203fbb261666bb3d9802dcd7a20fbee3563f458eedd02b26",
-      "stars": 45,
-      "owner": "seregonwar",
-      "icon": "https://avatars.githubusercontent.com/u/109359355?v=4"
+      "author": "seregonwar",
+      "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
     {
       "id": "memdbg-memdbg-ps5",
@@ -907,11 +852,10 @@
       "description": "MemDBG is a high-performance memory debugging and inspection suite designed for PlayStation 4 and PlayStation 5 homebrew research environments.",
       "last_update": "2026-11-13",
       "version": "nightly-20261112-g6e31144",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "d2d8565c7c83b1d1dfe5d66471b5941b164d21854eee6a1b2e1d945eed383cbb",
-      "stars": 45,
-      "owner": "seregonwar",
-      "icon": "https://avatars.githubusercontent.com/u/109359355?v=4"
+      "author": "seregonwar",
+      "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
     {
       "id": "ps4mount",
@@ -923,11 +867,10 @@
       "description": "Allows for PKG games on USB external devices to mount on jailbroken PS5s without installing on internal storage or PS5 formatted USB storage",
       "last_update": "2026-11-13",
       "version": "v0.8.0",
-      "category": "ps5_game_dump",
+      "category": "Games",
       "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
-      "stars": 252,
-      "owner": "gasb07",
-      "icon": "https://avatars.githubusercontent.com/u/6545051?v=4"
+      "author": "gasb07",
+      "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
     },
     {
       "id": "ps5-tabshifter",
@@ -939,11 +882,10 @@
       "description": "Standalone PS5 on-console payload to move apps between Games/Media tabs and hide offline PSN bloatware (Universal FW 5.00 – 13.60)",
       "last_update": "2026-11-13",
       "version": "v1.4.0",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
-      "stars": 116,
-      "owner": "xvvulcanvx",
-      "icon": "https://avatars.githubusercontent.com/u/335660230?v=4"
+      "author": "xvvulcanvx",
+      "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
     },
     {
       "id": "elf-launcher",
@@ -955,11 +897,10 @@
       "description": "Home screen and browser ELF payload launcher for a jailbroken PS5.",
       "last_update": "2026-11-12",
       "version": "v2.1.6",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "5c4a9c3146cf7ac14ce0dab35358eb5ab9cd17c647735d9fcd0932913ac2a9d2",
-      "stars": 23,
-      "owner": "X-F1REBALL-X",
-      "icon": "https://avatars.githubusercontent.com/u/55192632?v=4"
+      "author": "X-F1REBALL-X",
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "drivehop",
@@ -971,11 +912,10 @@
       "description": "Polished dual-pane game storage manager for jailbroken PS5 consoles.",
       "last_update": "2026-11-10",
       "version": "v0.9.1",
-      "category": "ps5_file_explorer",
+      "category": "Files & Saves",
       "checksum": "ac7f2605c8d1606c9221228cae0a615e1f64a94f3ed26f207df9c86123bd49ed",
-      "stars": 8,
-      "owner": "oso7735",
-      "icon": "https://avatars.githubusercontent.com/u/340267912?v=4"
+      "author": "oso7735",
+      "icon_key": "8c7767292524a3ea8ec2d1e10a782c8c34fab9766ca1d7f8ae41135c0043c12e"
     },
     {
       "id": "fbneo-ps5",
@@ -987,11 +927,10 @@
       "description": "Port of Final Burn Neo for PS5",
       "last_update": "2026-11-10",
       "version": "v2.4",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "cc666b4a6282ad3c49182e28e7356934b444d661372d450a42521a34ce39a41e",
-      "stars": 18,
-      "owner": "MisterTemaki",
-      "icon": "https://avatars.githubusercontent.com/u/18176348?v=4"
+      "author": "MisterTemaki",
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "home5",
@@ -1003,11 +942,10 @@
       "description": "Home Assistant on a jailbroken PS5: rooms, lights, blinds, thermostats and scenes with the DualSense. L2/R2 dim lights, the light bar follows them. Rooms rearranged on the PS5 only.",
       "last_update": "2026-11-10",
       "version": "1.1.0-shortcuts-test4",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "e7f3fe65a93496353a5af59bc985a9429adc55ee049c47a8868605a8b9928f4b",
-      "stars": 2,
-      "owner": "bornaradusin",
-      "icon": "https://avatars.githubusercontent.com/u/43745159?v=4"
+      "author": "bornaradusin",
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "liveshell-liveshell",
@@ -1019,11 +957,10 @@
       "description": "Animated backgrounds for PS5 home screen.",
       "last_update": "2026-11-10",
       "version": "v1.7.0",
-      "category": "ps5_themes-avatars",
+      "category": "Utilities & Tools",
       "checksum": "c16ddbdf5e84698281a5a18b48be4b1d3d9e153e704bcb6b8eaabe2c27fe95eb",
-      "stars": 228,
-      "owner": "ZiZc3",
-      "icon": "https://avatars.githubusercontent.com/u/60833584?v=4"
+      "author": "ZiZc3",
+      "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
       "id": "liveshell-liveshell-fast",
@@ -1035,11 +972,10 @@
       "description": "Animated backgrounds for PS5 home screen.",
       "last_update": "2026-11-10",
       "version": "v1.7.0",
-      "category": "ps5_themes-avatars",
+      "category": "Utilities & Tools",
       "checksum": "f67778c0130c56eaf6aed73f65c45282f719a4e8dfb890e4361b5c3b313299ab",
-      "stars": 228,
-      "owner": "ZiZc3",
-      "icon": "https://avatars.githubusercontent.com/u/60833584?v=4"
+      "author": "ZiZc3",
+      "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
       "id": "ps5-web-browser-fullscreen-web-browser-fullscreen-v0-1b",
@@ -1051,11 +987,10 @@
       "description": "Make PS5 web browser opens in fullscreen mode.",
       "last_update": "2026-11-10",
       "version": "v0.1b",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
-      "stars": 28,
-      "owner": "owendswang",
-      "icon": "https://avatars.githubusercontent.com/u/9076865?v=4"
+      "author": "owendswang",
+      "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
       "id": "ps5-web-browser-fullscreen-web-browser-restore-v0-1b",
@@ -1067,11 +1002,10 @@
       "description": "Make PS5 web browser opens in fullscreen mode.",
       "last_update": "2026-11-10",
       "version": "v0.1b",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "337035a591c05ee8ffc41a5c94acec1cc9d6dfba266e78af89e503f1e18936a3",
-      "stars": 28,
-      "owner": "owendswang",
-      "icon": "https://avatars.githubusercontent.com/u/9076865?v=4"
+      "author": "owendswang",
+      "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
       "id": "vlc",
@@ -1083,11 +1017,10 @@
       "description": "VLC for PS5.",
       "last_update": "2026-11-10",
       "version": "v0.6.1",
-      "category": "ps5_video_player",
+      "category": "Utilities & Tools",
       "checksum": "31c8a3479937e310f758d36d87c937c91ae942921fa4645473b3d228a7d88959",
-      "stars": 78,
-      "owner": "ZiZc3",
-      "icon": "https://avatars.githubusercontent.com/u/60833584?v=4"
+      "author": "ZiZc3",
+      "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
       "id": "bluev",
@@ -1099,11 +1032,10 @@
       "description": "Bluetooth audio for PS5: stream the console's sound to Bluetooth speakers and headphones",
       "last_update": "2026-11-09",
       "version": "v0.5.0",
-      "category": "ps5_audio_utility",
+      "category": "Utilities & Tools",
       "checksum": "16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8",
-      "stars": 57,
-      "owner": "0xZ3n0x",
-      "icon": "https://avatars.githubusercontent.com/u/122238023?v=4"
+      "author": "0xZ3n0x",
+      "icon_key": "7a865b9f9db964c2e5c273d89d670b658204ae48f83c55e774dd1628bcac3488"
     },
     {
       "id": "ps5-suite",
@@ -1115,11 +1047,10 @@
       "description": "All-in-one PS5 management suite — ~280 MB/s parallel file transfer, game mounting, saves & media, live system monitor, PKG install + FPKG conversion, shell, fan & memory tools. Works with etaHEN & Kstuff. Avalonia client for Windows, Linux, macOS & Android.",
       "last_update": "2026-11-09",
       "version": "v8.1.1",
-      "category": "pc_apps",
+      "category": "Utilities & Tools",
       "checksum": "5ced382872a503e43db856076c319113a00a25fdddf747e3e575813c9f565237",
-      "stars": 116,
-      "owner": "manos555555",
-      "icon": "https://avatars.githubusercontent.com/u/43485303?v=4"
+      "author": "manos555555",
+      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a"
     },
     {
       "id": "ftpsrv-ftpsrv-ps5-install",
@@ -1131,11 +1062,10 @@
       "description": "An FTP server for jailbroken PS4s and PS5s",
       "last_update": "2026-11-08",
       "version": "v0.22",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "5e845b93dac8906f15f72dbe5b3ee07d3a4c47474a3afd4126d8ba4a280b106d",
-      "stars": 251,
-      "owner": "ps5-payload-dev",
-      "icon": "https://avatars.githubusercontent.com/u/166182419?v=4"
+      "author": "ps5-payload-dev",
+      "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
       "id": "ps5-payload-dev-ftpsrv-ftpsrv-ps4",
@@ -1147,11 +1077,10 @@
       "description": "An FTP server for jailbroken PS4s and PS5s",
       "last_update": "2026-11-08",
       "version": "v0.22",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "50a5d2bb188a825eedce13b4d3ca92f5c6c71852f591f1506860fd30d6f45363",
-      "stars": 251,
-      "owner": "ps5-payload-dev",
-      "icon": "https://avatars.githubusercontent.com/u/166182419?v=4"
+      "author": "ps5-payload-dev",
+      "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
       "id": "ps5-payload-dev-ftpsrv-ftpsrv-ps5",
@@ -1163,11 +1092,10 @@
       "description": "An FTP server for jailbroken PS4s and PS5s",
       "last_update": "2026-11-08",
       "version": "v0.22",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
-      "stars": 251,
-      "owner": "ps5-payload-dev",
-      "icon": "https://avatars.githubusercontent.com/u/166182419?v=4"
+      "author": "ps5-payload-dev",
+      "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
       "id": "shadowmountplus",
@@ -1179,11 +1107,10 @@
       "description": "Automated background auto-mounter payload for jailbroken PS5 consoles. Detects, mounts, and installs game backups from internal or external storage, with support for UFS, exFAT, PFS, and nested compressed PFS containers.",
       "last_update": "2026-11-08",
       "version": "1.7beta12",
-      "category": "ps5_game_dump",
+      "category": "Games",
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
-      "stars": 1648,
-      "owner": "drakmor",
-      "icon": "https://avatars.githubusercontent.com/u/1344732?v=4"
+      "author": "drakmor",
+      "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
       "id": "mirrorpsx",
@@ -1195,11 +1122,10 @@
       "description": "",
       "last_update": "2026-11-07",
       "version": "nightly-20261106-g212f3469f7f7",
-      "category": "ps5_video_player",
+      "category": "Utilities & Tools",
       "checksum": "f6767fe6cf16284d1cd89cdd439579012bfa1799f0d1adc01b09e1b3b162b1e6",
-      "stars": 4,
-      "owner": "seregonwar",
-      "icon": "https://avatars.githubusercontent.com/u/109359355?v=4"
+      "author": "seregonwar",
+      "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
     {
       "id": "gwen-replay-ps5",
@@ -1211,11 +1137,10 @@
       "description": "PS5 gameplay recorder by tenten1824. One ELF for firmware 7.01, 10.01, 13.20 Pro and 13.60, with video, screenshots, controller shortcuts and one shared local PC library on port 8787.",
       "last_update": "2026-11-04",
       "version": "v0.9.2",
-      "category": "Recomp",
+      "category": "Games",
       "checksum": "605de0fa37d359a7fb0b20da14c8628f5428358ef67454d147b71da4a4380d3a",
-      "stars": 0,
-      "owner": "Tenten1824",
-      "icon": "https://avatars.githubusercontent.com/u/346024886?v=4"
+      "author": "Tenten1824",
+      "icon_key": "c636f30ad415940120de42f5343d60dcf7e925eafd329cddf896498a4516ba69"
     },
     {
       "id": "ps5-network-mounting",
@@ -1227,11 +1152,10 @@
       "description": "",
       "last_update": "2026-11-04",
       "version": "v2.1.0",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "b682aeca0f95271540ebca049ed2523dec9caaeb837edd6fba17969df72bfd02",
-      "stars": 19,
-      "owner": "sweenyxsky-oss",
-      "icon": "https://avatars.githubusercontent.com/u/280921083?v=4"
+      "author": "sweenyxsky-oss",
+      "icon_key": "18825ee2d0105278d8065bd384416736862ae354a421737f1a8d727d87d93603"
     },
     {
       "id": "cheatrunner",
@@ -1243,11 +1167,10 @@
       "description": "A web-based Cheats & Patches for PS5!",
       "last_update": "2026-11-03",
       "version": "v0.18.1",
-      "category": "PS5_Cheat",
+      "category": "Games",
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
-      "stars": 340,
-      "owner": "notmaj0r",
-      "icon": "https://avatars.githubusercontent.com/u/253086874?v=4"
+      "author": "notmaj0r",
+      "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
       "id": "elf2jb-elf2jb-host",
@@ -1259,11 +1182,10 @@
       "description": "standalone ns2jb host for jailbroken ps5 consoles",
       "last_update": "2026-11-03",
       "version": "v0.1.6",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "39ff6e278440b097ab70e11ab827895460398737c426c22b134c6e39d30a3ecf",
-      "stars": 40,
-      "owner": "cpypwn",
-      "icon": "https://avatars.githubusercontent.com/u/5100258?v=4"
+      "author": "cpypwn",
+      "icon_key": "fee722f2087e5b1d3e2f95ca0f478cf7974a5acb70ba9625dcdbca51078f4338"
     },
     {
       "id": "elf2jb-elf2jb-open-browser",
@@ -1275,11 +1197,10 @@
       "description": "standalone ns2jb host for jailbroken ps5 consoles",
       "last_update": "2026-11-03",
       "version": "v0.1.6",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "dac62fc2767c57a80993492d84a885ba9afe34e5ec64ba9c398adff679295123",
-      "stars": 40,
-      "owner": "cpypwn",
-      "icon": "https://avatars.githubusercontent.com/u/5100258?v=4"
+      "author": "cpypwn",
+      "icon_key": "fee722f2087e5b1d3e2f95ca0f478cf7974a5acb70ba9625dcdbca51078f4338"
     },
     {
       "id": "hush",
@@ -1291,11 +1212,10 @@
       "description": "Turns off the PlayStation 5's continuous recent-gameplay recording. With nothing encoded, there is nothing for the console to save.",
       "last_update": "2026-11-03",
       "version": "v1.1.1",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
-      "stars": 26,
-      "owner": "disco-trooper",
-      "icon": "https://avatars.githubusercontent.com/u/52171149?v=4"
+      "author": "disco-trooper",
+      "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {
       "id": "hyperhen",
@@ -1307,11 +1227,10 @@
       "description": "",
       "last_update": "2026-11-03",
       "version": "HYPERHEN_V0_9_5",
-      "category": "ps5_hen_loader",
+      "category": "System & Jailbreak",
       "checksum": "dbdecc6187bd43a1f3e84c47874c50c8546673accc969918340c7522a3bb299e",
-      "stars": 260,
-      "owner": "Michele-M-Media",
-      "icon": "https://avatars.githubusercontent.com/u/197989904?v=4"
+      "author": "Michele-M-Media",
+      "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
     },
     {
       "id": "12-xx-linux-loader-pro-beta-linux-loader-pro-aio",
@@ -1323,11 +1242,10 @@
       "description": "PS5 Pro 12.xx Linux loader — AIO and per-firmware builds with source",
       "last_update": "2026-11-02",
       "version": "v1.0-pro",
-      "category": "ps5_linux",
+      "category": "Loaders",
       "checksum": "3f61a85ddb8751cad71bb4eb1bc16b9ce43f0dd2a469be8e86ea9b0bb8a846aa",
-      "stars": 2,
-      "owner": "Wigglez-sudo",
-      "icon": "https://avatars.githubusercontent.com/u/149416763?v=4"
+      "author": "Wigglez-sudo",
+      "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
       "id": "12-xx-linux-loader-pro-beta-ps5-linux-loader-1200-pro",
@@ -1339,11 +1257,10 @@
       "description": "PS5 Pro 12.xx Linux loader — AIO and per-firmware builds with source",
       "last_update": "2026-11-02",
       "version": "v1.0-pro",
-      "category": "ps5_linux",
+      "category": "Loaders",
       "checksum": "f6990e6ba719605cb1623248574a5a70279f72c25c3f812387f611b1759a0122",
-      "stars": 2,
-      "owner": "Wigglez-sudo",
-      "icon": "https://avatars.githubusercontent.com/u/149416763?v=4"
+      "author": "Wigglez-sudo",
+      "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
       "id": "12-xx-linux-loader-pro-beta-ps5-linux-loader-1202-pro",
@@ -1355,11 +1272,10 @@
       "description": "PS5 Pro 12.xx Linux loader — AIO and per-firmware builds with source",
       "last_update": "2026-11-02",
       "version": "v1.0-pro",
-      "category": "ps5_linux",
+      "category": "Loaders",
       "checksum": "8d3ad127bd79f20a4413b2fc9e1938fcd778b0ad9e5515494f1b4b5ddd30be4e",
-      "stars": 2,
-      "owner": "Wigglez-sudo",
-      "icon": "https://avatars.githubusercontent.com/u/149416763?v=4"
+      "author": "Wigglez-sudo",
+      "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
       "id": "12-xx-linux-loader-pro-beta-ps5-linux-loader-1220-pro",
@@ -1371,11 +1287,10 @@
       "description": "PS5 Pro 12.xx Linux loader — AIO and per-firmware builds with source",
       "last_update": "2026-11-02",
       "version": "v1.0-pro",
-      "category": "ps5_linux",
+      "category": "Loaders",
       "checksum": "7c57d2faf47f794c9efdd91d2e86cce53a8f94a18bb3845a2a6eaa803f6407d5",
-      "stars": 2,
-      "owner": "Wigglez-sudo",
-      "icon": "https://avatars.githubusercontent.com/u/149416763?v=4"
+      "author": "Wigglez-sudo",
+      "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
       "id": "12-xx-linux-loader-pro-beta-ps5-linux-loader-1240-pro",
@@ -1387,11 +1302,10 @@
       "description": "PS5 Pro 12.xx Linux loader — AIO and per-firmware builds with source",
       "last_update": "2026-11-02",
       "version": "v1.0-pro",
-      "category": "ps5_linux",
+      "category": "Loaders",
       "checksum": "3f9648b183bd7b43dcc9c1e35a580bf12ff87f59d72bdd49b0c216f80f157b76",
-      "stars": 2,
-      "owner": "Wigglez-sudo",
-      "icon": "https://avatars.githubusercontent.com/u/149416763?v=4"
+      "author": "Wigglez-sudo",
+      "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
       "id": "12-xx-linux-loader-pro-beta-ps5-linux-loader-1260-pro",
@@ -1403,11 +1317,10 @@
       "description": "PS5 Pro 12.xx Linux loader — AIO and per-firmware builds with source",
       "last_update": "2026-11-02",
       "version": "v1.0-pro",
-      "category": "ps5_linux",
+      "category": "Loaders",
       "checksum": "17b5041d29fe02461a4aefff0d2aeddaad71da7623eec0fa57084ea3df2be386",
-      "stars": 2,
-      "owner": "Wigglez-sudo",
-      "icon": "https://avatars.githubusercontent.com/u/149416763?v=4"
+      "author": "Wigglez-sudo",
+      "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
       "id": "12-xx-linux-loader-pro-beta-ps5-linux-loader-1270-pro",
@@ -1419,11 +1332,10 @@
       "description": "PS5 Pro 12.xx Linux loader — AIO and per-firmware builds with source",
       "last_update": "2026-11-02",
       "version": "v1.0-pro",
-      "category": "ps5_linux",
+      "category": "Loaders",
       "checksum": "b252dc718ee2a22b8951a344671c6402498885704a6cef407cf057fde2b59e4b",
-      "stars": 2,
-      "owner": "Wigglez-sudo",
-      "icon": "https://avatars.githubusercontent.com/u/149416763?v=4"
+      "author": "Wigglez-sudo",
+      "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
       "id": "etahen-13-60",
@@ -1435,11 +1347,10 @@
       "description": "Unofficial etaHEN 2.5B Unified build with kstuff-lite aaf921e, fixing PS4-format homebrew launch compatibility on PS5 firmware 13.60.",
       "last_update": "2026-11-02",
       "version": "v2.5B-13.60-kstuff-aaf921e",
-      "category": "ps5_hen_loader",
+      "category": "System & Jailbreak",
       "checksum": "0cce7da6fba48665bc05633f2c6378cc711daaee86859560450cc5a236fbbd70",
-      "stars": 14,
-      "owner": "mushidani",
-      "icon": "https://avatars.githubusercontent.com/u/79801434?v=4"
+      "author": "mushidani",
+      "icon_key": "786e8a51810e9d8f3415e437825ee7b2b070d6c7a648e4cab5289bce02277f6a"
     },
     {
       "id": "sprxdump",
@@ -1451,11 +1362,10 @@
       "description": "Read-only PS5 process and decrypted module (SPRX/SELF) dumper with VA<->offset index. ",
       "last_update": "2026-11-02",
       "version": "v1.0.0",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "f37aafe6fd2b605612f6cb2230d44424018ce7817856c391d1916a6e9caf515d",
-      "stars": 6,
-      "owner": "seregonwar",
-      "icon": "https://avatars.githubusercontent.com/u/109359355?v=4"
+      "author": "seregonwar",
+      "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
     {
       "id": "codex-ps5",
@@ -1467,11 +1377,10 @@
       "description": "Native Codex assistant for jailbroken PS5, with local voice transcription and console tools",
       "last_update": "2026-11-01",
       "version": "v0.0.5",
-      "category": "ps5_ia",
+      "category": "Utilities & Tools",
       "checksum": "5b1c2c397d7789f8c2e0cf863d1761984af52a77ad2640bbe6a495b24b6445d0",
-      "stars": 1,
-      "owner": "Portablelle",
-      "icon": "https://avatars.githubusercontent.com/u/15817250?v=4"
+      "author": "Portablelle",
+      "icon_key": "94cce40324ab910d2cb64601c8710d3d6319639dc2857b1e7851c07c79516afb"
     },
     {
       "id": "ps5-youtube-update-blocker",
@@ -1483,11 +1392,10 @@
       "description": "PS5 payload that blocks YouTube updates by patching appinfo.db in place, universal: US/EU/JP.",
       "last_update": "2026-11-01",
       "version": "v1.0",
-      "category": "ps5_dns",
+      "category": "Networking & Servers",
       "checksum": "482bfa89f67030b8bfa600df14d6925848fdc1aa76777d49d0cb36462005cee8",
-      "stars": 39,
-      "owner": "Forte500",
-      "icon": "https://avatars.githubusercontent.com/u/96947707?v=4"
+      "author": "Forte500",
+      "icon_key": "b6f01608e67336829ea2b594a13c745ffc8878bfe94ca088e636e5f7a4927ade"
     },
     {
       "id": "glint",
@@ -1499,11 +1407,10 @@
       "description": "Watch, hear and record a jailbroken PS5 on your Windows PC with low latency.",
       "last_update": "2026-10-31",
       "version": "v1.3",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "127261aef8888d71b008dc0cebf3a1d8179fae77dae9368ac2388218eac7171f",
-      "stars": 20,
-      "owner": "MiladRTX",
-      "icon": "https://avatars.githubusercontent.com/u/123564736?v=4"
+      "author": "MiladRTX",
+      "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
       "id": "mandrake",
@@ -1515,11 +1422,10 @@
       "description": "Nightshade Station: Oliv3rmoon's release of SwanStationPS5 (darkxex), the PS1 emulator for PS5 homebrew built on SwanStation, in Nightshade's black and red.",
       "last_update": "2026-10-31",
       "version": "1.8.1",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "ce59bc04e405bac3418ac0d199e83d00f144fdfddc5996dde6372019a46e6407",
-      "stars": 1,
-      "owner": "Oliv3rmoon",
-      "icon": "https://avatars.githubusercontent.com/u/165517657?v=4"
+      "author": "Oliv3rmoon",
+      "icon_key": "f4d021d4d5ffac61c4085f581399f24896029e53c14fb94c533044870325495e"
     },
     {
       "id": "playshell",
@@ -1531,11 +1437,10 @@
       "description": "Retro Emulators inside the PS5 home screen.",
       "last_update": "2026-10-31",
       "version": "0.1",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "8af6c1b1a83caadd83e2e1dbdf4f5decd1aa3b6dfd02951672b11df960f9bff2",
-      "stars": 5,
-      "owner": "ZiZc3",
-      "icon": "https://avatars.githubusercontent.com/u/60833584?v=4"
+      "author": "ZiZc3",
+      "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
       "id": "ps5-bdclone",
@@ -1547,11 +1452,10 @@
       "description": "PS5 payload to make a backups of your blu ray movies",
       "last_update": "2026-10-31",
       "version": "v1.5",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "440240b15768757dbd2dbe59137fe1cbed35ab3f5c06459609476da803da4656",
-      "stars": 1,
-      "owner": "TheRadziu",
-      "icon": "https://avatars.githubusercontent.com/u/7728545?v=4"
+      "author": "TheRadziu",
+      "icon_key": "73fe66606cf81433c58c496a81370ced3f1a740ec0d08a5acc415794b782fd3e"
     },
     {
       "id": "ps5-smbd",
@@ -1563,11 +1467,10 @@
       "description": "The PS5's /data and /mnt as Windows shares (SMB2/3), from a payload",
       "last_update": "2026-10-31",
       "version": "v0.3.0",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "577ae81e1e6214d74934b7de39a19bd515f30bf76cb0958233092b5d6dfa8dff",
-      "stars": 8,
-      "owner": "Marice",
-      "icon": "https://avatars.githubusercontent.com/u/1991600?v=4"
+      "author": "Marice",
+      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
       "id": "snes9xps5",
@@ -1579,11 +1482,10 @@
       "description": "Port of Snes9x 1.63 for PS5",
       "last_update": "2026-10-31",
       "version": "v2.11",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "bb3d2fcb53500551bf9b0314444939fee08970c29ef11f07bbe12737bd8c9c83",
-      "stars": 69,
-      "owner": "MisterTemaki",
-      "icon": "https://avatars.githubusercontent.com/u/18176348?v=4"
+      "author": "MisterTemaki",
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "storetilehider-ps5",
@@ -1595,11 +1497,10 @@
       "description": "Hide the \"PlayStation Store\" and \"All Apps\" tiles from the home screen of PS5",
       "last_update": "2026-10-31",
       "version": "0.1",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "a992f2ae64af06c6273d9baecbc3a5881aa1937d58493c5c7af8bac9870c3ca6",
-      "stars": 7,
-      "owner": "freefelt",
-      "icon": "https://avatars.githubusercontent.com/u/9737848?v=4"
+      "author": "freefelt",
+      "icon_key": "5f16fabec1630e17047eece369ae7ec2968ab000ae13ea1150ea2aae00ae352f"
     },
     {
       "id": "ddd-status",
@@ -1611,11 +1512,10 @@
       "description": "shows pairing status of ps5 detatchable disk drive",
       "last_update": "2026-10-30",
       "version": "latest",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "851f735e1dd5ae6371af716d80996c96f5ebbb9cd38fd2065a20e5cf23e927ad",
-      "stars": 19,
-      "owner": "earthonion",
-      "icon": "https://avatars.githubusercontent.com/u/3332298?v=4"
+      "author": "earthonion",
+      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
       "id": "kdump-ps5",
@@ -1627,11 +1527,10 @@
       "description": "dumps ps5 kernel to usb",
       "last_update": "2026-10-30",
       "version": "latest",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "e3bfbb57030ea7a346a039f19e39b033813eebeefe49161caac6c0b1c1acca45",
-      "stars": 24,
-      "owner": "earthonion",
-      "icon": "https://avatars.githubusercontent.com/u/3332298?v=4"
+      "author": "earthonion",
+      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
       "id": "module-dumper",
@@ -1643,11 +1542,10 @@
       "description": "Dump files from ps5 to usb",
       "last_update": "2026-10-30",
       "version": "latest",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "d974caee20a5f8045fa530b5b6922489322ed0ac3e90f95a5b1894fb86ae3452",
-      "stars": 5,
-      "owner": "earthonion",
-      "icon": "https://avatars.githubusercontent.com/u/3332298?v=4"
+      "author": "earthonion",
+      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
       "id": "ps5-theme-ps5-theme",
@@ -1659,11 +1557,10 @@
       "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
       "last_update": "2026-10-30",
       "version": "v1.80",
-      "category": "ps5_themes-avatars",
+      "category": "Utilities & Tools",
       "checksum": "e27473f0f5d3a9c544ed075f3f0a0e831377e0ab5e6316dce81ad732a99c04eb",
-      "stars": 44,
-      "owner": "Blaze414",
-      "icon": "https://avatars.githubusercontent.com/u/139882679?v=4"
+      "author": "Blaze414",
+      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
       "id": "ps5-theme-ps5-theme-stop",
@@ -1675,11 +1572,10 @@
       "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
       "last_update": "2026-10-30",
       "version": "v1.80",
-      "category": "ps5_themes-avatars",
+      "category": "Utilities & Tools",
       "checksum": "90a1ee926eba4277e1ed2827191151872e4d113de0c566614db51d1b4506230c",
-      "stars": 44,
-      "owner": "Blaze414",
-      "icon": "https://avatars.githubusercontent.com/u/139882679?v=4"
+      "author": "Blaze414",
+      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
       "id": "stellaps5",
@@ -1691,11 +1587,10 @@
       "description": "Port of Stella (Atari 2600), Atari 5200, 7800 and Lynx as a native PS5 app",
       "last_update": "2026-10-30",
       "version": "v1.0.2",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "a535c696d65f38674ab76505c75eff54657fe3d0ca5f4eaab1352eb352236b59",
-      "stars": 2,
-      "owner": "MisterTemaki",
-      "icon": "https://avatars.githubusercontent.com/u/18176348?v=4"
+      "author": "MisterTemaki",
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "ps5-mango",
@@ -1707,11 +1602,10 @@
       "description": "PS5 Web File Manager (Mango build)",
       "last_update": "2026-10-29",
       "version": "v1.1",
-      "category": "ps5_file_explorer",
+      "category": "Files & Saves",
       "checksum": "4add7a06623e276e320ee67b9d43f1929e9a370273b60e9253717af52da7e04b",
-      "stars": 6,
-      "owner": "LisherSong",
-      "icon": "https://avatars.githubusercontent.com/u/132209017?v=4"
+      "author": "LisherSong",
+      "icon_key": "7ca468324bb38c8ecbc69dad0b444fbadf61e987bfa4ac940b8cf10dc2102c90"
     },
     {
       "id": "ps5-unified-autoloader",
@@ -1723,11 +1617,10 @@
       "description": "",
       "last_update": "2026-10-29",
       "version": "v0.1.7-abc3b82",
-      "category": "ps5_hen_loader",
+      "category": "System & Jailbreak",
       "checksum": "cc6a464ceaa23472cc35d557efe60a5fc3f8ebd46cf1a84790c04a2be9c5bee1",
-      "stars": 51,
-      "owner": "itsPLK",
-      "icon": "https://avatars.githubusercontent.com/u/209955039?v=4"
+      "author": "itsPLK",
+      "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
       "id": "blackwiresmb",
@@ -1739,11 +1632,10 @@
       "description": " PS5 - PC SMB share.",
       "last_update": "2026-10-28",
       "version": "v0.3.0-beta.3",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "8cebe80fa2510b581df5fa2602ce42bacdccc61cae82a21b3e699954248352a7",
-      "stars": 25,
-      "owner": "XXD3V3L0P3RXX",
-      "icon": "https://avatars.githubusercontent.com/u/346175137?v=4"
+      "author": "XXD3V3L0P3RXX",
+      "icon_key": "0e439d8eece306a264998796d089c8eb76fdc06b4392197231e82206c8f6562c"
     },
     {
       "id": "hldrive",
@@ -1755,11 +1647,10 @@
       "description": "Gerenciador homebrew de arquivos para PS5 com Google Drive publico, downloads para o console e interface web. Versao experimental.",
       "last_update": "2026-10-28",
       "version": "v1.1.3-rc.1",
-      "category": "ps5_freeshop",
+      "category": "Games",
       "checksum": "f7c10fc6988375070f5207c9a33c8a29fe68e047bd95b7309f9073d0fa4393ae",
-      "stars": 5,
-      "owner": "louro2023",
-      "icon": "https://avatars.githubusercontent.com/u/133230210?v=4"
+      "author": "louro2023",
+      "icon_key": "9a4ad6e33224cd9a01833e06bb445008d9e33030c3ba5cd2f6df2fd9a2d3f036"
     },
     {
       "id": "homehider",
@@ -1771,11 +1662,10 @@
       "description": "A PS5 .elf Payload File that can edit/modify App Icons, App Background, Animated Background, App Name, Hide Apps, and Make Folders",
       "last_update": "2026-10-28",
       "version": "RELEASE-V2.1",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "ba4e135e11a2528048b1b5c21c252fed450c59a156203ff765e7bbffb82265ac",
-      "stars": 29,
-      "owner": "Euphoric-Dev",
-      "icon": "https://avatars.githubusercontent.com/u/347142401?v=4"
+      "author": "Euphoric-Dev",
+      "icon_key": "2a44bff046f3e7ba4dc59fd804bcbfce1e5c88052b0f8a09ef965851a517a49d"
     },
     {
       "id": "nayeplmtools-nayeplmtools-0-6-3-197-ga",
@@ -1787,11 +1677,10 @@
       "description": "NayePlmTools — PS5 Payload Manager 中文分支（CN-FORK）：游戏改名/存档管理/背景音乐/主屏排序等增强",
       "last_update": "2026-10-28",
       "version": "v0.6.3.197",
-      "category": "ps5_hen_loader",
+      "category": "System & Jailbreak",
       "checksum": "ff3706183d09f0b3184ec2931b50def116e67bf33fab1cfc1dbfb7d1f3304b86",
-      "stars": 2,
-      "owner": "naye1120",
-      "icon": "https://avatars.githubusercontent.com/u/54530974?v=4"
+      "author": "naye1120",
+      "icon_key": "c41d181d667ce538f8ddfcedb2e95e9b198946a377b8d1e9f5612872094a0a91"
     },
     {
       "id": "nayeplmtools-nayeplmtools-0-6-3-197-me",
@@ -1803,11 +1692,10 @@
       "description": "NayePlmTools — PS5 Payload Manager 中文分支（CN-FORK）：游戏改名/存档管理/背景音乐/主屏排序等增强",
       "last_update": "2026-10-28",
       "version": "v0.6.3.197",
-      "category": "ps5_hen_loader",
+      "category": "System & Jailbreak",
       "checksum": "9bc0d980e00fe48c8a02e521d76bdb0e8bb38c8d35c44b97d17bf3739b465ae2",
-      "stars": 2,
-      "owner": "naye1120",
-      "icon": "https://avatars.githubusercontent.com/u/54530974?v=4"
+      "author": "naye1120",
+      "icon_key": "c41d181d667ce538f8ddfcedb2e95e9b198946a377b8d1e9f5612872094a0a91"
     },
     {
       "id": "breeze",
@@ -1819,11 +1707,10 @@
       "description": "Custom fan curve for the PS5: a payload with a web panel and a home screen app. Live CPU and GPU temps, 24-hour history and presets.",
       "last_update": "2026-10-26",
       "version": "v1.9.1",
-      "category": "ps5_fan",
+      "category": "System & Jailbreak",
       "checksum": "7f6720795036c51025ddaef5692f62cda3988c67c7c338e3b617b9c98d36cff3",
-      "stars": 53,
-      "owner": "MiladRTX",
-      "icon": "https://avatars.githubusercontent.com/u/123564736?v=4"
+      "author": "MiladRTX",
+      "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
       "id": "12-xx-linux-loader",
@@ -1835,11 +1722,10 @@
       "description": "Working Linux Loader For PS5 Firmware 12.00/12.02/12.20/12.40/12.60/12.70 — Phat and Slim",
       "last_update": "2026-10-24",
       "version": "12.xx",
-      "category": "ps5_linux",
+      "category": "Loaders",
       "checksum": "42349dd534b3779e6b94e0c5679f984f3ec0266dd4e0dcd8640875f680ec2450",
-      "stars": 55,
-      "owner": "Wigglez-sudo",
-      "icon": "https://avatars.githubusercontent.com/u/149416763?v=4"
+      "author": "Wigglez-sudo",
+      "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
       "id": "anycontroller",
@@ -1851,11 +1737,10 @@
       "description": "Use Switch Pro and Xbox/XInput controllers on a jailbroken PS5 as a virtual DualSense",
       "last_update": "2026-10-24",
       "version": "v0.1.0",
-      "category": "ps5_pad_utility",
+      "category": "Utilities & Tools",
       "checksum": "4a5f08d13cd7250e5af041bd1e35839ecaf95495d54ff10088ccab59352a06e3",
-      "stars": 21,
-      "owner": "BallerIsLeet",
-      "icon": "https://avatars.githubusercontent.com/u/138079832?v=4"
+      "author": "BallerIsLeet",
+      "icon_key": "7e98bf991e1a3a421bb30a9cee9049cea1964effb7a2003dfb1ee7a880ac57cc"
     },
     {
       "id": "beetlepceps5",
@@ -1867,11 +1752,10 @@
       "description": "Port of Beetle PCE (Mednafen) as a native PS5 app: PC Engine / TurboGrafx-16, SuperGrafx, CD-ROM², Super CD-ROM², Arcade Card and TurboGrafx-CD in one emulator.",
       "last_update": "2026-10-24",
       "version": "v1.1.1",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "0afc6b15767e79ed40201b77bd21f1c5272430cd2d8ad7a062d69450884a1c1a",
-      "stars": 3,
-      "owner": "MisterTemaki",
-      "icon": "https://avatars.githubusercontent.com/u/18176348?v=4"
+      "author": "MisterTemaki",
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "bfpilot",
@@ -1883,11 +1767,10 @@
       "description": "Lightweight PS5 file manager | browser based",
       "last_update": "2026-10-24",
       "version": "v0.4.9",
-      "category": "ps5_file_explorer",
+      "category": "Files & Saves",
       "checksum": "b9226a4321de09d434579d651b9fdbb5ce0ccbe5c65f86bb2e951c324da4df9f",
-      "stars": 72,
-      "owner": "ItsBlurf",
-      "icon": "https://avatars.githubusercontent.com/u/192821704?v=4"
+      "author": "ItsBlurf",
+      "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
     },
     {
       "id": "ps5-lockshellui",
@@ -1899,11 +1782,10 @@
       "description": "Locks the PS5 ShellUI icons to their predefined configuration",
       "last_update": "2026-10-24",
       "version": "v1.0.1",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "7ff24f54d70277babc7ff10d143020be97daaf0b559fd07429fc19f6e99e5536",
-      "stars": 9,
-      "owner": "fluffy-godzilla",
-      "icon": "https://avatars.githubusercontent.com/u/5330039?v=4"
+      "author": "fluffy-godzilla",
+      "icon_key": "9154fe831f9b0fe2614c9c7af5d8768a04457dd195caf4ed2222b633b4b03483"
     },
     {
       "id": "playtime",
@@ -1915,11 +1797,10 @@
       "description": "A PS5 ELF payload that serves a web page listing every installed game, shows how long each one has been played, and lets you edit the play time.",
       "last_update": "2026-10-23",
       "version": "v1.0.0",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "69cc6df2296c9a1fe5f9099700f362e99ca56c5da38496c0b27ceab2beb4d4d5",
-      "stars": 19,
-      "owner": "ghost1372",
-      "icon": "https://avatars.githubusercontent.com/u/9213496?v=4"
+      "author": "ghost1372",
+      "icon_key": "97f3679c86ac9d4a7b5fd93a79a3e6111503386b74ca137caddbc8bf71cbd40a"
     },
     {
       "id": "ps5-homeassistant",
@@ -1931,11 +1812,10 @@
       "description": "Your jailbroken PS5 as a Home Assistant device: a payload that publishes temperatures, power, FPS and the game over MQTT, and shows notifications from Home Assistant on the TV",
       "last_update": "2026-10-23",
       "version": "v0.3.0",
-      "category": "ps5_utility",
+      "category": "Monitoring & Debugging",
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
-      "stars": 13,
-      "owner": "Marice",
-      "icon": "https://avatars.githubusercontent.com/u/1991600?v=4"
+      "author": "Marice",
+      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
       "id": "ps5-solobridge",
@@ -1947,11 +1827,10 @@
       "description": "PS5 game + system audio on a Focusrite Scarlett Solo (UAC2) over USB - resident payload for jailbroken PS5",
       "last_update": "2026-10-22",
       "version": "v0.1.2-test1",
-      "category": "ps5_audio_utility",
+      "category": "Utilities & Tools",
       "checksum": "a703c8cf315f5e522fccca94de46ebfb95b79e4f08ad8f6a1792e97648682369",
-      "stars": 1,
-      "owner": "hebiii994",
-      "icon": "https://avatars.githubusercontent.com/u/195545109?v=4"
+      "author": "hebiii994",
+      "icon_key": "c903e6b7c34911a034f352a053cff48d28144f9d023881e02d169d8f631273dc"
     },
     {
       "id": "ps5x360",
@@ -1963,11 +1842,10 @@
       "description": "Experimental Xbox 360 emulator for PlayStation 5, built on Xenia Canary with native audio, DualSense input and RADV Vulkan graphics.",
       "last_update": "2026-10-22",
       "version": "v1.0.2",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "4a0250329e63b376f620511c4b6e2c6a2eb959e056824abde27947bf53f07b59",
-      "stars": 426,
-      "owner": "BrinooTk",
-      "icon": "https://avatars.githubusercontent.com/u/126296596?v=4"
+      "author": "BrinooTk",
+      "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
       "id": "poords4-poords4",
@@ -1979,11 +1857,10 @@
       "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
       "last_update": "2026-10-21",
       "version": "v0.2.0",
-      "category": "ps5_pad_utility",
+      "category": "Utilities & Tools",
       "checksum": "c5f257ca2bf2f95949d09f95dd6feb3353b2ad37e24c972d09fccc3beb11301c",
-      "stars": 153,
-      "owner": "ItsBlurf",
-      "icon": "https://avatars.githubusercontent.com/u/192821704?v=4"
+      "author": "ItsBlurf",
+      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
       "id": "poords4-poords4-status",
@@ -1995,11 +1872,10 @@
       "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
       "last_update": "2026-10-21",
       "version": "v0.2.0",
-      "category": "ps5_pad_utility",
+      "category": "Utilities & Tools",
       "checksum": "100a21631a86a1fed456d822bb923012252575adf9cb0ca8e5346ccdacb38da5",
-      "stars": 153,
-      "owner": "ItsBlurf",
-      "icon": "https://avatars.githubusercontent.com/u/192821704?v=4"
+      "author": "ItsBlurf",
+      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
       "id": "poords4-poords4-stop",
@@ -2011,11 +1887,10 @@
       "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
       "last_update": "2026-10-21",
       "version": "v0.2.0",
-      "category": "ps5_pad_utility",
+      "category": "Utilities & Tools",
       "checksum": "fab1ad04daf8346e5952c115f3a08621598d29e222ff80e328a14e73a0f968c8",
-      "stars": 153,
-      "owner": "ItsBlurf",
-      "icon": "https://avatars.githubusercontent.com/u/192821704?v=4"
+      "author": "ItsBlurf",
+      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
       "id": "ps5-linux-loader-1160",
@@ -2027,11 +1902,10 @@
       "description": "Linux payload implementing HV exploits to run a custom bootloader",
       "last_update": "2026-10-21",
       "version": "V313",
-      "category": "ps5_linux",
+      "category": "Loaders",
       "checksum": "1c80b040c5a808b3f09418728424a875d5598fe6b2a5d68adeb4db5979a7541a",
-      "stars": 6,
-      "owner": "sajadsrc",
-      "icon": "https://avatars.githubusercontent.com/u/233990191?v=4"
+      "author": "sajadsrc",
+      "icon_key": "5a0065ceaa690554e9a4cb84bb639d162759be3756cd2c2815910c28311e2788"
     },
     {
       "id": "librepadps5",
@@ -2043,11 +1917,10 @@
       "description": "Use your gamepad on PS5. Configurable USB and opt-in Bluetooth controllers with a LAN dashboard.",
       "last_update": "2026-10-20",
       "version": "v1.1.6",
-      "category": "ps5_pad_utility",
+      "category": "Utilities & Tools",
       "checksum": "9feabb53297aed906d7f7583829d9224dca56f42f41b65057150b5970cc13e8e",
-      "stars": 7,
-      "owner": "arwebSE",
-      "icon": "https://avatars.githubusercontent.com/u/999456?v=4"
+      "author": "arwebSE",
+      "icon_key": "be69d8f5788c45c5105b2d1c534b8a2ec86e9fa253d8402c180b1259c8986860"
     },
     {
       "id": "ps5-ezremote-server",
@@ -2059,11 +1932,10 @@
       "description": "",
       "last_update": "2026-10-20",
       "version": "1.13",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807",
-      "stars": 8,
-      "owner": "cy33hc",
-      "icon": "https://avatars.githubusercontent.com/u/4947747?v=4"
+      "author": "cy33hc",
+      "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
     },
     {
       "id": "ps5-exporter",
@@ -2075,11 +1947,10 @@
       "description": "Prometheus exporter payload for a jailbroken PS5: temperatures, uptime, storage and ShadowMountPlus game state on /metrics",
       "last_update": "2026-10-19",
       "version": "v0.3.1",
-      "category": "ps5_utility",
+      "category": "Monitoring & Debugging",
       "checksum": "ff0c36333ba44da20a05039f148b644225edfeeac80e7c12006f767681739862",
-      "stars": 14,
-      "owner": "Marice",
-      "icon": "https://avatars.githubusercontent.com/u/1991600?v=4"
+      "author": "Marice",
+      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
       "id": "ps5-signal-ps5-signal",
@@ -2091,11 +1962,10 @@
       "description": "PS5 background payload that plays beep tunes and LED colour patterns for homebrew, through a small HTTP API on 127.0.0.1",
       "last_update": "2026-10-19",
       "version": "v0.2.1",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "823d0f602b010dd137104f8ccfb08334688b48a8299782c8346dc1ce00620786",
-      "stars": 5,
-      "owner": "Marice",
-      "icon": "https://avatars.githubusercontent.com/u/1991600?v=4"
+      "author": "Marice",
+      "icon_key": "ce7f9e8a2ca8769cefbde29ccb00b0a62005786fe0338cf05878ea735cf93404"
     },
     {
       "id": "ps5-signal-ps5-signal-dev",
@@ -2107,11 +1977,10 @@
       "description": "PS5 background payload that plays beep tunes and LED colour patterns for homebrew, through a small HTTP API on 127.0.0.1",
       "last_update": "2026-10-19",
       "version": "v0.2.1",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "db96cdfcc382fb9d2e1cefa4e725c2739d7c780b82666edd15603fe8bbe3809e",
-      "stars": 5,
-      "owner": "Marice",
-      "icon": "https://avatars.githubusercontent.com/u/1991600?v=4"
+      "author": "Marice",
+      "icon_key": "ce7f9e8a2ca8769cefbde29ccb00b0a62005786fe0338cf05878ea735cf93404"
     },
     {
       "id": "ps5-new-overlay-overlay-payload",
@@ -2123,11 +1992,10 @@
       "description": "Standalone in-game telemetry overlay for PlayStation 5 (Jailbreak) with real-time hardware monitoring, built-in Web configuration panel, and 12 live metrics",
       "last_update": "2026-10-18",
       "version": "v1.0.19",
-      "category": "PS5_Overlay",
+      "category": "Monitoring & Debugging",
       "checksum": "d663a8eb3756994a3f409a9a8624f838c4755f2924b8c936f62101920acfd285",
-      "stars": 59,
-      "owner": "smoxa",
-      "icon": "https://avatars.githubusercontent.com/u/25540186?v=4"
+      "author": "smoxa",
+      "icon_key": "6299cc27d0e06424f8e6bc8bcdc2d5e563c5804269057e7f1f3ca98b9f29946d"
     },
     {
       "id": "ps5-new-overlay-ps5-overlay-kus-v1-0-19",
@@ -2139,11 +2007,10 @@
       "description": "Standalone in-game telemetry overlay for PlayStation 5 (Jailbreak) with real-time hardware monitoring, built-in Web configuration panel, and 12 live metrics",
       "last_update": "2026-10-18",
       "version": "v1.0.19",
-      "category": "PS5_Overlay",
+      "category": "Monitoring & Debugging",
       "checksum": "fbb798d01fa413ca0d04b81ff9c719e1da0535e4145858459d9982e163b975d1",
-      "stars": 59,
-      "owner": "smoxa",
-      "icon": "https://avatars.githubusercontent.com/u/25540186?v=4"
+      "author": "smoxa",
+      "icon_key": "6299cc27d0e06424f8e6bc8bcdc2d5e563c5804269057e7f1f3ca98b9f29946d"
     },
     {
       "id": "kabuki-ps5",
@@ -2155,11 +2022,10 @@
       "description": "Kabuki: a native ShellUI control-centre overlay for the PS5 that homebrew can add tiles to",
       "last_update": "2026-10-17",
       "version": "v0.2.0-rc.1",
-      "category": "ps5_themes-avatars",
+      "category": "Utilities & Tools",
       "checksum": "26419aa77b22c177b42032fb0af2c139823c4918ae046395e5a7eb50ee4ac0c6",
-      "stars": 24,
-      "owner": "stupiditytries",
-      "icon": "https://avatars.githubusercontent.com/u/337236368?v=4"
+      "author": "stupiditytries",
+      "icon_key": "0c6b71dfe8d77d3a15e87abce46b0c365f48ce91aaec0655026a15ff6a2e09a9"
     },
     {
       "id": "ps5-stream8",
@@ -2171,11 +2037,10 @@
       "description": "PS5 hardware H.264 game streaming prototype for firmware 13.60",
       "last_update": "2026-10-17",
       "version": "v0.4.2",
-      "category": "ps5_cloud_gaming",
+      "category": "Networking & Servers",
       "checksum": "3b059dda9333b7f615d7ac9138d74a2563ea617e1f2872a19a6a984aebc458ed",
-      "stars": 4,
-      "owner": "lescanotomas",
-      "icon": "https://avatars.githubusercontent.com/u/72823457?v=4"
+      "author": "lescanotomas",
+      "icon_key": "e51101c0ae43d732795a17494ef3a2ca0928ec3807f4c28772704e2ad7eb25e3"
     },
     {
       "id": "omega-dashboard",
@@ -2187,11 +2052,10 @@
       "description": "Open-source replacement Home for homebrew-enabled consoles: open-source homebrew Store, customization, music and radio, phone remote, party chat, 27 languages. No piracy: no games, no game catalogues, no connection with Overdrive. Client (C/SDL2) + self-hostable server (Node.js).",
       "last_update": "2026-10-16",
       "version": "v2026.10.16.1",
-      "category": "ps5_hen_loader",
+      "category": "System & Jailbreak",
       "checksum": "34562f26cd6dc778ac34aff2b1d056ef69bc24720eea9cd35d503373942b1f2c",
-      "stars": 53,
-      "owner": "TheCriicom",
-      "icon": "https://avatars.githubusercontent.com/u/37643992?v=4"
+      "author": "TheCriicom",
+      "icon_key": "4aa11724fc74d5c112b81b1a422da5b33b643168624f0f7aa95d746d99493e84"
     },
     {
       "id": "ps5-60fps",
@@ -2203,11 +2067,10 @@
       "description": "",
       "last_update": "2026-10-16",
       "version": "v1.0.0",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
-      "stars": 157,
-      "owner": "eladharels",
-      "icon": "https://avatars.githubusercontent.com/u/209666346?v=4"
+      "author": "eladharels",
+      "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
     },
     {
       "id": "ps5-netdis",
@@ -2219,11 +2082,10 @@
       "description": "",
       "last_update": "2026-10-16",
       "version": "v1.0.0",
-      "category": "ps5_dns",
+      "category": "Networking & Servers",
       "checksum": "9b635ff7aacd785ff79c09d17c3734fd0427d0a7c644abb7f8bea4093420c534",
-      "stars": 2,
-      "owner": "eladharels",
-      "icon": "https://avatars.githubusercontent.com/u/209666346?v=4"
+      "author": "eladharels",
+      "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
     },
     {
       "id": "titaniapy",
@@ -2235,11 +2097,10 @@
       "description": "This is RESEARCH until Stated other wise.  ",
       "last_update": "2026-10-15",
       "version": "Alpha_V1",
-      "category": "pc_apps",
+      "category": "Utilities & Tools",
       "checksum": "5b8c58b48646839e81238874274bd2e0c3017494caddcb5482b9c83fa8bdc910",
-      "stars": 8,
-      "owner": "deepkicks",
-      "icon": "https://avatars.githubusercontent.com/u/77412763?v=4"
+      "author": "deepkicks",
+      "icon_key": "5d963100e6158c8d94354dd839ccb78d64b4bad6784daaf657d653c4c3296ab0"
     },
     {
       "id": "exfat2ampr",
@@ -2251,11 +2112,10 @@
       "description": "Convert PS5 game dumps to AMPR LZ4, right on the console. Made by V-10, LZ4 format by DLPSGAME.",
       "last_update": "2026-10-14",
       "version": "v1.104",
-      "category": "ps5_game_dump",
+      "category": "Games",
       "checksum": "ffc0956937077c29d7afdf60c9a01b62fa23034d2b50013608139b57f8b90d16",
-      "stars": 31,
-      "owner": "exFAT2AMPR",
-      "icon": "https://avatars.githubusercontent.com/u/48408514?v=4"
+      "author": "exFAT2AMPR",
+      "icon_key": "9042ba39880b13d6300f627cf8bb691ab6caab0393e722af98bd82d716a41274"
     },
     {
       "id": "plinux5-ng-plinux5-ng",
@@ -2267,11 +2127,10 @@
       "description": "PS5 Linux for high FW's (8.xx, 9.xx, 10.xx, 11.xx, 12.xx, 13.xx)",
       "last_update": "2026-10-14",
       "version": "v0.1.0",
-      "category": "ps5_linux",
+      "category": "Loaders",
       "checksum": "f7f4872dd37d8f497c76a959d2e61a443a3948ca82a608325ed7dd0aa20f7853",
-      "stars": 189,
-      "owner": "pLabs5",
-      "icon": "https://avatars.githubusercontent.com/u/338325878?v=4"
+      "author": "pLabs5",
+      "icon_key": "3d6e666635cf1c5aaa559d7ff9fe26995be1397339fab7a739ec97dd61e54974"
     },
     {
       "id": "plinux5-ng-plinux5-ng-offsets",
@@ -2283,11 +2142,10 @@
       "description": "PS5 Linux for high FW's (8.xx, 9.xx, 10.xx, 11.xx, 12.xx, 13.xx)",
       "last_update": "2026-10-14",
       "version": "v0.1.0",
-      "category": "ps5_linux",
+      "category": "Loaders",
       "checksum": "585e403b2238c488031d506834770cea6acd283eb7804a84b14d15b1a9df416d",
-      "stars": 189,
-      "owner": "pLabs5",
-      "icon": "https://avatars.githubusercontent.com/u/338325878?v=4"
+      "author": "pLabs5",
+      "icon_key": "3d6e666635cf1c5aaa559d7ff9fe26995be1397339fab7a739ec97dd61e54974"
     },
     {
       "id": "ps5-devtools",
@@ -2299,11 +2157,10 @@
       "description": "Crash reports and memory graphs for homebrew on a jailbroken PS5: a resident payload that records every crash with backtraces and graphs each title's memory, with a dashboard on your network.",
       "last_update": "2026-10-14",
       "version": "v0.1.0",
-      "category": "pc-ps5-dev",
+      "category": "Utilities & Tools",
       "checksum": "f5289ed268a0549d593ffcdca41ce86312ccaf76995ceea3dd48b076a6c8fc0b",
-      "stars": 7,
-      "owner": "griches",
-      "icon": "https://avatars.githubusercontent.com/u/798117?v=4"
+      "author": "griches",
+      "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
       "id": "hearbridge-browser",
@@ -2315,11 +2172,10 @@
       "description": "Stream PS5 console audio to any browser on your local network",
       "last_update": "2026-10-13",
       "version": "v1.0.1-beta",
-      "category": "ps5_audio_utility",
+      "category": "Utilities & Tools",
       "checksum": "bf03efc7048cc8c7b7121fca4c185e0bbf4f3e8c760cfe701116368d63062473",
-      "stars": 3,
-      "owner": "X-F1REBALL-X",
-      "icon": "https://avatars.githubusercontent.com/u/55192632?v=4"
+      "author": "X-F1REBALL-X",
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "any-pad",
@@ -2331,11 +2187,10 @@
       "description": "bluetooth any pad in PS5",
       "last_update": "2026-10-12",
       "version": "v0.9.1-beta",
-      "category": "ps5_pad_utility",
+      "category": "Utilities & Tools",
       "checksum": "358a3b75c1c74b813a5eae3ceef9000c9913321a0f88261d969dd89f5373a1c1",
-      "stars": 30,
-      "owner": "elmonomalvad0",
-      "icon": "https://avatars.githubusercontent.com/u/338101367?v=4"
+      "author": "elmonomalvad0",
+      "icon_key": "f34ab389575f313b7bc2677059fc713e08390c074747cc142bc79b7ab91eb6a8"
     },
     {
       "id": "ps5-notify-app",
@@ -2347,11 +2202,10 @@
       "description": "Enviar notificaciones de la app movil hacia la ps5",
       "last_update": "2026-10-12",
       "version": "beta",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "df5cdecd64d458e9b507afd2307b8652b8543197f60a861fb7ed684488c1b8e8",
-      "stars": 2,
-      "owner": "pedro9261",
-      "icon": "https://avatars.githubusercontent.com/u/90989497?v=4"
+      "author": "pedro9261",
+      "icon_key": "c117f8524293d3109171b583deaabbc13416636b0461f276c1258d978175a90e"
     },
     {
       "id": "ps5-lz4-game-compressor",
@@ -2363,11 +2217,10 @@
       "description": "LZ4 game compression for PS5 homebrew — beta.1",
       "last_update": "2026-10-11",
       "version": "beta.7",
-      "category": "ps5_game_dump",
+      "category": "Games",
       "checksum": "e29d2c8c3c1f8718af8706db09b845d3732cef22058931a8b5d590f530382cde",
-      "stars": 119,
-      "owner": "gameboy829",
-      "icon": "https://avatars.githubusercontent.com/u/340286165?v=4"
+      "author": "gameboy829",
+      "icon_key": "1b4f9c66250990935ecdff0808679008beebd2da2ff1f3e130d0154a9f328c68"
     },
     {
       "id": "ps5shopappkg",
@@ -2379,11 +2232,10 @@
       "description": "ps5shopappkg",
       "last_update": "2026-10-11",
       "version": "DPIv2",
-      "category": "ps5_freeshop",
+      "category": "Games",
       "checksum": "556ae30754a97a6380eba97dc876820f2cb9115c612587befacf1e2ef6ba18ee",
-      "stars": 47,
-      "owner": "ps5xploit",
-      "icon": "https://avatars.githubusercontent.com/u/119304810?v=4"
+      "author": "ps5xploit",
+      "icon_key": "14a92757ec19ff3bf05036beb055fc3293657d2ee8a8344fb16a2bf3bd478f3b"
     },
     {
       "id": "tachen-tachen-compatibilityuntested",
@@ -2395,11 +2247,10 @@
       "description": "TacHen beta: native PS5 menu and phone/PC web UI. Compatibility preview covers 67 exact profiles from 1.00–13.60; added firmware is untested. Original Beta 1 retained.",
       "last_update": "2026-10-11",
       "version": "v0.1.0-beta.3",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "54f0e98c3903086dc11c52609be7da1cf7024527aeaaf2162de49ec77049232f",
-      "stars": 21,
-      "owner": "GronedWaffel",
-      "icon": "https://avatars.githubusercontent.com/u/294166248?v=4"
+      "author": "GronedWaffel",
+      "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790"
     },
     {
       "id": "tachen-tachen11-00-13-60",
@@ -2411,11 +2262,10 @@
       "description": "TacHen beta: native PS5 menu and phone/PC web UI. Compatibility preview covers 67 exact profiles from 1.00–13.60; added firmware is untested. Original Beta 1 retained.",
       "last_update": "2026-10-11",
       "version": "v0.1.0-beta.3",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "78e0455221d556388bef402cc4f8c34288187ee0a186251eacd07ff709f1872f",
-      "stars": 21,
-      "owner": "GronedWaffel",
-      "icon": "https://avatars.githubusercontent.com/u/294166248?v=4"
+      "author": "GronedWaffel",
+      "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790"
     },
     {
       "id": "visor-ps5",
@@ -2427,11 +2277,10 @@
       "description": "Your Quest 2 on the TV, straight from a jailbroken PS5: no PC, nothing to install on the headset.",
       "last_update": "2026-10-11",
       "version": "v0.2.1",
-      "category": "ps5_cloud_gaming",
+      "category": "Networking & Servers",
       "checksum": "629c2bc4486ac5b7fb2de5c021a78edc41f246a78d8f455fb983d01441a00924",
-      "stars": 3,
-      "owner": "bps2414",
-      "icon": "https://avatars.githubusercontent.com/u/183434484?v=4"
+      "author": "bps2414",
+      "icon_key": "dcfe05bc971012c590a7c25da574a9254500e9c4965707c103de0d69fda36bd7"
     },
     {
       "id": "driftcheck5",
@@ -2443,11 +2292,10 @@
       "description": "Controller tester for jailbroken PS5",
       "last_update": "2026-10-10",
       "version": "01.000.000",
-      "category": "ps5_pad_utility",
+      "category": "Utilities & Tools",
       "checksum": "99f14fd628d0be27e981cc45781ef067c6ae8e640706e4c2cc273edf87de01fb",
-      "stars": 6,
-      "owner": "felipemelchior",
-      "icon": "https://avatars.githubusercontent.com/u/26800259?v=4"
+      "author": "felipemelchior",
+      "icon_key": "b31cc25b2ec0e253dfef6b834716c75e8970aa2dd46bee3082677ef86ff2e2c0"
     },
     {
       "id": "ps5-fm-ps5fm-install",
@@ -2459,11 +2307,10 @@
       "description": "",
       "last_update": "2026-10-10",
       "version": "v0.26",
-      "category": "ps5_file_explorer",
+      "category": "Files & Saves",
       "checksum": "f845c08372a72ba4ac6fd3dce44683f54aec7cf16cffbbb7506ee5879ea9ce65",
-      "stars": 9,
-      "owner": "mastersword64",
-      "icon": "https://avatars.githubusercontent.com/u/337909073?v=4"
+      "author": "mastersword64",
+      "icon_key": "678bee6fc2c098b4cb3a9045364a0f2374bafbda22dc8c254ec251c4403a00e0"
     },
     {
       "id": "ps5-fm-ps5fm-launch",
@@ -2475,11 +2322,10 @@
       "description": "",
       "last_update": "2026-10-10",
       "version": "v0.26",
-      "category": "ps5_file_explorer",
+      "category": "Files & Saves",
       "checksum": "a85e4c7587bef72254df50243f1a575b8019fe37fb8b7d8a2538b9c798756d68",
-      "stars": 9,
-      "owner": "mastersword64",
-      "icon": "https://avatars.githubusercontent.com/u/337909073?v=4"
+      "author": "mastersword64",
+      "icon_key": "678bee6fc2c098b4cb3a9045364a0f2374bafbda22dc8c254ec251c4403a00e0"
     },
     {
       "id": "ps5-pkg-manager",
@@ -2491,11 +2337,10 @@
       "description": "A clean and intuitive package manager for PS5",
       "last_update": "2026-10-10",
       "version": "v1.5.1",
-      "category": "ps5_pkg_tool",
+      "category": "Games",
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
-      "stars": 298,
-      "owner": "itsPLK",
-      "icon": "https://avatars.githubusercontent.com/u/209955039?v=4"
+      "author": "itsPLK",
+      "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
       "id": "websrv",
@@ -2507,11 +2352,10 @@
       "description": "A web server for jailbroken PS5s that accepts connections on port 8080",
       "last_update": "2026-10-10",
       "version": "v0.35",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "25501b41887a42789792d1367edd2fc892454bfe6b0b1519bc36456a581f264c",
-      "stars": 230,
-      "owner": "ps5-payload-dev",
-      "icon": "https://avatars.githubusercontent.com/u/166182419?v=4"
+      "author": "ps5-payload-dev",
+      "icon_key": "071962d27a706dfa602cd64c2f5cffa9aed238574f55d35be4989e8e65ab8618"
     },
     {
       "id": "vita5",
@@ -2523,11 +2367,10 @@
       "description": "Play a PS Vita on the PS5 over one USB cable.",
       "last_update": "2026-10-08",
       "version": "v1.0.0",
-      "category": "ps5_emulator",
+      "category": "Games",
       "checksum": "0f2b246193b4799fb0ded8740952f8139de9fc4fa2b3d557b5e02892c4ba5dda",
-      "stars": 13,
-      "owner": "StonedModder",
-      "icon": "https://avatars.githubusercontent.com/u/16449821?v=4"
+      "author": "StonedModder",
+      "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
       "id": "fgg-playpods-gui",
@@ -2539,11 +2382,10 @@
       "description": "AudioBridge — GUI: PS5 Bluetooth A2DP Web GUI, based on FGG-PlayPods by FathiGhanem.",
       "last_update": "2026-10-05",
       "version": "v0.1.5",
-      "category": "ps5_audio_utility",
+      "category": "Utilities & Tools",
       "checksum": "af438dbd138d34ea452db94057d6594b61eafb0692a1bc95d029adfbdc9a61fa",
-      "stars": 5,
-      "owner": "menfis911",
-      "icon": "https://avatars.githubusercontent.com/u/94356322?v=4"
+      "author": "menfis911",
+      "icon_key": "b5fc04c9cdf317e7449b03891bcfae73437e00547d891fba29b242277bd13b14"
     },
     {
       "id": "omnipad-ps5",
@@ -2555,11 +2397,10 @@
       "description": "Universal controller engine & Web Dashboard for PlayStation 5 (FW 7.00 - 13.60)",
       "last_update": "2026-10-05",
       "version": "v1.0.4-hotfix1",
-      "category": "ps5_pad_utility",
+      "category": "Utilities & Tools",
       "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
-      "stars": 93,
-      "owner": "diegobarbosaa",
-      "icon": "https://avatars.githubusercontent.com/u/42698260?v=4"
+      "author": "diegobarbosaa",
+      "icon_key": "75c489a700e293a345d48d7f28e6efa4d2feac5438d153a8a2677a97abad94d1"
     },
     {
       "id": "ps5-aria2",
@@ -2571,11 +2412,10 @@
       "description": "aria2 for PS5",
       "last_update": "2026-10-05",
       "version": "v1.37.0-3",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "802d53a201545ea84a86c1a3bc2f9b84446a1d245ea11108b912116ffbc1a8a6",
-      "stars": 5,
-      "owner": "owendswang",
-      "icon": "https://avatars.githubusercontent.com/u/9076865?v=4"
+      "author": "owendswang",
+      "icon_key": "ebd636c430a6f3be958869cc9374e61957620e605f258b0193b4ce89871a0e6f"
     },
     {
       "id": "pkg-sender",
@@ -2587,11 +2427,10 @@
       "description": "PKG Sender — install PS4/PS5 packages over LAN. Pick games on PC, auto-find the console, queue and install. No USB, no manual IP.",
       "last_update": "2026-10-04",
       "version": "v1.2.9",
-      "category": "ps5_pkg_tool",
+      "category": "Games",
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
-      "stars": 243,
-      "owner": "Loopayeh",
-      "icon": "https://avatars.githubusercontent.com/u/328746163?v=4"
+      "author": "Loopayeh",
+      "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {
       "id": "ps5-app-dumper",
@@ -2603,11 +2442,10 @@
       "description": "",
       "last_update": "2026-10-03",
       "version": "v2.10",
-      "category": "ps5_game_dump",
+      "category": "Games",
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
-      "stars": 214,
-      "owner": "EchoStretch",
-      "icon": "https://avatars.githubusercontent.com/u/98502641?v=4"
+      "author": "EchoStretch",
+      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
       "id": "ps5-game-compressor",
@@ -2619,11 +2457,10 @@
       "description": "Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games",
       "last_update": "2026-10-02",
       "version": "v1.1.1",
-      "category": "ps5_game_dump",
+      "category": "Games",
       "checksum": "5fec05b8a3cb89bafbc97970d5d68d9f31e6fcde873b5523243890e50836592b",
-      "stars": 114,
-      "owner": "gcoding97",
-      "icon": "https://avatars.githubusercontent.com/u/160654097?v=4"
+      "author": "gcoding97",
+      "icon_key": "11098c0519b5060967dddca1531dc0b972b47acb1bd1721df0f2303ca9453511"
     },
     {
       "id": "actremotelink-13-x-actremotelink-agent",
@@ -2635,11 +2472,10 @@
       "description": "Updated for FW 13.x - ActRemoteLink is a utility suite for PS5 workflows. It enables offline local account activation and Chiaki/Remote Play. Key features include changing account IDs offline, generating Remote Play PINs via system notifications, and monitoring successful pairing using a Python sender script to orchestrate the ELF payloads.",
       "last_update": "2026-10-01",
       "version": "v2.0",
-      "category": "PS5_Remote",
+      "category": "Networking & Servers",
       "checksum": "c3a4195b86eaeb77ba64903e9280a0bb6d55e55fb1399a2f2c26310f09ca166a",
-      "stars": 5,
-      "owner": "StonedModder",
-      "icon": "https://avatars.githubusercontent.com/u/16449821?v=4"
+      "author": "StonedModder",
+      "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
       "id": "actremotelink-13-x-actremotelink-pin-notify",
@@ -2651,11 +2487,10 @@
       "description": "Updated for FW 13.x - ActRemoteLink is a utility suite for PS5 workflows. It enables offline local account activation and Chiaki/Remote Play. Key features include changing account IDs offline, generating Remote Play PINs via system notifications, and monitoring successful pairing using a Python sender script to orchestrate the ELF payloads.",
       "last_update": "2026-10-01",
       "version": "v2.0",
-      "category": "PS5_Remote",
+      "category": "Networking & Servers",
       "checksum": "707ea60d186b2b0b53ca379a740fef4b4a7c18558730e9f8c86868a1ab77b70c",
-      "stars": 5,
-      "owner": "StonedModder",
-      "icon": "https://avatars.githubusercontent.com/u/16449821?v=4"
+      "author": "StonedModder",
+      "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
       "id": "kylin-core-release",
@@ -2667,11 +2502,10 @@
       "description": "kylin-core-release",
       "last_update": "2026-10-01",
       "version": "v2.0.0-community-lite",
-      "category": "PS5_Cheat",
+      "category": "Games",
       "checksum": "7f5245f2db67b131c6f9e991b731117c2c730923a9dd65a2d82b36f2e2b91545",
-      "stars": 109,
-      "owner": "aydencharles",
-      "icon": "https://avatars.githubusercontent.com/u/222953547?v=4"
+      "author": "aydencharles",
+      "icon_key": "a90b545c339b5f19421fed81f67dc04a481f40866aa8deb0dfe573870ca9ef6b"
     },
     {
       "id": "ps5-bar-tool-ps5-bar-tool-dump-all",
@@ -2683,11 +2517,10 @@
       "description": "PS5 utility to parse and dump Backup and Restore files",
       "last_update": "2026-10-01",
       "version": "v0.4",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "c85a14c7305ab696fccc4e09ce8e8aca92d3f213bc8bebf9eadee16a70f37319",
-      "stars": 46,
-      "owner": "c0w-ar",
-      "icon": "https://avatars.githubusercontent.com/u/116546494?v=4"
+      "author": "c0w-ar",
+      "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
       "id": "ps5-bar-tool-ps5-bar-tool-dump-main-segments",
@@ -2699,11 +2532,10 @@
       "description": "PS5 utility to parse and dump Backup and Restore files",
       "last_update": "2026-10-01",
       "version": "v0.4",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "9edce448b42906d6943650f6d223a714f1af3220e20a1b0aac28e2832b82db90",
-      "stars": 46,
-      "owner": "c0w-ar",
-      "icon": "https://avatars.githubusercontent.com/u/116546494?v=4"
+      "author": "c0w-ar",
+      "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
       "id": "ps5-bar-tool-ps5-bar-tool-info",
@@ -2715,11 +2547,10 @@
       "description": "PS5 utility to parse and dump Backup and Restore files",
       "last_update": "2026-10-01",
       "version": "v0.4",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "3980798f45e03332cbf4db01964c183b459f7c836b65757b7a30eec1b642c1ea",
-      "stars": 46,
-      "owner": "c0w-ar",
-      "icon": "https://avatars.githubusercontent.com/u/116546494?v=4"
+      "author": "c0w-ar",
+      "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
       "id": "ps5-bar-tool-ps5-bar-tool-savedata",
@@ -2731,11 +2562,10 @@
       "description": "PS5 utility to parse and dump Backup and Restore files",
       "last_update": "2026-10-01",
       "version": "v0.4",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "92047accc186e47af0c9d685d86ec3ec080c37a2cfccddf5e43c20ebd8c1e0bf",
-      "stars": 46,
-      "owner": "c0w-ar",
-      "icon": "https://avatars.githubusercontent.com/u/116546494?v=4"
+      "author": "c0w-ar",
+      "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
       "id": "kstuff-a53",
@@ -2747,11 +2577,10 @@
       "description": "Integração nativa kstuff-lite + A53/PPR +backport em um único ELF, direto no Código-fonte, do Kstuff créditos e compilação documentados.",
       "last_update": "2026-09-29",
       "version": "1.4.2BETA",
-      "category": "ps5_kstuff",
+      "category": "System & Jailbreak",
       "checksum": "a7e5c9e300f88f2730437d2e77e0adfda9c6f8bfd259a3c7643b140ebe2204bd",
-      "stars": 10,
-      "owner": "Soonniicc",
-      "icon": "https://avatars.githubusercontent.com/u/94572797?v=4"
+      "author": "Soonniicc",
+      "icon_key": "e24bee50a1961c099fbda75e0dcacf737dd16ba918b2c9d5d2826101a7b59fa7"
     },
     {
       "id": "fgg-playpods",
@@ -2763,11 +2592,10 @@
       "description": "Hear your PS5 on any Bluetooth headset — game audio and system sounds streamed over the console's own Bluetooth, no dongle, DualSense stays wireless. Payload for jailbroken PS5.",
       "last_update": "2026-09-26",
       "version": "1.0",
-      "category": "ps5_audio_utility",
+      "category": "Utilities & Tools",
       "checksum": "9ee1958ec24e4a927992fea9ee202f5a173756091bd3abc02ebf4d2d686211a4",
-      "stars": 17,
-      "owner": "FGGstore",
-      "icon": "https://avatars.githubusercontent.com/u/271322250?v=4"
+      "author": "FGGstore",
+      "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
     },
     {
       "id": "echostretch-kstuff-lite",
@@ -2779,11 +2607,10 @@
       "description": "",
       "last_update": "2026-09-20",
       "version": "v1.11",
-      "category": "ps5_kstuff",
+      "category": "System & Jailbreak",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
-      "stars": 1066,
-      "owner": "EchoStretch",
-      "icon": "https://avatars.githubusercontent.com/u/98502641?v=4"
+      "author": "EchoStretch",
+      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
       "id": "ftpsrv-ftpsrv-ps4",
@@ -2795,11 +2622,10 @@
       "description": "A simple FTP server for jailbroken PS4s and PS5s",
       "last_update": "2026-09-20",
       "version": "1.16-ng-stable",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "6f13d230916f5278d0a348f767531e1a7ad9a81b410bbb27160d294615bf4b14",
-      "stars": 177,
-      "owner": "drakmor",
-      "icon": "https://avatars.githubusercontent.com/u/1344732?v=4"
+      "author": "drakmor",
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
       "id": "ftpsrv-ftpsrv-ps5",
@@ -2811,11 +2637,10 @@
       "description": "A simple FTP server for jailbroken PS4s and PS5s",
       "last_update": "2026-09-20",
       "version": "1.16-ng-stable",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
-      "stars": 177,
-      "owner": "drakmor",
-      "icon": "https://avatars.githubusercontent.com/u/1344732?v=4"
+      "author": "drakmor",
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
       "id": "fgg-xsense",
@@ -2827,11 +2652,10 @@
       "description": "Use Xbox controllers on a jailbroken PlayStation 5. Reads GIP gamepads over USB and exposes them as a virtual PlayStation controller.",
       "last_update": "2026-09-18",
       "version": "1.1",
-      "category": "ps5_pad_utility",
+      "category": "Utilities & Tools",
       "checksum": "55195ccb02fbdbfa002e9188b0eff72d7d2e6de6c7a1c91666f88c6c9ff0d6c0",
-      "stars": 15,
-      "owner": "FGGstore",
-      "icon": "https://avatars.githubusercontent.com/u/271322250?v=4"
+      "author": "FGGstore",
+      "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
     },
     {
       "id": "fgg-unpack",
@@ -2843,11 +2667,10 @@
       "description": "Extract .zip and .7z archives directly on a jailbroken PlayStation 5. Drop an archive in a watched folder and it unpacks in place — upload 30 GB instead of 150.",
       "last_update": "2026-09-05",
       "version": "v0.1",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "e8c8e57bbda31b5d16d131797aac6f83b555cae8d439b1f475c952f3d9554eff",
-      "stars": 2,
-      "owner": "FGGstore",
-      "icon": "https://avatars.githubusercontent.com/u/271322250?v=4"
+      "author": "FGGstore",
+      "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
     },
     {
       "id": "ps5-linux-loader",
@@ -2859,11 +2682,10 @@
       "description": "Linux payload implementing HV exploits to run a custom bootloader",
       "last_update": "2026-09-05",
       "version": "v2.5",
-      "category": "ps5_linux",
+      "category": "Loaders",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
-      "stars": 651,
-      "owner": "ps5-linux",
-      "icon": "https://avatars.githubusercontent.com/u/278984012?v=4"
+      "author": "ps5-linux",
+      "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
       "id": "svtplay",
@@ -2875,11 +2697,10 @@
       "description": "An unofficial 10-foot webapp UI for svtplay.se",
       "last_update": "2026-09-01",
       "version": "v0.4",
-      "category": "ps5_video_player",
+      "category": "Utilities & Tools",
       "checksum": "b6fdfe6d714298dc49a936ac731493ffc80dabd467da5e0ce595db7ea75f39a1",
-      "stars": 7,
-      "owner": "ps5-payload-dev",
-      "icon": "https://avatars.githubusercontent.com/u/166182419?v=4"
+      "author": "ps5-payload-dev",
+      "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
     {
       "id": "launchpad",
@@ -2891,11 +2712,10 @@
       "description": "",
       "last_update": "2026-08-31",
       "version": "v0.2",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "5f53da68491229b52e18f84017975be3753487fee6e0f22c55d8e7a11fafed02",
-      "stars": 2,
-      "owner": "ps5-payload-dev",
-      "icon": "https://avatars.githubusercontent.com/u/166182419?v=4"
+      "author": "ps5-payload-dev",
+      "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
     {
       "id": "instalador-host-psm-poop2jb-host-psm-poop2jb-v1-2-0-instala-onionhen",
@@ -2907,11 +2727,10 @@
       "description": "",
       "last_update": "2026-08-30",
       "version": "v1.2.0",
-      "category": "ps5-webkit-autoloader",
+      "category": "Loaders",
       "checksum": "894432bb3161559a272bbdd07cc66dd80ac487f6ddbcc9ae5718090dc0f6e716",
-      "stars": 5,
-      "owner": "ps4macedo",
-      "icon": "https://avatars.githubusercontent.com/u/69283643?v=4"
+      "author": "ps4macedo",
+      "icon_key": "86060ab70e0864f42950dd2dc1e83eae0f6e7d66d24cf819154773ffb3aa9796"
     },
     {
       "id": "instalador-host-psm-poop2jb-host-psm-poop2jb-v1-2-0-instala-onionhen-en",
@@ -2923,11 +2742,10 @@
       "description": "",
       "last_update": "2026-08-30",
       "version": "v1.2.0",
-      "category": "ps5-webkit-autoloader",
+      "category": "Loaders",
       "checksum": "90f1ec197e66bbf4fa1a3bce040d6a5d04d571c4f8290f608401e8f7c2e9e0a4",
-      "stars": 5,
-      "owner": "ps4macedo",
-      "icon": "https://avatars.githubusercontent.com/u/69283643?v=4"
+      "author": "ps4macedo",
+      "icon_key": "86060ab70e0864f42950dd2dc1e83eae0f6e7d66d24cf819154773ffb3aa9796"
     },
     {
       "id": "instalador-host-psm-poop2jb-host-psm-poop2jb-v1-2-0-instala-pldmgr",
@@ -2939,11 +2757,10 @@
       "description": "",
       "last_update": "2026-08-30",
       "version": "v1.2.0",
-      "category": "ps5-webkit-autoloader",
+      "category": "Loaders",
       "checksum": "b81609da1db061165e44541653b95f524c917a3d5a1fca308965b0d821be3178",
-      "stars": 5,
-      "owner": "ps4macedo",
-      "icon": "https://avatars.githubusercontent.com/u/69283643?v=4"
+      "author": "ps4macedo",
+      "icon_key": "86060ab70e0864f42950dd2dc1e83eae0f6e7d66d24cf819154773ffb3aa9796"
     },
     {
       "id": "instalador-host-psm-poop2jb-host-psm-poop2jb-v1-2-0-instala-pldmgr-en",
@@ -2955,11 +2772,10 @@
       "description": "",
       "last_update": "2026-08-30",
       "version": "v1.2.0",
-      "category": "ps5-webkit-autoloader",
+      "category": "Loaders",
       "checksum": "3ccc45938dcc1bb6ee766195106c928049fd632993828bcf73b5368fdebfc496",
-      "stars": 5,
-      "owner": "ps4macedo",
-      "icon": "https://avatars.githubusercontent.com/u/69283643?v=4"
+      "author": "ps4macedo",
+      "icon_key": "86060ab70e0864f42950dd2dc1e83eae0f6e7d66d24cf819154773ffb3aa9796"
     },
     {
       "id": "apr-emu-updater",
@@ -2971,11 +2787,10 @@
       "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
       "last_update": "2026-08-29",
       "version": "v2.0.6",
-      "category": "ps5_game_dump",
+      "category": "Games",
       "checksum": "4f04464283a6a551883e40e36b59134ecad0e38ecbb7ea89cbec3f91a3bd9122",
-      "stars": 126,
-      "owner": "tsuramatsu1",
-      "icon": "https://avatars.githubusercontent.com/u/51437363?v=4"
+      "author": "tsuramatsu1",
+      "icon_key": "55a68cbdfde355c5d7210dbf73d72b04b4db89fa34b7f72fe7e105ebfed4ce8c"
     },
     {
       "id": "pizza-hen",
@@ -2987,11 +2802,10 @@
       "description": "",
       "last_update": "2026-08-24",
       "version": "v2.00",
-      "category": "ps5_hen_loader",
+      "category": "System & Jailbreak",
       "checksum": "8535d399612d61c50a528b2ae416f2fc3ccfb7480296df99c17302583fb3e345",
-      "stars": 67,
-      "owner": "Michele-M-Media",
-      "icon": "https://avatars.githubusercontent.com/u/197989904?v=4"
+      "author": "Michele-M-Media",
+      "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
     },
     {
       "id": "ps5-date-time-sync",
@@ -3003,11 +2817,10 @@
       "description": "Standalone PS5 payload that automatically restores the system date and time using public NTP servers.",
       "last_update": "2026-08-24",
       "version": "v1.0.0",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
-      "stars": 40,
-      "owner": "kerrdec97",
-      "icon": "https://avatars.githubusercontent.com/u/278731968?v=4"
+      "author": "kerrdec97",
+      "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
     },
     {
       "id": "juma-sayeh-ps5-game-compressor",
@@ -3019,11 +2832,10 @@
       "description": "Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games",
       "last_update": "2026-08-21",
       "version": "v1.0.4",
-      "category": "ps5_game_dump",
+      "category": "Games",
       "checksum": "e55e90aaade13b6e0d4316c1597ef90a21b67a06475c3e25de054224bc1e941b",
-      "stars": 299,
-      "owner": "juma-sayeh",
-      "icon": "https://avatars.githubusercontent.com/u/52501618?v=4"
+      "author": "juma-sayeh",
+      "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {
       "id": "ps-play",
@@ -3035,11 +2847,10 @@
       "description": "",
       "last_update": "2026-08-14",
       "version": "2.1",
-      "category": "ps5_video_player",
+      "category": "Utilities & Tools",
       "checksum": "e3392379d5bc6ca4e44cb0d2a1d8921083b2c3ea480725f68378831874542d8d",
-      "stars": 53,
-      "owner": "MounirHero",
-      "icon": "https://avatars.githubusercontent.com/u/63821820?v=4"
+      "author": "MounirHero",
+      "icon_key": "95a5f7f86a5bf06b0c5b77a2518c4adb3cac08eb315cd436eaa3b89a58c9de07"
     },
     {
       "id": "prosperoplayer",
@@ -3051,11 +2862,10 @@
       "description": "ProsperoPlayer 1.0 — jailbroken PS5 media player. Media home tile, HEVC/H.264, USB, subs, music.",
       "last_update": "2026-08-08",
       "version": "v1.0",
-      "category": "ps5_video_player",
+      "category": "Utilities & Tools",
       "checksum": "40b9955273982cd563e1b16bd428ea6a9c399e7d4bc55b220fe223948572cdad",
-      "stars": 23,
-      "owner": "KINGDKAK",
-      "icon": "https://avatars.githubusercontent.com/u/290717366?v=4"
+      "author": "KINGDKAK",
+      "icon_key": "b88ac90a62b3933120b5b02b02879bc695cd8f2b750c478754dac80ddd483e6a"
     },
     {
       "id": "ps5-fan-control",
@@ -3067,11 +2877,10 @@
       "description": "Small PS5 daemon keeps applying fan temperature threshold.",
       "last_update": "2026-08-08",
       "version": "v0.3",
-      "category": "ps5_fan",
+      "category": "System & Jailbreak",
       "checksum": "b10b6b9b9c00efed8bf9202a83b6cb762345d1f84130a419eff7139250026b36",
-      "stars": 20,
-      "owner": "owendswang",
-      "icon": "https://avatars.githubusercontent.com/u/9076865?v=4"
+      "author": "owendswang",
+      "icon_key": "ebd636c430a6f3be958869cc9374e61957620e605f258b0193b4ce89871a0e6f"
     },
     {
       "id": "nanodns-nanodns",
@@ -3083,11 +2892,10 @@
       "description": "Playstation 4/5 DNS proxy server",
       "last_update": "2026-08-04",
       "version": "0.4",
-      "category": "ps5_dns",
+      "category": "Networking & Servers",
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
-      "stars": 659,
-      "owner": "drakmor",
-      "icon": "https://avatars.githubusercontent.com/u/1344732?v=4"
+      "author": "drakmor",
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
       "id": "nanodns-nanodns-ps4",
@@ -3099,11 +2907,10 @@
       "description": "Playstation 4/5 DNS proxy server",
       "last_update": "2026-08-04",
       "version": "0.4",
-      "category": "ps5_dns",
+      "category": "Networking & Servers",
       "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180",
-      "stars": 659,
-      "owner": "drakmor",
-      "icon": "https://avatars.githubusercontent.com/u/1344732?v=4"
+      "author": "drakmor",
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
       "id": "gdbsrv-gdbsrv-ps4",
@@ -3115,11 +2922,10 @@
       "description": "A simple GDB server for jailbroken PS4s and PS5s",
       "last_update": "2026-08-02",
       "version": "v0.9",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "fc91ea233cdbb47acd8087b93d557d9f8a663d0f47cb75908a05a024d07e7efb",
-      "stars": 17,
-      "owner": "ps5-payload-dev",
-      "icon": "https://avatars.githubusercontent.com/u/166182419?v=4"
+      "author": "ps5-payload-dev",
+      "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
     {
       "id": "gdbsrv-gdbsrv-ps5",
@@ -3131,11 +2937,10 @@
       "description": "A simple GDB server for jailbroken PS4s and PS5s",
       "last_update": "2026-08-02",
       "version": "v0.9",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "80952d75f423768b95385f0944e5a5c2f417dcc10c22c1bb6516a923ad8894e5",
-      "stars": 17,
-      "owner": "ps5-payload-dev",
-      "icon": "https://avatars.githubusercontent.com/u/166182419?v=4"
+      "author": "ps5-payload-dev",
+      "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
     {
       "id": "klogsrv-klogsrv-ps4",
@@ -3147,11 +2952,10 @@
       "description": "A socket server for jailbroken PS4s and PS5s that redirects /dev/klog to sockets connected on port 3232",
       "last_update": "2026-08-02",
       "version": "v0.9",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "7e89c33eb90d44ea4644b80c56c29084d93faf415a9d64f1397a58ac7ca752d8",
-      "stars": 31,
-      "owner": "ps5-payload-dev",
-      "icon": "https://avatars.githubusercontent.com/u/166182419?v=4"
+      "author": "ps5-payload-dev",
+      "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
       "id": "klogsrv-klogsrv-ps5",
@@ -3163,11 +2967,10 @@
       "description": "A socket server for jailbroken PS4s and PS5s that redirects /dev/klog to sockets connected on port 3232",
       "last_update": "2026-08-02",
       "version": "v0.9",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "e828ec144231f81547cb58bc7d2c396fa984be0c2295f31364b58017816dcceb",
-      "stars": 31,
-      "owner": "ps5-payload-dev",
-      "icon": "https://avatars.githubusercontent.com/u/166182419?v=4"
+      "author": "ps5-payload-dev",
+      "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
       "id": "bfplayer",
@@ -3179,11 +2982,10 @@
       "description": "A PS5 media and video player that also functions as a complete media library, with support for subtitles, multiple audio tracks, aspect-ratio adjustment, cropping, and many other playback settings.",
       "last_update": "2026-07-31",
       "version": "v0.1.0-alpha.44",
-      "category": "ps5_video_player",
+      "category": "Utilities & Tools",
       "checksum": "0d028deb145d6fc9a5b55d43a45e072919178fbb261c66cd914ebcfb0b3b05c0",
-      "stars": 36,
-      "owner": "ItsBlurf",
-      "icon": "https://avatars.githubusercontent.com/u/192821704?v=4"
+      "author": "ItsBlurf",
+      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
       "id": "ps-discordpresence",
@@ -3195,11 +2997,10 @@
       "description": "",
       "last_update": "2026-07-17",
       "version": "v0.01",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "375cf619ea6f6c594ea2b79ecbb98704723522d07e51c877687876d5fe589afb",
-      "stars": 10,
-      "owner": "StonedModder",
-      "icon": "https://avatars.githubusercontent.com/u/16449821?v=4"
+      "author": "StonedModder",
+      "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
       "id": "ps-game-state-lib",
@@ -3211,11 +3012,10 @@
       "description": "Standalone PS5 game-state detection payload, C library, and desktop GUI",
       "last_update": "2026-07-12",
       "version": "v0.1",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "a550e1494b0f8be3b244f8820ee8d899442d33a936f9ded6203a0318c7afdba8",
-      "stars": 8,
-      "owner": "StonedModder",
-      "icon": "https://avatars.githubusercontent.com/u/16449821?v=4"
+      "author": "StonedModder",
+      "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
       "id": "ps5-power-payloads-project-notify-test",
@@ -3227,11 +3027,10 @@
       "description": "PS5 Power Payloads Project",
       "last_update": "2026-07-06",
       "version": "1.0",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "a06cf9ace6e13f3c0241a709c6a8d23969d74e6559ec2a2290298f480f62da79",
-      "stars": 12,
-      "owner": "MasterPS0",
-      "icon": "https://avatars.githubusercontent.com/u/49209282?v=4"
+      "author": "MasterPS0",
+      "icon_key": "561dc83baae7cf8e9b38f4b95204c4d3fec846c4a6089b98bd73a97223b68e96"
     },
     {
       "id": "ps5-power-payloads-project-poweroff",
@@ -3243,11 +3042,10 @@
       "description": "PS5 Power Payloads Project",
       "last_update": "2026-07-06",
       "version": "1.0",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "42ed7983619a31f74a6ac74cc943b80899366ceaf07fed77a46384b9b0f51c48",
-      "stars": 12,
-      "owner": "MasterPS0",
-      "icon": "https://avatars.githubusercontent.com/u/49209282?v=4"
+      "author": "MasterPS0",
+      "icon_key": "561dc83baae7cf8e9b38f4b95204c4d3fec846c4a6089b98bd73a97223b68e96"
     },
     {
       "id": "ps5-power-payloads-project-reboot",
@@ -3259,11 +3057,10 @@
       "description": "PS5 Power Payloads Project",
       "last_update": "2026-07-06",
       "version": "1.0",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "3614f68981adc13a231d3655bf3892725bc25aa372d67a0037698253753b7cbe",
-      "stars": 12,
-      "owner": "MasterPS0",
-      "icon": "https://avatars.githubusercontent.com/u/49209282?v=4"
+      "author": "MasterPS0",
+      "icon_key": "561dc83baae7cf8e9b38f4b95204c4d3fec846c4a6089b98bd73a97223b68e96"
     },
     {
       "id": "ps5-power-payloads-project-suspend",
@@ -3275,11 +3072,10 @@
       "description": "PS5 Power Payloads Project",
       "last_update": "2026-07-06",
       "version": "1.0",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "1a36a01c92cd73fc89645ce73e3f33c71979b5b677c92b6f4c26d269e3f9a2c1",
-      "stars": 12,
-      "owner": "MasterPS0",
-      "icon": "https://avatars.githubusercontent.com/u/49209282?v=4"
+      "author": "MasterPS0",
+      "icon_key": "561dc83baae7cf8e9b38f4b95204c4d3fec846c4a6089b98bd73a97223b68e96"
     },
     {
       "id": "ps5-file-explorer-file-explorer",
@@ -3291,11 +3087,10 @@
       "description": "Browser-based PS5 file explorer payload",
       "last_update": "2026-06-19",
       "version": "file-explorer-v0.2.1",
-      "category": "ps5_file_explorer",
+      "category": "Files & Saves",
       "checksum": "1013c23b12980e1bc97decc150c8cd5abc8447dc03cf86dbd106266dd000a6e1",
-      "stars": 26,
-      "owner": "juma-sayeh",
-      "icon": "https://avatars.githubusercontent.com/u/52501618?v=4"
+      "author": "juma-sayeh",
+      "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {
       "id": "ps5-file-explorer-file-explorer-core",
@@ -3307,11 +3102,10 @@
       "description": "Browser-based PS5 file explorer payload",
       "last_update": "2026-06-19",
       "version": "file-explorer-v0.2.1",
-      "category": "ps5_file_explorer",
+      "category": "Files & Saves",
       "checksum": "6d4b905b42727dddeaedddb2a657ed0d4e7110ddd068a6daab0aafb2ba32604b",
-      "stars": 26,
-      "owner": "juma-sayeh",
-      "icon": "https://avatars.githubusercontent.com/u/52501618?v=4"
+      "author": "juma-sayeh",
+      "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {
       "id": "unrar-ps5",
@@ -3323,11 +3117,10 @@
       "description": "PS5 UnRAR payload for extracting homebrew archives",
       "last_update": "2026-06-18",
       "version": "v1.4.0",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "2ef04b0bc8fc1932b29da1a53336c40ed0a3f6a945a0746bef2e5dde52149701",
-      "stars": 33,
-      "owner": "bizkut",
-      "icon": "https://avatars.githubusercontent.com/u/177014?v=4"
+      "author": "bizkut",
+      "icon_key": "9cddded3c65e72d54a6413cbc2add1afa01bfee93a1e9ae974eb833bc1900819"
     },
     {
       "id": "kstuff-lite",
@@ -3339,11 +3132,10 @@
       "description": "",
       "last_update": "2026-06-11",
       "version": "1.2-dr-test2",
-      "category": "ps5_kstuff",
+      "category": "System & Jailbreak",
       "checksum": "2b699d411079a21dba7c39a02993fc0fb21e52f434103e884a0c892fafe56b75",
-      "stars": 246,
-      "owner": "drakmor",
-      "icon": "https://avatars.githubusercontent.com/u/1344732?v=4"
+      "author": "drakmor",
+      "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },
     {
       "id": "savemnt-offset-dumper",
@@ -3355,11 +3147,10 @@
       "description": "payload for the PlayStation 5 that resolves a set of firmware-specific offsets",
       "last_update": "2026-06-11",
       "version": "1.0.0",
-      "category": "ps5_saves",
+      "category": "Files & Saves",
       "checksum": "946328551f74e3b6a34a7c0169f9b40792e392775768b84874b55ecdff71222e",
-      "stars": 1,
-      "owner": "StonedModder",
-      "icon": "https://avatars.githubusercontent.com/u/16449821?v=4"
+      "author": "StonedModder",
+      "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
       "id": "ps5-self-pager-ps5-self-pager-full-system",
@@ -3371,11 +3162,10 @@
       "description": "Yet another PS5 SELF decryptor",
       "last_update": "2026-06-09",
       "version": "v1.2",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "fb498d4112611619150281e0c44afbd09f144c09eaca3ab3f5b306b39450d13a",
-      "stars": 54,
-      "owner": "idlesauce",
-      "icon": "https://avatars.githubusercontent.com/u/148508202?v=4"
+      "author": "idlesauce",
+      "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
       "id": "ps5-self-pager-ps5-self-pager-game",
@@ -3387,11 +3177,10 @@
       "description": "Yet another PS5 SELF decryptor",
       "last_update": "2026-06-09",
       "version": "v1.2",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "73d94fea5de9086cac26385c117a0b3098890c447d67536877fb7b51c9145aac",
-      "stars": 54,
-      "owner": "idlesauce",
-      "icon": "https://avatars.githubusercontent.com/u/148508202?v=4"
+      "author": "idlesauce",
+      "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
       "id": "ps5-self-pager-ps5-self-pager-shellcore",
@@ -3403,11 +3192,10 @@
       "description": "Yet another PS5 SELF decryptor",
       "last_update": "2026-06-09",
       "version": "v1.2",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "2b500bc356b5bcfca5c3e5187bcec0a37c80ed05e39348b8f06bd2e5a6f3342b",
-      "stars": 54,
-      "owner": "idlesauce",
-      "icon": "https://avatars.githubusercontent.com/u/148508202?v=4"
+      "author": "idlesauce",
+      "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
       "id": "ps5-self-pager-ps5-self-pager-system-common-lib",
@@ -3419,11 +3207,10 @@
       "description": "Yet another PS5 SELF decryptor",
       "last_update": "2026-06-09",
       "version": "v1.2",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "a86c3e69ed38656310b41af4f9221bdb2264ff4daf93fb4c2515fd54a216b701",
-      "stars": 54,
-      "owner": "idlesauce",
-      "icon": "https://avatars.githubusercontent.com/u/148508202?v=4"
+      "author": "idlesauce",
+      "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
       "id": "ps5-wallpaper-modd",
@@ -3435,11 +3222,10 @@
       "description": "PS5 payload to change system wallpapers. Supports JPG, PNG, DDS. Backup/Restore, web interface.",
       "last_update": "2026-06-05",
       "version": "v1.0",
-      "category": "ps5_themes-avatars",
+      "category": "Utilities & Tools",
       "checksum": "b18a866bac9deff45b921b7d3ea6143d541117b56c666d817ecdc81961829139",
-      "stars": 8,
-      "owner": "hgr9519",
-      "icon": "https://avatars.githubusercontent.com/u/133980870?v=4"
+      "author": "hgr9519",
+      "icon_key": "1c32efcec4cbd7b54773eed6f18b6083836c4fd9b88aea87e960cae34aa1bd08"
     },
     {
       "id": "ps5-custom-tool-manager",
@@ -3451,11 +3237,10 @@
       "description": "",
       "last_update": "2026-06-04",
       "version": "Custom",
-      "category": "ps5_themes-avatars",
+      "category": "Utilities & Tools",
       "checksum": "297824ceaf6ea53fde57550adf9b5c2fc44c63ef60e8196ab92d351d1615d9cb",
-      "stars": 3,
-      "owner": "NikoBellikJR31",
-      "icon": "https://avatars.githubusercontent.com/u/180300849?v=4"
+      "author": "NikoBellikJR31",
+      "icon_key": "eb0f4170fab7ba662a9737de980407d5f208497d5b77209a9032cfead5de1ed5"
     },
     {
       "id": "ps5-hwinfo-hwinfo-bench",
@@ -3467,11 +3252,10 @@
       "description": "",
       "last_update": "2026-06-01",
       "version": "0.1",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "4514bdbc0c556df1a66544615942d5087d1cbee5c2026b3b66e688ba01e5a5b0",
-      "stars": 15,
-      "owner": "drakmor",
-      "icon": "https://avatars.githubusercontent.com/u/1344732?v=4"
+      "author": "drakmor",
+      "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },
     {
       "id": "ps5-hwinfo-hwinfo-sysinfo",
@@ -3483,11 +3267,10 @@
       "description": "",
       "last_update": "2026-06-01",
       "version": "0.1",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "ad5014112dec619779619d0ea01a984b3c8267fed682eca5687f34c9eade51cb",
-      "stars": 15,
-      "owner": "drakmor",
-      "icon": "https://avatars.githubusercontent.com/u/1344732?v=4"
+      "author": "drakmor",
+      "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },
     {
       "id": "ps5-fw-spoof",
@@ -3499,11 +3282,10 @@
       "description": "Patch PS4 SDK + PS5 Update version in kernel data to `99.99` without hardcoded offsets.",
       "last_update": "2026-05-29",
       "version": "26616621599",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "f1754521caa92a6a1ac313a1b6c969ec49d67750e290ba99870958290a0961f0",
-      "stars": 44,
-      "owner": "illusionyy",
-      "icon": "https://avatars.githubusercontent.com/u/37698908?v=4"
+      "author": "illusionyy",
+      "icon_key": "192b65acfd4f9bf35bb39ac4714fffa3d651275f9db8d126a955a521648d5edc"
     },
     {
       "id": "backpork",
@@ -3515,11 +3297,10 @@
       "description": "Lets you sideload system libraries into PS5 games",
       "last_update": "2026-04-30",
       "version": "0.1",
-      "category": "ps5_game_dump",
+      "category": "Games",
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
-      "stars": 300,
-      "owner": "BestPig",
-      "icon": "https://avatars.githubusercontent.com/u/363342?v=4"
+      "author": "BestPig",
+      "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     },
     {
       "id": "chukei-dns-chukei-ps4",
@@ -3531,11 +3312,10 @@
       "description": "Lightweight DNS relay server with DNS-over-HTTPS (DoH) and man-in-the-middle (MitM) functionality",
       "last_update": "2026-04-11",
       "version": "0.9.0",
-      "category": "ps5_dns",
+      "category": "Networking & Servers",
       "checksum": "d69081b4a68adcab517c699d8535b17830af41de635d891de4c516b43015610f",
-      "stars": 46,
-      "owner": "Al-Azif",
-      "icon": "https://avatars.githubusercontent.com/u/33132478?v=4"
+      "author": "Al-Azif",
+      "icon_key": "60a496802315084a77279997b2b138e73dc769aa4cb1404c8c275d2a3b1d1fc1"
     },
     {
       "id": "chukei-dns-chukei-ps5",
@@ -3547,11 +3327,10 @@
       "description": "Lightweight DNS relay server with DNS-over-HTTPS (DoH) and man-in-the-middle (MitM) functionality",
       "last_update": "2026-04-11",
       "version": "0.9.0",
-      "category": "ps5_dns",
+      "category": "Networking & Servers",
       "checksum": "0cf13e1ed87b57ffa4fdcfca5d9afe1572be29b4f632677cedf17657a972d750",
-      "stars": 46,
-      "owner": "Al-Azif",
-      "icon": "https://avatars.githubusercontent.com/u/33132478?v=4"
+      "author": "Al-Azif",
+      "icon_key": "60a496802315084a77279997b2b138e73dc769aa4cb1404c8c275d2a3b1d1fc1"
     },
     {
       "id": "chronicloader-ps5-payload",
@@ -3563,11 +3342,10 @@
       "description": "Payload Updater & autoload.txt manager",
       "last_update": "2026-04-07",
       "version": "0.1",
-      "category": "ps5_utility",
+      "category": "Utilities & Tools",
       "checksum": "3561120f85e0ec32de5de15cdd61a1fe8d5146eb4c6aa99ee88209914a2774b1",
-      "stars": 20,
-      "owner": "StonedModder",
-      "icon": "https://avatars.githubusercontent.com/u/16449821?v=4"
+      "author": "StonedModder",
+      "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
       "id": "kstuff",
@@ -3579,11 +3357,10 @@
       "description": "",
       "last_update": "2026-01-04",
       "version": "v1.6.7",
-      "category": "ps5_kstuff",
+      "category": "System & Jailbreak",
       "checksum": "f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
-      "stars": 413,
-      "owner": "EchoStretch",
-      "icon": "https://avatars.githubusercontent.com/u/98502641?v=4"
+      "author": "EchoStretch",
+      "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"
     },
     {
       "id": "ps5-self-decrypter-ps5-self-decrypter-full-system",
@@ -3595,11 +3372,10 @@
       "description": "A portable payload to decrypt PS5 SELF files from the filesystem to USB drive",
       "last_update": "2025-11-20",
       "version": "v0.5.2",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "46340d3048a977f5603b3def0a0ba1c85b5c182891388442e51b39e281257b6a",
-      "stars": 55,
-      "owner": "idlesauce",
-      "icon": "https://avatars.githubusercontent.com/u/148508202?v=4"
+      "author": "idlesauce",
+      "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
       "id": "ps5-self-decrypter-ps5-self-decrypter-game",
@@ -3611,11 +3387,10 @@
       "description": "A portable payload to decrypt PS5 SELF files from the filesystem to USB drive",
       "last_update": "2025-11-20",
       "version": "v0.5.2",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "190b350759b4f9d50949325e84d131e0953f37a9df271c329ba43c80c0ac7a57",
-      "stars": 55,
-      "owner": "idlesauce",
-      "icon": "https://avatars.githubusercontent.com/u/148508202?v=4"
+      "author": "idlesauce",
+      "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
       "id": "ps5-self-decrypter-ps5-self-decrypter-shellcore",
@@ -3627,11 +3402,10 @@
       "description": "A portable payload to decrypt PS5 SELF files from the filesystem to USB drive",
       "last_update": "2025-11-20",
       "version": "v0.5.2",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "15050c691c21c790ae970a1ee99ad3918dd1065fe5512c762fccee6d521c8066",
-      "stars": 55,
-      "owner": "idlesauce",
-      "icon": "https://avatars.githubusercontent.com/u/148508202?v=4"
+      "author": "idlesauce",
+      "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
       "id": "ps5-self-decrypter-ps5-self-decrypter-system-common-lib",
@@ -3643,11 +3417,10 @@
       "description": "A portable payload to decrypt PS5 SELF files from the filesystem to USB drive",
       "last_update": "2025-11-20",
       "version": "v0.5.2",
-      "category": "ps5_sdk_debug",
+      "category": "Monitoring & Debugging",
       "checksum": "6a16c6457c604db4846632510da0975f49faba08e6cab9cfd7f84d78b4557d97",
-      "stars": 55,
-      "owner": "idlesauce",
-      "icon": "https://avatars.githubusercontent.com/u/148508202?v=4"
+      "author": "idlesauce",
+      "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
       "id": "airpsx",
@@ -3659,11 +3432,10 @@
       "description": "Remote management software for Jailbroken PlayStation 4/5",
       "last_update": "2025-05-31",
       "version": "0.19",
-      "category": "ps5_server",
+      "category": "Networking & Servers",
       "checksum": "ae025ca7727b3a8abf6a705903ca9116a6fa6e7f7ead606916109cf9044c5d63",
-      "stars": 37,
-      "owner": "barisyild",
-      "icon": "https://avatars.githubusercontent.com/u/25794892?v=4"
+      "author": "barisyild",
+      "icon_key": "9f3759126020060a5c704d65111b831506c325b3453b44496a0e5705372389ec"
     },
     {
       "id": "ps5-remoteplay-get-pin",
@@ -3675,11 +3447,10 @@
       "description": "Get Remote Play pairing PIN for offline activated accounts",
       "last_update": "2025-03-09",
       "version": "v0.1.1",
-      "category": "PS5_Remote",
+      "category": "Networking & Servers",
       "checksum": "1d611c1856dd2f4b4b6cb42ead1128a7f08a26585788f92de79fa4f67d721472",
-      "stars": 57,
-      "owner": "idlesauce",
-      "icon": "https://avatars.githubusercontent.com/u/148508202?v=4"
+      "author": "idlesauce",
+      "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     }
   ]
 }
