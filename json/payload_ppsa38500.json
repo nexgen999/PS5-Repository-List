@@ -19,6 +19,21 @@
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
+      "id": "vi-patch",
+      "name": "VI-Patch",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.3/vi-patch.elf",
+      "source": "https://github.com/ZiZc3/VI-Patch/releases",
+      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.3/vi-patch.elf",
+      "description": "VI patches for PS5",
+      "last_update": "2026-12-04",
+      "version": "v1.9.3",
+      "category": "PPSA38500",
+      "checksum": "9fb302a38c32588ff5083003ebeb36ad40faf430c384559030e122536cbc7727",
+      "author": "ZiZc3",
+      "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
+    },
+    {
       "id": "lpz-framegen",
       "name": "LPZ-Framegen",
       "filename": "lpz_framegen.elf",
@@ -33,21 +48,6 @@
       "author": "Lilpez",
       "port": 7979,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
-    },
-    {
-      "id": "vi-patch",
-      "name": "VI-Patch",
-      "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.2/vi-patch.elf",
-      "source": "https://github.com/ZiZc3/VI-Patch/releases",
-      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.2/vi-patch.elf",
-      "description": "VI patches for PS5",
-      "last_update": "2026-12-03",
-      "version": "v1.9.2",
-      "category": "PPSA38500",
-      "checksum": "5b03645fd5d0e152eca5b7cb4bb81b2ab3fa55af9f99ce4ed5082aeacc97ad05",
-      "author": "ZiZc3",
-      "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
       "id": "ps5-mvfg-auto-baseps5",

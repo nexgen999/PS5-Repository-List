@@ -129,6 +129,21 @@
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
+      "id": "vi-patch",
+      "name": "VI-Patch",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.3/vi-patch.elf",
+      "source": "https://github.com/ZiZc3/VI-Patch/releases",
+      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.3/vi-patch.elf",
+      "description": "VI patches for PS5",
+      "last_update": "2026-12-04",
+      "version": "v1.9.3",
+      "category": "PPSA38500",
+      "checksum": "9fb302a38c32588ff5083003ebeb36ad40faf430c384559030e122536cbc7727",
+      "author": "ZiZc3",
+      "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
+    },
+    {
       "id": "alembic",
       "name": "Alembic",
       "filename": "alembic-v0.8.0.elf",
@@ -239,21 +254,6 @@
       "author": "coru182",
       "port": 8099,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
-    },
-    {
-      "id": "vi-patch",
-      "name": "VI-Patch",
-      "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.2/vi-patch.elf",
-      "source": "https://github.com/ZiZc3/VI-Patch/releases",
-      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.2/vi-patch.elf",
-      "description": "VI patches for PS5",
-      "last_update": "2026-12-03",
-      "version": "v1.9.2",
-      "category": "PPSA38500",
-      "checksum": "5b03645fd5d0e152eca5b7cb4bb81b2ab3fa55af9f99ce4ed5082aeacc97ad05",
-      "author": "ZiZc3",
-      "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
       "id": "onix-hub",
@@ -839,6 +839,21 @@
       "author": "abcde6543",
       "port": 8085,
       "icon_key": "770b59ec9c9477cb4bdf22b8af6c78c118ca1a11ebb415102714806d6fd29d0c"
+    },
+    {
+      "id": "noupdate",
+      "name": "NoUpdate",
+      "filename": "NoUpdate.elf",
+      "url": "https://github.com/zerodayofficial/NoUpdate/releases/download/v1.0.0/NoUpdate.elf",
+      "source": "https://github.com/zerodayofficial/NoUpdate/releases",
+      "source_direct": "https://github.com/zerodayofficial/NoUpdate/releases/download/v1.0.0/NoUpdate.elf",
+      "description": "",
+      "last_update": "2026-11-21",
+      "version": "v1.0.0",
+      "category": "Utilities & Tools",
+      "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
+      "author": "zerodayofficial",
+      "icon_key": "dfde01f3d9e5bcdd4588db68fe304252a73693b8839e95fb856580288e24ee46"
     },
     {
       "id": "fceummps5",
