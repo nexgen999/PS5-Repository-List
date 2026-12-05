@@ -17,6 +17,7 @@
  * Checksum: GitHub asset digest (sha256); else downloaded + hashed, cached via previous payload_all.json.
  * Port: main port the payload listens on, from json/repo-ports.json (curated from the READMEs).
  * Stars: GitHub stars of the repository (from repos-database.json), for sorting.
+ * Firmware: fw_min / fw_max as major*100+minor (10.40 -> 1040) from json/payload-firmware.json (per catalog id; only ranges the authors state).
  */
 
 const fs = require('fs');
@@ -28,6 +29,7 @@ const DB_PATH = path.join(JSON_DIR, 'repos-database.json');
 const ALL_PATH = path.join(JSON_DIR, 'payload_all.json');
 const ICONS_FILE = 'payload_icons.json';
 const PORTS_PATH = path.join(JSON_DIR, 'repo-ports.json'); // { "owner/repo": { port, protocol, ... } }
+const FIRMWARE_PATH = path.join(JSON_DIR, 'payload-firmware.json'); // { "<id>": { fw_min: "4.03", fw_max: "10.40", evidence, url } }
 const MIRROR = 'https://itsplk.github.io/ps5-payloads-mirror';
 const MAX_ICON_CHARS = 12288; // Payload Manager limit per data URI
 
@@ -128,7 +130,13 @@ async function main() {
   const mirror = await loadMirror();
   const icons = {};
   const avatarKeys = new Map(); // avatar url -> Promise<icon key|null>
+  // Payload Manager NG shows its app icon, not the owner's avatar.
+  const selfIcon = `data:image/png;base64,${fs.readFileSync(path.join(__dirname, '../assets/payload-manager-ng.png')).toString('base64')}`;
   const iconKeyFor = (repo, mirrorEntry) => {
+    if (repoKey(repo.htmlUrl) === SELF_REPO) {
+      icons[sha256(selfIcon)] = selfIcon;
+      return Promise.resolve(sha256(selfIcon));
+    }
     if (mirrorEntry && mirror.icons[mirrorEntry.icon_key]) {
       icons[mirrorEntry.icon_key] = mirror.icons[mirrorEntry.icon_key];
       return Promise.resolve(mirrorEntry.icon_key);
@@ -148,6 +156,13 @@ async function main() {
   const payloads = [];
   const ports = fs.existsSync(PORTS_PATH) ? JSON.parse(fs.readFileSync(PORTS_PATH, 'utf8')) : {};
 
+  const firmware = fs.existsSync(FIRMWARE_PATH) ? JSON.parse(fs.readFileSync(FIRMWARE_PATH, 'utf8')) : {};
+  // "10.40" -> 1040; anything else (null, unknown) -> no field
+  const fwNumber = (text) => {
+    const m = /^(\d+)\.(\d+)$/.exec(text || '');
+    return m ? Number(m[1]) * 100 + Number(m[2]) : 0;
+  };
+
   for (const repo of db.repos || []) {
     const rel = repo.latestRelease;
     if (!rel || seen.has(repo.fullName)) continue; // repo may be listed in several categories
@@ -162,7 +177,7 @@ async function main() {
     for (const asset of elfs) {
       let id = elfs.length > 1 ? `${slug(repo.name)}-${slug(asset.name)}` : slug(repo.name);
       if (payloads.some((p) => p.id === id)) id = `${slug(repo.owner)}-${id}`; // forks with same repo name
-      // PLDMGR-NG updates itself from the entry with id "pldmgr" in this catalog.
+      // Payload Manager NG updates itself from the entry with id "pldmgr" in this catalog.
       const isSelf = repoKey(repo.htmlUrl) === SELF_REPO && /^pldmgr/i.test(asset.name);
       if (isSelf) id = 'pldmgr';
 
@@ -177,7 +192,7 @@ async function main() {
 
       payloads.push({
         id,
-        name: isSelf ? 'PLDMGR-NG' : elfs.length > 1 ? `${repo.name} (${asset.name})` : repo.name,
+        name: isSelf ? 'Payload Manager NG' : elfs.length > 1 ? `${repo.name} (${asset.name})` : repo.name,
         filename: asset.name,
         url: asset.downloadUrl,
         source: `${repo.htmlUrl}/releases`,
@@ -190,6 +205,8 @@ async function main() {
         author: repo.owner,
         ...(ports[repoKey(repo.htmlUrl)] ? { port: ports[repoKey(repo.htmlUrl)].port } : {}),
         ...(Number.isInteger(repo.stars) ? { stars: repo.stars } : {}),
+        ...(fwNumber(firmware[id]?.fw_min) ? { fw_min: fwNumber(firmware[id].fw_min) } : {}),
+        ...(fwNumber(firmware[id]?.fw_max) ? { fw_max: fwNumber(firmware[id].fw_max) } : {}),
         icon_key: iconKey
       });
     }
