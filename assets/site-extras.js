@@ -1,7 +1,7 @@
 // Fork extras for the Options dialog, kept outside the prebuilt bundle (assets/index.js)
 // so upstream bundle updates merge without conflicts:
 //  - "PS5 Payload Manager" section with the json/payload_*.json catalog links
-//  - English for the French texts hardcoded in the bundle (any UI language except fr)
+//  - English for the French texts hardcoded in the bundle (any UI language except fr), on the whole page
 (() => {
   const SECTION_ID = 'payload-manager-links';
   const PREFS_KEY = 'ps5_repo_preferences_v2';
@@ -28,19 +28,82 @@
     'Ελληνικά (Grec)': 'Ελληνικά (Greek)',
     'Svenska (Suède)': 'Svenska (Sweden)',
     'Română (Roumanie)': 'Română (Romania)',
-    'Čeština (Tchèque)': 'Čeština (Czech)'
+    'Čeština (Tchèque)': 'Čeština (Czech)',
+    // main view, table, side panels, release/commit dialogs
+    'Effacer recherche': 'Clear search',
+    'Historique GitHub': 'GitHub history',
+    'Aucun commit récent enregistré.': 'No recent commits recorded.',
+    'Inspecter le commit': 'Inspect commit',
+    'Page de Release GitHub': 'GitHub release page',
+    'Aucun fichier binaire attaché directement à cette release (Code source disponible sur GitHub).': 'No binary files attached to this release (source code is on GitHub).',
+    'Aucun asset binaire pour cette version.': 'No binary assets for this release.',
+    'Commit récent': 'Recent commit',
+    'Commit récent (< 3 jours)': 'Recent commit (< 3 days)',
+    'Alerte': 'Alert',
+    'Alertes': 'Alerts',
+    'Alertes actives': 'Active alerts',
+    'Alertes commits': 'Commit alerts',
+    'Masquer la barre latérale': 'Hide sidebar',
+    'Afficher la barre latérale': 'Show sidebar',
+    'Masquer la liste gauche': 'Hide left list',
+    'Afficher la liste gauche': 'Show left list',
+    'Masquer Liste': 'Hide list',
+    'Afficher Liste': 'Show list',
+    'Trier par': 'Sort by',
+    'Étoiles ★': 'Stars ★',
+    'Dernier commit': 'Last commit',
+    'Dernier Commit': 'Last Commit',
+    'Nom (A-Z)': 'Name (A-Z)',
+    'Dernière release': 'Latest release',
+    'Auteur': 'Author',
+    'Langage': 'Language',
+    'Dépôt': 'Repository',
+    'Dépôts': 'Repositories',
+    'Dépôts sélectionnés': 'Selected repositories',
+    'Voir README': 'View README',
+    'Commits récents': 'Recent commits',
+    "Sélectionnez un dépôt dans la liste de gauche pour l'examiner.": 'Select a repository in the list on the left to inspect it.',
+    'Chargement des dépôts PS5...': 'Loading PS5 repositories...'
   };
+  // Texts that follow a number ("466 dépôts répertoriés").
+  const EN_SUFFIX = {
+    ' dépôts répertoriés': ' repositories listed',
+    ' commits répertoriés': ' commits listed',
+    ' versions récentes prêtes au déploiement': ' recent releases ready to deploy'
+  };
+  // The same map backwards, so switching to French again restores the bundle's text.
+  const FR = Object.fromEntries(Object.entries({ ...EN, ...EN_SUFFIX }).map(([fr, en]) => [en, fr]));
+  const ATTRS = ['title', 'aria-label', 'placeholder'];
 
   const uiLang = () => {
     try { return JSON.parse(localStorage.getItem(PREFS_KEY) || '{}').lang || 'en'; } catch { return 'en'; }
   };
 
+  // Swap a text for the UI language; returns null when nothing changes.
+  function swap(text, toFrench) {
+    const key = text.trim();
+    const map = toFrench ? FR : EN;
+    if (key && map[key]) return text.replace(key, map[key]);
+    for (const [fr, en] of Object.entries(EN_SUFFIX)) {
+      const [from, to] = toFrench ? [en, fr] : [fr, en];
+      if (text.endsWith(from)) return text.slice(0, -from.length) + to;
+    }
+    return null;
+  }
+
   function translate(root) {
-    if (uiLang() === 'fr') return;
+    const toFrench = uiLang() === 'fr';
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
     for (let n = walker.nextNode(); n; n = walker.nextNode()) {
-      const key = n.nodeValue.trim();
-      if (EN[key]) n.nodeValue = n.nodeValue.replace(key, EN[key]);
+      const next = swap(n.nodeValue, toFrench);
+      if (next !== null && next !== n.nodeValue) n.nodeValue = next;
+    }
+    for (const e of root.querySelectorAll('[title],[aria-label],[placeholder]')) {
+      for (const a of ATTRS) {
+        const v = e.getAttribute(a);
+        const next = v && swap(v, toFrench);
+        if (next && next !== v) e.setAttribute(a, next);
+      }
     }
   }
   const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -95,7 +158,6 @@
     // The project GitHub link only exists inside the Options dialog (language independent).
     const anchor = document.querySelector('a[href^="https://github.com/"][href$="/PS5-Repository-List"]');
     if (!anchor || !anchor.parentElement) return;
-    translate(anchor.closest('.fixed') || anchor.parentElement.parentElement); // whole dialog; re-run on every DOM change
     if (document.getElementById(SECTION_ID)) return;
 
     const section = el('div', 'pt-2 border-t border-slate-800 space-y-2');
@@ -114,5 +176,15 @@
     }
   }
 
-  new MutationObserver(inject).observe(document.documentElement, { childList: true, subtree: true, characterData: true });
+  // Batch DOM changes into one pass per frame; our own edits trigger one more, harmless pass.
+  let queued = false;
+  new MutationObserver(() => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => {
+      queued = false;
+      translate(document.body);
+      inject();
+    });
+  }).observe(document.documentElement, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS });
 })();
