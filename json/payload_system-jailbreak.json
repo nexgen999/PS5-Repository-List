@@ -3,6 +3,25 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "ps5-cooling-system-center-pro",
+      "name": "ps5-cooling-system-center-pro",
+      "filename": "PS5_Cooling_System_Center_v2.5.4.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.4/PS5_Cooling_System_Center_v2.5.4.elf",
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.4/PS5_Cooling_System_Center_v2.5.4.elf",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-05",
+      "version": "v2.5.4",
+      "category": "System & Jailbreak",
+      "checksum": "1ecf5e069cf16be42a7a26573a40d34ef032f41486207e5e3d61304f464f6e3f",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 25,
+      "fw_min": 100,
+      "fw_max": 1422,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
       "id": "ps5-payload-manager",
       "name": "ps5-payload-manager",
       "filename": "pldmgr_v0.6.6.elf",
@@ -15,7 +34,7 @@
       "category": "System & Jailbreak",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 950,
+      "stars": 957,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -31,7 +50,7 @@
       "category": "System & Jailbreak",
       "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
       "author": "EchoStretch",
-      "stars": 1124,
+      "stars": 1147,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -48,28 +67,9 @@
       "checksum": "ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 681,
+      "stars": 685,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
-    },
-    {
-      "id": "ps5-cooling-system-center-pro",
-      "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.5.3.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.3/PS5_Cooling_System_Center_v2.5.3.elf",
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.3/PS5_Cooling_System_Center_v2.5.3.elf",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-04",
-      "version": "v2.5.3",
-      "category": "System & Jailbreak",
-      "checksum": "c361a8a5f618da2d9954ab649dc961d89fdae175806f3f30f770526161e35295",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 25,
-      "fw_min": 100,
-      "fw_max": 1422,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "autokstuff",
@@ -136,7 +136,7 @@
       "category": "System & Jailbreak",
       "checksum": "0cce7da6fba48665bc05633f2c6378cc711daaee86859560450cc5a236fbbd70",
       "author": "mushidani",
-      "stars": 14,
+      "stars": 15,
       "fw_min": 1360,
       "fw_max": 1360,
       "icon_key": "786e8a51810e9d8f3415e437825ee7b2b070d6c7a648e4cab5289bce02277f6a"

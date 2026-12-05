@@ -20,6 +20,71 @@
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
+      "id": "elf-launcher",
+      "name": "elf-launcher",
+      "filename": "elf-launcher.elf",
+      "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.7/elf-launcher.elf",
+      "source": "https://github.com/X-F1REBALL-X/elf-launcher/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.7/elf-launcher.elf",
+      "description": "Home screen and browser ELF payload launcher for a jailbroken PS5.",
+      "last_update": "2026-12-05",
+      "version": "v2.1.7",
+      "category": "Utilities & Tools",
+      "checksum": "0baa8d3c550250fba120aa5d583e90aa31bcf2b2fd2d763709085bbff41fa4d9",
+      "author": "X-F1REBALL-X",
+      "port": 1000,
+      "stars": 23,
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
+    },
+    {
+      "id": "garlic-worker-garlic-worker-ps4",
+      "name": "garlic-worker (garlic-worker-ps4.elf)",
+      "filename": "garlic-worker-ps4.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.4/garlic-worker-ps4.elf",
+      "source": "https://github.com/earthonion/garlic-worker/releases",
+      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.4/garlic-worker-ps4.elf",
+      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
+      "last_update": "2026-12-05",
+      "version": "v1.7.4",
+      "category": "Files & Saves",
+      "checksum": "29e0188c0fbfaac88384b3b5cf6e7fc240c3648eee84e0de26a7b217e37ba0e4",
+      "author": "earthonion",
+      "stars": 21,
+      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
+    },
+    {
+      "id": "garlic-worker-garlic-worker-ps5",
+      "name": "garlic-worker (garlic-worker-ps5.elf)",
+      "filename": "garlic-worker-ps5.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.4/garlic-worker-ps5.elf",
+      "source": "https://github.com/earthonion/garlic-worker/releases",
+      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.4/garlic-worker-ps5.elf",
+      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
+      "last_update": "2026-12-05",
+      "version": "v1.7.4",
+      "category": "Files & Saves",
+      "checksum": "54e9a711b4a7680ec7a99d87a798e0b39f6946d2bf9117bdedc367ecbd9c0737",
+      "author": "earthonion",
+      "stars": 21,
+      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
+    },
+    {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "filename": "kstuff-ng-e065672.elf",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.4/kstuff-ng-e065672.elf",
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.4/kstuff-ng-e065672.elf",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-05",
+      "version": "v0.13.0-beta.4",
+      "category": "Games",
+      "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
+      "author": "leolobato",
+      "stars": 1135,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
       "id": "pldmgr",
       "name": "Payload Manager NG",
       "filename": "pldmgr-ng_v0.7.3.elf",
@@ -36,6 +101,61 @@
       "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
     },
     {
+      "id": "ps5-cleanup",
+      "name": "PS5-Cleanup",
+      "filename": "ps5cleanup_v1.5.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/ps5cleanup_v1.5.elf",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/ps5cleanup_v1.5.elf",
+      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
+      "last_update": "2026-12-05",
+      "version": "v1.5",
+      "category": "Utilities & Tools",
+      "checksum": "ae0a35f9dfc7097ea5d7f2de3bb70b06376895fd77de9aae9570508c556476bb",
+      "author": "xXBneutzerNameXx",
+      "port": 9100,
+      "stars": 162,
+      "fw_min": 403,
+      "fw_max": 1360,
+      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
+    },
+    {
+      "id": "ps5-cooling-system-center-pro",
+      "name": "ps5-cooling-system-center-pro",
+      "filename": "PS5_Cooling_System_Center_v2.5.4.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.4/PS5_Cooling_System_Center_v2.5.4.elf",
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.4/PS5_Cooling_System_Center_v2.5.4.elf",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-05",
+      "version": "v2.5.4",
+      "category": "System & Jailbreak",
+      "checksum": "1ecf5e069cf16be42a7a26573a40d34ef032f41486207e5e3d61304f464f6e3f",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 25,
+      "fw_min": 100,
+      "fw_max": 1422,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
+      "id": "ps5-dump-forge",
+      "name": "ps5-dump-forge",
+      "filename": "ps5-dump-forge-0.6.2-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
+      "source": "https://github.com/quer3q/ps5-dump-forge/releases",
+      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
+      "description": "A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself.",
+      "last_update": "2026-12-05",
+      "version": "v0.6.2",
+      "category": "Games",
+      "checksum": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
+      "author": "quer3q",
+      "port": 8095,
+      "stars": 651,
+      "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
+    },
+    {
       "id": "ps5-payload-manager",
       "name": "ps5-payload-manager",
       "filename": "pldmgr_v0.6.6.elf",
@@ -48,27 +168,78 @@
       "category": "System & Jailbreak",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 950,
+      "stars": 957,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
+    },
+    {
+      "id": "ps5-usb-formatierer",
+      "name": "ps5-usb-formatierer",
+      "filename": "usb_format.elf",
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.75/usb_format.elf",
+      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
+      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.75/usb_format.elf",
+      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
+      "last_update": "2026-12-05",
+      "version": "v2.6.75",
+      "category": "Utilities & Tools",
+      "checksum": "ee6138d21eddb2f64301c3540ea632eaef469f33458f5ff7350cc7f6df9812be",
+      "author": "strongt1me",
+      "port": 8090,
+      "stars": 15,
+      "fw_min": 100,
+      "fw_max": 1422,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.4.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.4/ps5upload-13.1.4.elf",
+      "filename": "ps5upload-13.1.6.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.6/ps5upload-13.1.6.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.4/ps5upload-13.1.4.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.6/ps5upload-13.1.6.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-05",
-      "version": "v13.1.4",
+      "version": "v13.1.6",
       "category": "Networking & Servers",
-      "checksum": "8627f93197ca6d27be4c6bf5e314ad57716b751a8e3a213e10e9aff47b9a3227",
+      "checksum": "719e5faca9f8f55d20821bbf5da2d850abb10d0b3ab34e825ae03cfbbc48448e",
       "author": "phantomptr",
       "port": 9120,
-      "stars": 1660,
+      "stars": 1670,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "wk-store-wk-store-restore-v1-2-5",
+      "name": "wk-store (WK_Store_Restore_V1.2.5.elf)",
+      "filename": "WK_Store_Restore_V1.2.5.elf",
+      "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.5/WK_Store_Restore_V1.2.5.elf",
+      "source": "https://github.com/X-F1REBALL-X/wk-store/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.5/WK_Store_Restore_V1.2.5.elf",
+      "description": "PS5 jailbreak installed on the Store tile. Runs Relapse from the home screen, then opens Elf Launcher.",
+      "last_update": "2026-12-05",
+      "version": "v1.2.5",
+      "category": "Loaders",
+      "checksum": "f58603b88d247c54d4d627c211549d3d25ea7fcf7a2f0706cad5329afdc21f86",
+      "author": "X-F1REBALL-X",
+      "stars": 49,
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
+    },
+    {
+      "id": "wk-store-wk-store-v1-2-5",
+      "name": "wk-store (WK_Store_V1.2.5.elf)",
+      "filename": "WK_Store_V1.2.5.elf",
+      "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.5/WK_Store_V1.2.5.elf",
+      "source": "https://github.com/X-F1REBALL-X/wk-store/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.5/WK_Store_V1.2.5.elf",
+      "description": "PS5 jailbreak installed on the Store tile. Runs Relapse from the home screen, then opens Elf Launcher.",
+      "last_update": "2026-12-05",
+      "version": "v1.2.5",
+      "category": "Loaders",
+      "checksum": "03f22f5cdd24be0a4c915e46303d7fae6f732b7c57d130f09e8eaa7e94c561bd",
+      "author": "X-F1REBALL-X",
+      "stars": 49,
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "garlic-savemgr",
@@ -84,7 +255,7 @@
       "checksum": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2",
       "author": "earthonion",
       "port": 8082,
-      "stars": 275,
+      "stars": 276,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -100,7 +271,7 @@
       "category": "System & Jailbreak",
       "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
       "author": "EchoStretch",
-      "stars": 1124,
+      "stars": 1147,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -117,25 +288,9 @@
       "checksum": "ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 681,
+      "stars": 685,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "filename": "kstuff-ng-e065672.elf",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.3/kstuff-ng-e065672.elf",
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.3/kstuff-ng-e065672.elf",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-04",
-      "version": "v0.13.0-beta.3",
-      "category": "Games",
-      "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
-      "author": "leolobato",
-      "stars": 1135,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
       "id": "ps5-bazzite-deck",
@@ -150,27 +305,8 @@
       "category": "Loaders",
       "checksum": "77f7a6c2c8ced3328694ab82f8fe6502f4115a527dd6007e4c858771b613a2d4",
       "author": "VivaLaVent",
-      "stars": 654,
+      "stars": 655,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
-    },
-    {
-      "id": "ps5-cooling-system-center-pro",
-      "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.5.3.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.3/PS5_Cooling_System_Center_v2.5.3.elf",
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.3/PS5_Cooling_System_Center_v2.5.3.elf",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-04",
-      "version": "v2.5.3",
-      "category": "System & Jailbreak",
-      "checksum": "c361a8a5f618da2d9954ab649dc961d89fdae175806f3f30f770526161e35295",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 25,
-      "fw_min": 100,
-      "fw_max": 1422,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "ps5-fpsunlocker-gta6",
@@ -186,7 +322,7 @@
       "checksum": "a1053262b03730a0854be070f61cda08379a4201955bb2c2e248714b1ccfaba5",
       "author": "HSgod",
       "port": 6160,
-      "stars": 737,
+      "stars": 749,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -202,7 +338,7 @@
       "category": "PPSA38500",
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "author": "Swordpdf",
-      "stars": 516,
+      "stars": 551,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -218,7 +354,7 @@
       "category": "PPSA38500",
       "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
       "author": "Swordpdf",
-      "stars": 516,
+      "stars": 551,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -234,7 +370,7 @@
       "category": "PPSA38500",
       "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
       "author": "Swordpdf",
-      "stars": 516,
+      "stars": 551,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -300,7 +436,7 @@
       "category": "PPSA38500",
       "checksum": "83bad0e843b0e7c51c29f0db70717458ac89df8f65ba44a0af748b40432d84b3",
       "author": "ZiZc3",
-      "stars": 1197,
+      "stars": 1203,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -317,7 +453,7 @@
       "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 547,
+      "stars": 555,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -401,59 +537,8 @@
       "category": "Games",
       "checksum": "a7d726767f8e275ae1dc55cf60c3df6b89549b76b70594fe3b62cf9f2da77768",
       "author": "abasow",
-      "stars": 21,
+      "stars": 23,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
-    },
-    {
-      "id": "garlic-worker-garlic-worker-ps4",
-      "name": "garlic-worker (garlic-worker-ps4.elf)",
-      "filename": "garlic-worker-ps4.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.2/garlic-worker-ps4.elf",
-      "source": "https://github.com/earthonion/garlic-worker/releases",
-      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.2/garlic-worker-ps4.elf",
-      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
-      "last_update": "2026-12-01",
-      "version": "v1.7.2",
-      "category": "Files & Saves",
-      "checksum": "4fc8c5def618a15826c52bc04dfac8597be02488835fd1b2ab70300fbe9aa24d",
-      "author": "earthonion",
-      "stars": 21,
-      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
-    },
-    {
-      "id": "garlic-worker-garlic-worker-ps5",
-      "name": "garlic-worker (garlic-worker-ps5.elf)",
-      "filename": "garlic-worker-ps5.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.2/garlic-worker-ps5.elf",
-      "source": "https://github.com/earthonion/garlic-worker/releases",
-      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.2/garlic-worker-ps5.elf",
-      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
-      "last_update": "2026-12-01",
-      "version": "v1.7.2",
-      "category": "Files & Saves",
-      "checksum": "c46ca845a03822c5c587b5fc0bc013587931d739d8c11bd9db0faf883a7c9381",
-      "author": "earthonion",
-      "stars": 21,
-      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
-    },
-    {
-      "id": "ps5-usb-formatierer",
-      "name": "ps5-usb-formatierer",
-      "filename": "usb_format.elf",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.74/usb_format.elf",
-      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.74/usb_format.elf",
-      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
-      "last_update": "2026-12-01",
-      "version": "v2.6.74",
-      "category": "Utilities & Tools",
-      "checksum": "996982f49f7320b27b19fb7f93aeedebd084ddb54c31e67fedec06b7f65979fb",
-      "author": "strongt1me",
-      "port": 8090,
-      "stars": 15,
-      "fw_min": 100,
-      "fw_max": 1422,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "autokstuff",
@@ -488,23 +573,6 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
-      "id": "ps5-dump-forge",
-      "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.6.1-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
-      "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
-      "description": "A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself.",
-      "last_update": "2026-11-29",
-      "version": "v0.6.1",
-      "category": "Games",
-      "checksum": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac",
-      "author": "quer3q",
-      "port": 8095,
-      "stars": 650,
-      "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
-    },
-    {
       "id": "ps5debug-ng",
       "name": "ps5debug-NG",
       "filename": "ps5debug-NG_v1.3.3.elf",
@@ -518,7 +586,7 @@
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "author": "OpenSourcereR-dev",
       "port": 744,
-      "stars": 213,
+      "stars": 215,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
@@ -552,7 +620,7 @@
       "category": "Games",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1729,
+      "stars": 1730,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -568,7 +636,7 @@
       "category": "Games",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1729,
+      "stars": 1730,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -584,7 +652,7 @@
       "category": "Games",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1729,
+      "stars": 1730,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -604,25 +672,6 @@
       "icon_key": "5302dc89967e1176372a7d1dec7d16354e926cb020822ac216ddda4038e936c3"
     },
     {
-      "id": "ps5-cleanup",
-      "name": "PS5-Cleanup",
-      "filename": "ps5cleanup_v1.4.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.4/ps5cleanup_v1.4.elf",
-      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
-      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.4/ps5cleanup_v1.4.elf",
-      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "last_update": "2026-11-28",
-      "version": "v1.4",
-      "category": "Utilities & Tools",
-      "checksum": "b696f850b31dabd63b3942327a58c0ca65056bda8b3fe74c695e1792f80cb114",
-      "author": "xXBneutzerNameXx",
-      "port": 9100,
-      "stars": 161,
-      "fw_min": 403,
-      "fw_max": 1360,
-      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
-    },
-    {
       "id": "ps5library",
       "name": "PS5Library",
       "filename": "ps5library-agent.elf",
@@ -635,7 +684,7 @@
       "category": "Games",
       "checksum": "e6a77df6fca3e23e59bd9be65c2da9fb03e793a38902c66b4208ca29287a11a1",
       "author": "rdiol12",
-      "stars": 50,
+      "stars": 51,
       "icon_key": "e1b4957b1ddae5684b2ea918501f79c4539477a5d047b05bad6e378ae22866df"
     },
     {
@@ -736,7 +785,7 @@
       "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
       "author": "owendswang",
       "port": 8888,
-      "stars": 414,
+      "stars": 416,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -753,7 +802,7 @@
       "checksum": "6acc2972d358dfc92b5ac66cf8cb9ca8613c096bde56ce790077a6831fb17825",
       "author": "owendswang",
       "port": 8888,
-      "stars": 414,
+      "stars": 416,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -802,7 +851,7 @@
       "checksum": "0be44a3d2f5f60550167844da991aafa859f733358077a1e45ee6cb77c1c064a",
       "author": "gasb07",
       "port": 8765,
-      "stars": 256,
+      "stars": 258,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
@@ -887,7 +936,7 @@
       "category": "Loaders",
       "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6",
       "author": "itsPLK",
-      "stars": 1813,
+      "stars": 1821,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -922,7 +971,7 @@
       "category": "Utilities & Tools",
       "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
       "author": "zerodayofficial",
-      "stars": 147,
+      "stars": 148,
       "fw_min": 600,
       "fw_max": 1360,
       "icon_key": "dfde01f3d9e5bcdd4588db68fe304252a73693b8839e95fb856580288e24ee46"
@@ -994,42 +1043,6 @@
       "stars": 87,
       "fw_max": 1422,
       "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
-    },
-    {
-      "id": "wk-store-wk-store-restore-v1-2-4",
-      "name": "wk-store (WK_Store_Restore_V1.2.4.elf)",
-      "filename": "WK_Store_Restore_V1.2.4.elf",
-      "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.4/WK_Store_Restore_V1.2.4.elf",
-      "source": "https://github.com/X-F1REBALL-X/wk-store/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.4/WK_Store_Restore_V1.2.4.elf",
-      "description": "PS5 jailbreak installed on the Store tile. Runs Relapse from the home screen, then opens Elf Launcher.",
-      "last_update": "2026-11-18",
-      "version": "v1.2.4",
-      "category": "Loaders",
-      "checksum": "f58603b88d247c54d4d627c211549d3d25ea7fcf7a2f0706cad5329afdc21f86",
-      "author": "X-F1REBALL-X",
-      "stars": 49,
-      "fw_min": 600,
-      "fw_max": 1360,
-      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
-    },
-    {
-      "id": "wk-store-wk-store-v1-2-4",
-      "name": "wk-store (WK_Store_V1.2.4.elf)",
-      "filename": "WK_Store_V1.2.4.elf",
-      "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.4/WK_Store_V1.2.4.elf",
-      "source": "https://github.com/X-F1REBALL-X/wk-store/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.4/WK_Store_V1.2.4.elf",
-      "description": "PS5 jailbreak installed on the Store tile. Runs Relapse from the home screen, then opens Elf Launcher.",
-      "last_update": "2026-11-18",
-      "version": "v1.2.4",
-      "category": "Loaders",
-      "checksum": "b1745b94445ffcc348dfd96158433b4ef8981917ad4c2da664828dbc4487b088",
-      "author": "X-F1REBALL-X",
-      "stars": 49,
-      "fw_min": 600,
-      "fw_max": 1360,
-      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "playbridge",
@@ -1132,7 +1145,7 @@
       "checksum": "1bbc659ebc82c309203fbb261666bb3d9802dcd7a20fbee3563f458eedd02b26",
       "author": "seregonwar",
       "port": 9020,
-      "stars": 45,
+      "stars": 46,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
     {
@@ -1149,7 +1162,7 @@
       "checksum": "d2d8565c7c83b1d1dfe5d66471b5941b164d21854eee6a1b2e1d945eed383cbb",
       "author": "seregonwar",
       "port": 9020,
-      "stars": 45,
+      "stars": 46,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
     {
@@ -1166,7 +1179,7 @@
       "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
       "author": "gasb07",
       "port": 8770,
-      "stars": 253,
+      "stars": 252,
       "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
     },
     {
@@ -1183,27 +1196,10 @@
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "author": "xvvulcanvx",
       "port": 9095,
-      "stars": 115,
+      "stars": 116,
       "fw_min": 500,
       "fw_max": 1360,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
-    },
-    {
-      "id": "elf-launcher",
-      "name": "elf-launcher",
-      "filename": "elf-launcher.elf",
-      "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.6/elf-launcher.elf",
-      "source": "https://github.com/X-F1REBALL-X/elf-launcher/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.6/elf-launcher.elf",
-      "description": "Home screen and browser ELF payload launcher for a jailbroken PS5.",
-      "last_update": "2026-11-12",
-      "version": "v2.1.6",
-      "category": "Utilities & Tools",
-      "checksum": "5c4a9c3146cf7ac14ce0dab35358eb5ab9cd17c647735d9fcd0932913ac2a9d2",
-      "author": "X-F1REBALL-X",
-      "port": 1000,
-      "stars": 23,
-      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "drivehop",
@@ -1437,7 +1433,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1660,
+      "stars": 1663,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -1505,7 +1501,7 @@
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 340,
+      "stars": 341,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -1716,7 +1712,7 @@
       "category": "System & Jailbreak",
       "checksum": "0cce7da6fba48665bc05633f2c6378cc711daaee86859560450cc5a236fbbd70",
       "author": "mushidani",
-      "stars": 14,
+      "stars": 15,
       "fw_min": 1360,
       "fw_max": 1360,
       "icon_key": "786e8a51810e9d8f3415e437825ee7b2b070d6c7a648e4cab5289bce02277f6a"
@@ -1832,7 +1828,7 @@
       "checksum": "440240b15768757dbd2dbe59137fe1cbed35ab3f5c06459609476da803da4656",
       "author": "TheRadziu",
       "port": 8081,
-      "stars": 1,
+      "stars": 2,
       "icon_key": "73fe66606cf81433c58c496a81370ced3f1a740ec0d08a5acc415794b782fd3e"
     },
     {
@@ -2199,7 +2195,7 @@
       "category": "Utilities & Tools",
       "checksum": "7ff24f54d70277babc7ff10d143020be97daaf0b559fd07429fc19f6e99e5536",
       "author": "fluffy-godzilla",
-      "stars": 9,
+      "stars": 10,
       "icon_key": "9154fe831f9b0fe2614c9c7af5d8768a04457dd195caf4ed2222b633b4b03483"
     },
     {
@@ -2280,7 +2276,7 @@
       "category": "Utilities & Tools",
       "checksum": "c5f257ca2bf2f95949d09f95dd6feb3353b2ad37e24c972d09fccc3beb11301c",
       "author": "ItsBlurf",
-      "stars": 156,
+      "stars": 157,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -2296,7 +2292,7 @@
       "category": "Utilities & Tools",
       "checksum": "100a21631a86a1fed456d822bb923012252575adf9cb0ca8e5346ccdacb38da5",
       "author": "ItsBlurf",
-      "stars": 156,
+      "stars": 157,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -2312,7 +2308,7 @@
       "category": "Utilities & Tools",
       "checksum": "fab1ad04daf8346e5952c115f3a08621598d29e222ff80e328a14e73a0f968c8",
       "author": "ItsBlurf",
-      "stars": 156,
+      "stars": 157,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -2466,7 +2462,7 @@
       "category": "Utilities & Tools",
       "checksum": "26419aa77b22c177b42032fb0af2c139823c4918ae046395e5a7eb50ee4ac0c6",
       "author": "stupiditytries",
-      "stars": 24,
+      "stars": 25,
       "icon_key": "0c6b71dfe8d77d3a15e87abce46b0c365f48ce91aaec0655026a15ff6a2e09a9"
     },
     {
@@ -2519,7 +2515,7 @@
       "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
       "author": "eladharels",
       "port": 8060,
-      "stars": 157,
+      "stars": 156,
       "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
     },
     {
@@ -2827,7 +2823,7 @@
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "author": "itsPLK",
       "port": 8844,
-      "stars": 300,
+      "stars": 303,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
@@ -2929,7 +2925,7 @@
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "author": "Loopayeh",
       "port": 12800,
-      "stars": 243,
+      "stars": 246,
       "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {
@@ -3356,7 +3352,7 @@
       "category": "Utilities & Tools",
       "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
       "author": "kerrdec97",
-      "stars": 40,
+      "stars": 41,
       "fw_max": 1360,
       "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
     },
@@ -3439,7 +3435,7 @@
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
       "author": "drakmor",
       "port": 53,
-      "stars": 665,
+      "stars": 668,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -3458,7 +3454,7 @@
       "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180",
       "author": "drakmor",
       "port": 53,
-      "stars": 665,
+      "stars": 668,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
