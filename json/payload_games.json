@@ -3,6 +3,23 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "alembic",
+      "name": "Alembic",
+      "filename": "alembic-v0.8.1.elf",
+      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-v0.8.1.elf",
+      "source": "https://github.com/fthdgn-gh/Alembic/releases",
+      "source_direct": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-v0.8.1.elf",
+      "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC.",
+      "last_update": "2026-12-05",
+      "version": "v0.8.1",
+      "category": "Games",
+      "checksum": "200962f7dc358927768eedfd062bb8215b79d982369fc562a7ee40cad01b1e09",
+      "author": "fthdgn-gh",
+      "port": 5940,
+      "stars": 89,
+      "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
+    },
+    {
       "id": "playden-ps5",
       "name": "playden-ps5",
       "filename": "kstuff-ng-e065672.elf",
@@ -15,7 +32,7 @@
       "category": "Games",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1133,
+      "stars": 1134,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -33,23 +50,6 @@
       "author": "Oliv3rmoon",
       "stars": 16,
       "icon_key": "f4d021d4d5ffac61c4085f581399f24896029e53c14fb94c533044870325495e"
-    },
-    {
-      "id": "alembic",
-      "name": "Alembic",
-      "filename": "alembic-v0.8.0.elf",
-      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-v0.8.0.elf",
-      "source": "https://github.com/fthdgn-gh/Alembic/releases",
-      "source_direct": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-v0.8.0.elf",
-      "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC.",
-      "last_update": "2026-12-03",
-      "version": "v0.8.0",
-      "category": "Games",
-      "checksum": "e4ec1b18440be390dffaf1cf75f3efed3c6f7b8bd341e58243ae4ca17e778e47",
-      "author": "fthdgn-gh",
-      "port": 5940,
-      "stars": 89,
-      "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
       "id": "onix-hub",
@@ -194,7 +194,9 @@
       "checksum": "0be44a3d2f5f60550167844da991aafa859f733358077a1e45ee6cb77c1c064a",
       "author": "gasb07",
       "port": 8765,
-      "stars": 256,
+      "stars": 257,
+      "fw_min": 400,
+      "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
@@ -261,6 +263,8 @@
       "author": "knutwurst",
       "port": 12880,
       "stars": 344,
+      "fw_min": 100,
+      "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
     },
     {
@@ -327,6 +331,8 @@
       "checksum": "605de0fa37d359a7fb0b20da14c8628f5428358ef67454d147b71da4a4380d3a",
       "author": "Tenten1824",
       "stars": 0,
+      "fw_min": 701,
+      "fw_max": 1360,
       "icon_key": "c636f30ad415940120de42f5343d60dcf7e925eafd329cddf896498a4516ba69"
     },
     {
@@ -507,6 +513,8 @@
       "checksum": "556ae30754a97a6380eba97dc876820f2cb9115c612587befacf1e2ef6ba18ee",
       "author": "ps5xploit",
       "stars": 47,
+      "fw_min": 100,
+      "fw_max": 1360,
       "icon_key": "14a92757ec19ff3bf05036beb055fc3293657d2ee8a8344fb16a2bf3bd478f3b"
     },
     {
@@ -523,7 +531,7 @@
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "author": "itsPLK",
       "port": 8844,
-      "stars": 299,
+      "stars": 300,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
@@ -574,6 +582,7 @@
       "author": "EchoStretch",
       "port": 8081,
       "stars": 214,
+      "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -608,6 +617,8 @@
       "author": "aydencharles",
       "port": 9023,
       "stars": 110,
+      "fw_min": 403,
+      "fw_max": 1360,
       "icon_key": "a90b545c339b5f19421fed81f67dc04a481f40866aa8deb0dfe573870ca9ef6b"
     },
     {
@@ -658,6 +669,7 @@
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
       "author": "BestPig",
       "stars": 301,
+      "fw_max": 1200,
       "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     }
   ]

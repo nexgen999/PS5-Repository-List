@@ -48,6 +48,8 @@
       "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6",
       "author": "itsPLK",
       "stars": 1811,
+      "fw_min": 300,
+      "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
     },
     {
@@ -81,6 +83,8 @@
       "checksum": "f58603b88d247c54d4d627c211549d3d25ea7fcf7a2f0706cad5329afdc21f86",
       "author": "X-F1REBALL-X",
       "stars": 49,
+      "fw_min": 600,
+      "fw_max": 1360,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -97,6 +101,8 @@
       "checksum": "b1745b94445ffcc348dfd96158433b4ef8981917ad4c2da664828dbc4487b088",
       "author": "X-F1REBALL-X",
       "stars": 49,
+      "fw_min": 600,
+      "fw_max": 1360,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -113,6 +119,8 @@
       "checksum": "3f61a85ddb8751cad71bb4eb1bc16b9ce43f0dd2a469be8e86ea9b0bb8a846aa",
       "author": "Wigglez-sudo",
       "stars": 2,
+      "fw_min": 1200,
+      "fw_max": 1270,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -129,6 +137,8 @@
       "checksum": "f6990e6ba719605cb1623248574a5a70279f72c25c3f812387f611b1759a0122",
       "author": "Wigglez-sudo",
       "stars": 2,
+      "fw_min": 1200,
+      "fw_max": 1200,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -145,6 +155,8 @@
       "checksum": "8d3ad127bd79f20a4413b2fc9e1938fcd778b0ad9e5515494f1b4b5ddd30be4e",
       "author": "Wigglez-sudo",
       "stars": 2,
+      "fw_min": 1202,
+      "fw_max": 1202,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -161,6 +173,8 @@
       "checksum": "7c57d2faf47f794c9efdd91d2e86cce53a8f94a18bb3845a2a6eaa803f6407d5",
       "author": "Wigglez-sudo",
       "stars": 2,
+      "fw_min": 1220,
+      "fw_max": 1220,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -177,6 +191,8 @@
       "checksum": "3f9648b183bd7b43dcc9c1e35a580bf12ff87f59d72bdd49b0c216f80f157b76",
       "author": "Wigglez-sudo",
       "stars": 2,
+      "fw_min": 1240,
+      "fw_max": 1240,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -193,6 +209,8 @@
       "checksum": "17b5041d29fe02461a4aefff0d2aeddaad71da7623eec0fa57084ea3df2be386",
       "author": "Wigglez-sudo",
       "stars": 2,
+      "fw_min": 1260,
+      "fw_max": 1260,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -209,6 +227,8 @@
       "checksum": "b252dc718ee2a22b8951a344671c6402498885704a6cef407cf057fde2b59e4b",
       "author": "Wigglez-sudo",
       "stars": 2,
+      "fw_min": 1270,
+      "fw_max": 1270,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -225,6 +245,8 @@
       "checksum": "42349dd534b3779e6b94e0c5679f984f3ec0266dd4e0dcd8640875f680ec2450",
       "author": "Wigglez-sudo",
       "stars": 55,
+      "fw_min": 1200,
+      "fw_max": 1270,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -257,6 +279,8 @@
       "checksum": "f7f4872dd37d8f497c76a959d2e61a443a3948ca82a608325ed7dd0aa20f7853",
       "author": "pLabs5",
       "stars": 189,
+      "fw_min": 1320,
+      "fw_max": 1320,
       "icon_key": "3d6e666635cf1c5aaa559d7ff9fe26995be1397339fab7a739ec97dd61e54974"
     },
     {
@@ -273,6 +297,8 @@
       "checksum": "585e403b2238c488031d506834770cea6acd283eb7804a84b14d15b1a9df416d",
       "author": "pLabs5",
       "stars": 189,
+      "fw_min": 1320,
+      "fw_max": 1320,
       "icon_key": "3d6e666635cf1c5aaa559d7ff9fe26995be1397339fab7a739ec97dd61e54974"
     },
     {

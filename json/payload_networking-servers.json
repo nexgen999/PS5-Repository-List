@@ -17,6 +17,8 @@
       "author": "phantomptr",
       "port": 9120,
       "stars": 1655,
+      "fw_min": 100,
+      "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -153,6 +155,7 @@
       "author": "cy33hc",
       "port": 6701,
       "stars": 87,
+      "fw_max": 1422,
       "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
     },
     {
@@ -320,6 +323,8 @@
       "author": "lescanotomas",
       "port": 9070,
       "stars": 4,
+      "fw_min": 1360,
+      "fw_max": 1360,
       "icon_key": "e51101c0ae43d732795a17494ef3a2ca0928ec3807f4c28772704e2ad7eb25e3"
     },
     {
@@ -454,6 +459,8 @@
       "author": "drakmor",
       "port": 53,
       "stars": 663,
+      "fw_min": 100,
+      "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -471,6 +478,8 @@
       "author": "drakmor",
       "port": 53,
       "stars": 663,
+      "fw_min": 100,
+      "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -506,6 +515,23 @@
       "port": 2159,
       "stars": 17,
       "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
+    },
+    {
+      "id": "shsrv",
+      "name": "shsrv",
+      "filename": "shsrv-ps5.elf",
+      "url": "https://github.com/ps5-payload-dev/shsrv/releases/download/v0.20/shsrv-ps5.elf",
+      "source": "https://github.com/ps5-payload-dev/shsrv/releases",
+      "source_direct": "https://github.com/ps5-payload-dev/shsrv/releases/download/v0.20/shsrv-ps5.elf",
+      "description": "A simple telnet-like shell server for jailbroken PS5s that accepts connections on port 2323",
+      "last_update": "2026-08-02",
+      "version": "v0.20",
+      "category": "Networking & Servers",
+      "checksum": "fa4ccb2587bb61be317df0d001f668b17ebf9b4aafad87acf691b1fb8da0bd2d",
+      "author": "ps5-payload-dev",
+      "port": 2323,
+      "stars": 27,
+      "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
       "id": "chukei-dns-chukei-ps4",

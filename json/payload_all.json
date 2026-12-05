@@ -3,6 +3,39 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "alembic",
+      "name": "Alembic",
+      "filename": "alembic-v0.8.1.elf",
+      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-v0.8.1.elf",
+      "source": "https://github.com/fthdgn-gh/Alembic/releases",
+      "source_direct": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-v0.8.1.elf",
+      "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC.",
+      "last_update": "2026-12-05",
+      "version": "v0.8.1",
+      "category": "Games",
+      "checksum": "200962f7dc358927768eedfd062bb8215b79d982369fc562a7ee40cad01b1e09",
+      "author": "fthdgn-gh",
+      "port": 5940,
+      "stars": 89,
+      "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
+    },
+    {
+      "id": "pldmgr",
+      "name": "Payload Manager NG",
+      "filename": "pldmgr-ng_v0.7.2.elf",
+      "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.2/pldmgr-ng_v0.7.2.elf",
+      "source": "https://github.com/corgan2222/ps5-payload-manager/releases",
+      "source_direct": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.2/pldmgr-ng_v0.7.2.elf",
+      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
+      "last_update": "2026-12-05",
+      "version": "v0.7.2",
+      "category": "Utilities & Tools",
+      "checksum": "a55be8412a202e120d1d0fff0dba630dc74092f670a5bf23551017d277ee4bb7",
+      "author": "corgan2222",
+      "stars": 1,
+      "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
+    },
+    {
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
       "filename": "garlic-savemgr.elf",
@@ -16,8 +49,24 @@
       "checksum": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2",
       "author": "earthonion",
       "port": 8082,
-      "stars": 272,
+      "stars": 273,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
+    },
+    {
+      "id": "kstuff-ng",
+      "name": "kstuff-ng",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+      "description": "",
+      "last_update": "2026-12-04",
+      "version": "v1.04",
+      "category": "System & Jailbreak",
+      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
+      "author": "EchoStretch",
+      "stars": 1102,
+      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
       "id": "onionhen",
@@ -33,7 +82,8 @@
       "checksum": "ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 671,
+      "stars": 672,
+      "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
@@ -49,24 +99,8 @@
       "category": "Games",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1133,
+      "stars": 1134,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
-    },
-    {
-      "id": "pldmgr",
-      "name": "PLDMGR-NG",
-      "filename": "pldmgr-ng_v0.7.1.elf",
-      "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.1/pldmgr-ng_v0.7.1.elf",
-      "source": "https://github.com/corgan2222/ps5-payload-manager/releases",
-      "source_direct": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.1/pldmgr-ng_v0.7.1.elf",
-      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
-      "last_update": "2026-12-04",
-      "version": "v0.7.1",
-      "category": "Utilities & Tools",
-      "checksum": "b7b694fe979f1e1168d0eed3c805f84231dac647c47ccc574e5c60abe1edb46f",
-      "author": "corgan2222",
-      "stars": 1,
-      "icon_key": "8091abbd1d312a7cc1ec3d4e7244b58eedd6a5454f061e0fac6c181cf5353f95"
     },
     {
       "id": "ps5-bazzite-deck",
@@ -99,6 +133,8 @@
       "author": "strongt1me",
       "port": 8086,
       "stars": 25,
+      "fw_min": 100,
+      "fw_max": 1422,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
@@ -131,7 +167,7 @@
       "category": "PPSA38500",
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "author": "Swordpdf",
-      "stars": 504,
+      "stars": 505,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -147,7 +183,7 @@
       "category": "PPSA38500",
       "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
       "author": "Swordpdf",
-      "stars": 504,
+      "stars": 505,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -163,7 +199,7 @@
       "category": "PPSA38500",
       "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
       "author": "Swordpdf",
-      "stars": 504,
+      "stars": 505,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -181,6 +217,8 @@
       "author": "phantomptr",
       "port": 9120,
       "stars": 1655,
+      "fw_min": 100,
+      "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -237,34 +275,17 @@
       "id": "vi-patch",
       "name": "VI-Patch",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.3/vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.4/vi-patch.elf",
       "source": "https://github.com/ZiZc3/VI-Patch/releases",
-      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.3/vi-patch.elf",
+      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.4/vi-patch.elf",
       "description": "VI patches for PS5",
       "last_update": "2026-12-04",
-      "version": "v1.9.3",
+      "version": "v1.9.4",
       "category": "PPSA38500",
-      "checksum": "58eeca5798b58d480a256283c4814877fc721faddb09ea8dcdd4e72c6778785a",
+      "checksum": "83bad0e843b0e7c51c29f0db70717458ac89df8f65ba44a0af748b40432d84b3",
       "author": "ZiZc3",
-      "stars": 1184,
+      "stars": 1185,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
-    },
-    {
-      "id": "alembic",
-      "name": "Alembic",
-      "filename": "alembic-v0.8.0.elf",
-      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-v0.8.0.elf",
-      "source": "https://github.com/fthdgn-gh/Alembic/releases",
-      "source_direct": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-v0.8.0.elf",
-      "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC.",
-      "last_update": "2026-12-03",
-      "version": "v0.8.0",
-      "category": "Games",
-      "checksum": "e4ec1b18440be390dffaf1cf75f3efed3c6f7b8bd341e58243ae4ca17e778e47",
-      "author": "fthdgn-gh",
-      "port": 5940,
-      "stars": 89,
-      "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
       "id": "lpz-framegen",
@@ -280,7 +301,7 @@
       "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 541,
+      "stars": 542,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -414,6 +435,8 @@
       "author": "strongt1me",
       "port": 8090,
       "stars": 15,
+      "fw_min": 100,
+      "fw_max": 1422,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
@@ -429,7 +452,7 @@
       "category": "System & Jailbreak",
       "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
       "author": "itsPLK",
-      "stars": 948,
+      "stars": 949,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -496,6 +519,8 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "stars": 213,
+      "fw_min": 300,
+      "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
     },
     {
@@ -593,6 +618,8 @@
       "author": "xXBneutzerNameXx",
       "port": 9100,
       "stars": 161,
+      "fw_min": 403,
+      "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -775,7 +802,9 @@
       "checksum": "0be44a3d2f5f60550167844da991aafa859f733358077a1e45ee6cb77c1c064a",
       "author": "gasb07",
       "port": 8765,
-      "stars": 256,
+      "stars": 257,
+      "fw_min": 400,
+      "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
@@ -859,6 +888,8 @@
       "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6",
       "author": "itsPLK",
       "stars": 1811,
+      "fw_min": 300,
+      "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
     },
     {
@@ -892,6 +923,8 @@
       "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
       "author": "zerodayofficial",
       "stars": 147,
+      "fw_min": 600,
+      "fw_max": 1360,
       "icon_key": "dfde01f3d9e5bcdd4588db68fe304252a73693b8839e95fb856580288e24ee46"
     },
     {
@@ -959,6 +992,7 @@
       "author": "cy33hc",
       "port": 6701,
       "stars": 87,
+      "fw_max": 1422,
       "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
     },
     {
@@ -975,6 +1009,8 @@
       "checksum": "f58603b88d247c54d4d627c211549d3d25ea7fcf7a2f0706cad5329afdc21f86",
       "author": "X-F1REBALL-X",
       "stars": 49,
+      "fw_min": 600,
+      "fw_max": 1360,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -991,6 +1027,8 @@
       "checksum": "b1745b94445ffcc348dfd96158433b4ef8981917ad4c2da664828dbc4487b088",
       "author": "X-F1REBALL-X",
       "stars": 49,
+      "fw_min": 600,
+      "fw_max": 1360,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -1008,6 +1046,8 @@
       "author": "ramalhoboss",
       "port": 9076,
       "stars": 43,
+      "fw_min": 1360,
+      "fw_max": 1360,
       "icon_key": "91f952028ff752a170446d70e285200117627d42572836cf7bccdfb388248c06"
     },
     {
@@ -1074,6 +1114,8 @@
       "author": "knutwurst",
       "port": 12880,
       "stars": 344,
+      "fw_min": 100,
+      "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
     },
     {
@@ -1142,6 +1184,8 @@
       "author": "xvvulcanvx",
       "port": 9095,
       "stars": 115,
+      "fw_min": 500,
+      "fw_max": 1360,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
     },
     {
@@ -1255,6 +1299,8 @@
       "checksum": "520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
       "author": "owendswang",
       "stars": 28,
+      "fw_min": 403,
+      "fw_max": 1360,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
@@ -1271,6 +1317,8 @@
       "checksum": "337035a591c05ee8ffc41a5c94acec1cc9d6dfba266e78af89e503f1e18936a3",
       "author": "owendswang",
       "stars": 28,
+      "fw_min": 403,
+      "fw_max": 1360,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
@@ -1422,6 +1470,8 @@
       "checksum": "605de0fa37d359a7fb0b20da14c8628f5428358ef67454d147b71da4a4380d3a",
       "author": "Tenten1824",
       "stars": 0,
+      "fw_min": 701,
+      "fw_max": 1360,
       "icon_key": "c636f30ad415940120de42f5343d60dcf7e925eafd329cddf896498a4516ba69"
     },
     {
@@ -1523,6 +1573,8 @@
       "author": "Michele-M-Media",
       "port": 12800,
       "stars": 260,
+      "fw_min": 100,
+      "fw_max": 1360,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
     },
     {
@@ -1539,6 +1591,8 @@
       "checksum": "3f61a85ddb8751cad71bb4eb1bc16b9ce43f0dd2a469be8e86ea9b0bb8a846aa",
       "author": "Wigglez-sudo",
       "stars": 2,
+      "fw_min": 1200,
+      "fw_max": 1270,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -1555,6 +1609,8 @@
       "checksum": "f6990e6ba719605cb1623248574a5a70279f72c25c3f812387f611b1759a0122",
       "author": "Wigglez-sudo",
       "stars": 2,
+      "fw_min": 1200,
+      "fw_max": 1200,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -1571,6 +1627,8 @@
       "checksum": "8d3ad127bd79f20a4413b2fc9e1938fcd778b0ad9e5515494f1b4b5ddd30be4e",
       "author": "Wigglez-sudo",
       "stars": 2,
+      "fw_min": 1202,
+      "fw_max": 1202,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -1587,6 +1645,8 @@
       "checksum": "7c57d2faf47f794c9efdd91d2e86cce53a8f94a18bb3845a2a6eaa803f6407d5",
       "author": "Wigglez-sudo",
       "stars": 2,
+      "fw_min": 1220,
+      "fw_max": 1220,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -1603,6 +1663,8 @@
       "checksum": "3f9648b183bd7b43dcc9c1e35a580bf12ff87f59d72bdd49b0c216f80f157b76",
       "author": "Wigglez-sudo",
       "stars": 2,
+      "fw_min": 1240,
+      "fw_max": 1240,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -1619,6 +1681,8 @@
       "checksum": "17b5041d29fe02461a4aefff0d2aeddaad71da7623eec0fa57084ea3df2be386",
       "author": "Wigglez-sudo",
       "stars": 2,
+      "fw_min": 1260,
+      "fw_max": 1260,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -1635,6 +1699,8 @@
       "checksum": "b252dc718ee2a22b8951a344671c6402498885704a6cef407cf057fde2b59e4b",
       "author": "Wigglez-sudo",
       "stars": 2,
+      "fw_min": 1270,
+      "fw_max": 1270,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -1651,6 +1717,8 @@
       "checksum": "0cce7da6fba48665bc05633f2c6378cc711daaee86859560450cc5a236fbbd70",
       "author": "mushidani",
       "stars": 14,
+      "fw_min": 1360,
+      "fw_max": 1360,
       "icon_key": "786e8a51810e9d8f3415e437825ee7b2b070d6c7a648e4cab5289bce02277f6a"
     },
     {
@@ -1879,6 +1947,7 @@
       "author": "Blaze414",
       "port": 8095,
       "stars": 44,
+      "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
@@ -1896,6 +1965,7 @@
       "author": "Blaze414",
       "port": 8095,
       "stars": 44,
+      "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
@@ -2063,6 +2133,8 @@
       "checksum": "42349dd534b3779e6b94e0c5679f984f3ec0266dd4e0dcd8640875f680ec2450",
       "author": "Wigglez-sudo",
       "stars": 55,
+      "fw_min": 1200,
+      "fw_max": 1270,
       "icon_key": "c1fbdc7760912f87b4c0b64a81a24113112d05d3fbeabd95236f181dedab9944"
     },
     {
@@ -2324,6 +2396,7 @@
       "author": "Marice",
       "port": 9150,
       "stars": 5,
+      "fw_min": 900,
       "icon_key": "ce7f9e8a2ca8769cefbde29ccb00b0a62005786fe0338cf05878ea735cf93404"
     },
     {
@@ -2341,6 +2414,7 @@
       "author": "Marice",
       "port": 9150,
       "stars": 5,
+      "fw_min": 900,
       "icon_key": "ce7f9e8a2ca8769cefbde29ccb00b0a62005786fe0338cf05878ea735cf93404"
     },
     {
@@ -2358,6 +2432,7 @@
       "author": "smoxa",
       "port": 8585,
       "stars": 60,
+      "fw_min": 100,
       "icon_key": "6299cc27d0e06424f8e6bc8bcdc2d5e563c5804269057e7f1f3ca98b9f29946d"
     },
     {
@@ -2375,6 +2450,7 @@
       "author": "smoxa",
       "port": 8585,
       "stars": 60,
+      "fw_min": 100,
       "icon_key": "6299cc27d0e06424f8e6bc8bcdc2d5e563c5804269057e7f1f3ca98b9f29946d"
     },
     {
@@ -2408,6 +2484,8 @@
       "author": "lescanotomas",
       "port": 9070,
       "stars": 4,
+      "fw_min": 1360,
+      "fw_max": 1360,
       "icon_key": "e51101c0ae43d732795a17494ef3a2ca0928ec3807f4c28772704e2ad7eb25e3"
     },
     {
@@ -2508,6 +2586,8 @@
       "checksum": "f7f4872dd37d8f497c76a959d2e61a443a3948ca82a608325ed7dd0aa20f7853",
       "author": "pLabs5",
       "stars": 189,
+      "fw_min": 1320,
+      "fw_max": 1320,
       "icon_key": "3d6e666635cf1c5aaa559d7ff9fe26995be1397339fab7a739ec97dd61e54974"
     },
     {
@@ -2524,6 +2604,8 @@
       "checksum": "585e403b2238c488031d506834770cea6acd283eb7804a84b14d15b1a9df416d",
       "author": "pLabs5",
       "stars": 189,
+      "fw_min": 1320,
+      "fw_max": 1320,
       "icon_key": "3d6e666635cf1c5aaa559d7ff9fe26995be1397339fab7a739ec97dd61e54974"
     },
     {
@@ -2624,6 +2706,8 @@
       "checksum": "556ae30754a97a6380eba97dc876820f2cb9115c612587befacf1e2ef6ba18ee",
       "author": "ps5xploit",
       "stars": 47,
+      "fw_min": 100,
+      "fw_max": 1360,
       "icon_key": "14a92757ec19ff3bf05036beb055fc3293657d2ee8a8344fb16a2bf3bd478f3b"
     },
     {
@@ -2641,6 +2725,8 @@
       "author": "GronedWaffel",
       "port": 8780,
       "stars": 21,
+      "fw_min": 100,
+      "fw_max": 1360,
       "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790"
     },
     {
@@ -2658,6 +2744,8 @@
       "author": "GronedWaffel",
       "port": 8780,
       "stars": 21,
+      "fw_min": 1100,
+      "fw_max": 1360,
       "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790"
     },
     {
@@ -2739,7 +2827,7 @@
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "author": "itsPLK",
       "port": 8844,
-      "stars": 299,
+      "stars": 300,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
@@ -2806,6 +2894,8 @@
       "author": "diegobarbosaa",
       "port": 8095,
       "stars": 92,
+      "fw_min": 700,
+      "fw_max": 1360,
       "icon_key": "75c489a700e293a345d48d7f28e6efa4d2feac5438d153a8a2677a97abad94d1"
     },
     {
@@ -2857,6 +2947,7 @@
       "author": "EchoStretch",
       "port": 8081,
       "stars": 214,
+      "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -2923,6 +3014,8 @@
       "author": "aydencharles",
       "port": 9023,
       "stars": 110,
+      "fw_min": 403,
+      "fw_max": 1360,
       "icon_key": "a90b545c339b5f19421fed81f67dc04a481f40866aa8deb0dfe573870ca9ef6b"
     },
     {
@@ -3034,7 +3127,9 @@
       "category": "System & Jailbreak",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1067,
+      "stars": 1066,
+      "fw_min": 100,
+      "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -3262,6 +3357,7 @@
       "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
       "author": "kerrdec97",
       "stars": 40,
+      "fw_max": 1360,
       "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
     },
     {
@@ -3344,6 +3440,8 @@
       "author": "drakmor",
       "port": 53,
       "stars": 663,
+      "fw_min": 100,
+      "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -3361,6 +3459,8 @@
       "author": "drakmor",
       "port": 53,
       "stars": 663,
+      "fw_min": 100,
+      "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -3429,6 +3529,23 @@
       "author": "ps5-payload-dev",
       "port": 3232,
       "stars": 31,
+      "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
+    },
+    {
+      "id": "shsrv",
+      "name": "shsrv",
+      "filename": "shsrv-ps5.elf",
+      "url": "https://github.com/ps5-payload-dev/shsrv/releases/download/v0.20/shsrv-ps5.elf",
+      "source": "https://github.com/ps5-payload-dev/shsrv/releases",
+      "source_direct": "https://github.com/ps5-payload-dev/shsrv/releases/download/v0.20/shsrv-ps5.elf",
+      "description": "A simple telnet-like shell server for jailbroken PS5s that accepts connections on port 2323",
+      "last_update": "2026-08-02",
+      "version": "v0.20",
+      "category": "Networking & Servers",
+      "checksum": "fa4ccb2587bb61be317df0d001f668b17ebf9b4aafad87acf691b1fb8da0bd2d",
+      "author": "ps5-payload-dev",
+      "port": 2323,
+      "stars": 27,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -3609,6 +3726,7 @@
       "checksum": "2b699d411079a21dba7c39a02993fc0fb21e52f434103e884a0c892fafe56b75",
       "author": "drakmor",
       "stars": 247,
+      "fw_max": 1270,
       "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },
     {
@@ -3641,6 +3759,8 @@
       "checksum": "fb498d4112611619150281e0c44afbd09f144c09eaca3ab3f5b306b39450d13a",
       "author": "idlesauce",
       "stars": 54,
+      "fw_min": 100,
+      "fw_max": 1340,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
@@ -3657,6 +3777,8 @@
       "checksum": "73d94fea5de9086cac26385c117a0b3098890c447d67536877fb7b51c9145aac",
       "author": "idlesauce",
       "stars": 54,
+      "fw_min": 100,
+      "fw_max": 1340,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
@@ -3673,6 +3795,8 @@
       "checksum": "2b500bc356b5bcfca5c3e5187bcec0a37c80ed05e39348b8f06bd2e5a6f3342b",
       "author": "idlesauce",
       "stars": 54,
+      "fw_min": 100,
+      "fw_max": 1340,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
@@ -3689,6 +3813,8 @@
       "checksum": "a86c3e69ed38656310b41af4f9221bdb2264ff4daf93fb4c2515fd54a216b701",
       "author": "idlesauce",
       "stars": 54,
+      "fw_min": 100,
+      "fw_max": 1340,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
@@ -3786,6 +3912,7 @@
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
       "author": "BestPig",
       "stars": 301,
+      "fw_max": 1200,
       "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     },
     {
@@ -3852,6 +3979,8 @@
       "checksum": "f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
       "author": "EchoStretch",
       "stars": 414,
+      "fw_min": 300,
+      "fw_max": 1001,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"
     },
     {
@@ -3868,6 +3997,8 @@
       "checksum": "46340d3048a977f5603b3def0a0ba1c85b5c182891388442e51b39e281257b6a",
       "author": "idlesauce",
       "stars": 55,
+      "fw_min": 300,
+      "fw_max": 1001,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
@@ -3884,6 +4015,8 @@
       "checksum": "190b350759b4f9d50949325e84d131e0953f37a9df271c329ba43c80c0ac7a57",
       "author": "idlesauce",
       "stars": 55,
+      "fw_min": 300,
+      "fw_max": 1001,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
@@ -3900,6 +4033,8 @@
       "checksum": "15050c691c21c790ae970a1ee99ad3918dd1065fe5512c762fccee6d521c8066",
       "author": "idlesauce",
       "stars": 55,
+      "fw_min": 300,
+      "fw_max": 1001,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
@@ -3916,6 +4051,8 @@
       "checksum": "6a16c6457c604db4846632510da0975f49faba08e6cab9cfd7f84d78b4557d97",
       "author": "idlesauce",
       "stars": 55,
+      "fw_min": 300,
+      "fw_max": 1001,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     },
     {
