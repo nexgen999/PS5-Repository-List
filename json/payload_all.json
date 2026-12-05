@@ -5,15 +5,15 @@
     {
       "id": "alembic",
       "name": "Alembic",
-      "filename": "alembic-v0.8.1.elf",
-      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-v0.8.1.elf",
+      "filename": "alembic-v0.8.2.elf",
+      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-v0.8.2.elf",
       "source": "https://github.com/fthdgn-gh/Alembic/releases",
-      "source_direct": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-v0.8.1.elf",
+      "source_direct": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-v0.8.2.elf",
       "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC.",
       "last_update": "2026-12-05",
-      "version": "v0.8.1",
+      "version": "v0.8.2",
       "category": "Games",
-      "checksum": "200962f7dc358927768eedfd062bb8215b79d982369fc562a7ee40cad01b1e09",
+      "checksum": "a31d566c92bbe8affedffb8b019f47ebf9c782e5d799077174ef85ca5f5c868c",
       "author": "fthdgn-gh",
       "port": 5940,
       "stars": 89,
@@ -33,21 +33,21 @@
       "checksum": "0baa8d3c550250fba120aa5d583e90aa31bcf2b2fd2d763709085bbff41fa4d9",
       "author": "X-F1REBALL-X",
       "port": 1000,
-      "stars": 23,
+      "stars": 25,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "garlic-worker-garlic-worker-ps4",
       "name": "garlic-worker (garlic-worker-ps4.elf)",
       "filename": "garlic-worker-ps4.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.4/garlic-worker-ps4.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.5/garlic-worker-ps4.elf",
       "source": "https://github.com/earthonion/garlic-worker/releases",
-      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.4/garlic-worker-ps4.elf",
+      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.5/garlic-worker-ps4.elf",
       "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
       "last_update": "2026-12-05",
-      "version": "v1.7.4",
+      "version": "v1.7.5",
       "category": "Files & Saves",
-      "checksum": "29e0188c0fbfaac88384b3b5cf6e7fc240c3648eee84e0de26a7b217e37ba0e4",
+      "checksum": "e35639f794254fc0a98bdd6cdff4d3a03256662f2ee7ff54f63740bd4e90310a",
       "author": "earthonion",
       "stars": 21,
       "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
@@ -56,14 +56,14 @@
       "id": "garlic-worker-garlic-worker-ps5",
       "name": "garlic-worker (garlic-worker-ps5.elf)",
       "filename": "garlic-worker-ps5.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.4/garlic-worker-ps5.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.5/garlic-worker-ps5.elf",
       "source": "https://github.com/earthonion/garlic-worker/releases",
-      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.4/garlic-worker-ps5.elf",
+      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.5/garlic-worker-ps5.elf",
       "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
       "last_update": "2026-12-05",
-      "version": "v1.7.4",
+      "version": "v1.7.5",
       "category": "Files & Saves",
-      "checksum": "54e9a711b4a7680ec7a99d87a798e0b39f6946d2bf9117bdedc367ecbd9c0737",
+      "checksum": "6de7ee28646b6bc1578365ee0c666f62d05e996f60f1a2e1d76e692e987c53bd",
       "author": "earthonion",
       "stars": 21,
       "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
@@ -81,7 +81,7 @@
       "category": "Games",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1135,
+      "stars": 1136,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -122,15 +122,15 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.5.4.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.4/PS5_Cooling_System_Center_v2.5.4.elf",
+      "filename": "PS5_Cooling_System_Center_v2.6.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.6.0/PS5_Cooling_System_Center_v2.6.0.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.4/PS5_Cooling_System_Center_v2.5.4.elf",
+      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.6.0/PS5_Cooling_System_Center_v2.6.0.elf",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "last_update": "2026-12-05",
-      "version": "v2.5.4",
+      "version": "v2.6.0",
       "category": "System & Jailbreak",
-      "checksum": "1ecf5e069cf16be42a7a26573a40d34ef032f41486207e5e3d61304f464f6e3f",
+      "checksum": "ff96e6417f29904b0d6b84486010180705a8a70f25d7e9452fffdbb513efa289",
       "author": "strongt1me",
       "port": 8086,
       "stars": 25,
@@ -168,21 +168,21 @@
       "category": "System & Jailbreak",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 957,
+      "stars": 960,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
       "id": "ps5-usb-formatierer",
       "name": "ps5-usb-formatierer",
       "filename": "usb_format.elf",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.75/usb_format.elf",
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.76/usb_format.elf",
       "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.75/usb_format.elf",
+      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.76/usb_format.elf",
       "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
       "last_update": "2026-12-05",
-      "version": "v2.6.75",
+      "version": "v2.6.76",
       "category": "Utilities & Tools",
-      "checksum": "ee6138d21eddb2f64301c3540ea632eaef469f33458f5ff7350cc7f6df9812be",
+      "checksum": "70f7f0d85d26bbe0e38c071d0c56983d49c08b50d642560b2eb3ec15c8e8cd8c",
       "author": "strongt1me",
       "port": 8090,
       "stars": 15,
@@ -193,21 +193,37 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.6.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.6/ps5upload-13.1.6.elf",
+      "filename": "ps5upload-13.1.7.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/ps5upload-13.1.7.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.6/ps5upload-13.1.6.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/ps5upload-13.1.7.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-05",
-      "version": "v13.1.6",
+      "version": "v13.1.7",
       "category": "Networking & Servers",
-      "checksum": "719e5faca9f8f55d20821bbf5da2d850abb10d0b3ab34e825ae03cfbbc48448e",
+      "checksum": "b8d29139a03fba5c811c8bd429b449f42dcc55b858a4d62824133cceb11319de",
       "author": "phantomptr",
       "port": 9120,
-      "stars": 1670,
+      "stars": 1673,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "snes9xps5",
+      "name": "snes9xPS5",
+      "filename": "Snes9xPS5-v2.12.elf",
+      "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12.elf",
+      "source": "https://github.com/MisterTemaki/snes9xPS5/releases",
+      "source_direct": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12.elf",
+      "description": "Port of Snes9x 1.63 for PS5",
+      "last_update": "2026-12-05",
+      "version": "v2.12",
+      "category": "Games",
+      "checksum": "2a7143dfe4c8c4071a1e7e50c59e841c8ff68dc15e1342c92bcd2788be10cfd3",
+      "author": "MisterTemaki",
+      "stars": 69,
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "wk-store-wk-store-restore-v1-2-5",
@@ -222,7 +238,7 @@
       "category": "Loaders",
       "checksum": "f58603b88d247c54d4d627c211549d3d25ea7fcf7a2f0706cad5329afdc21f86",
       "author": "X-F1REBALL-X",
-      "stars": 49,
+      "stars": 50,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -238,7 +254,7 @@
       "category": "Loaders",
       "checksum": "03f22f5cdd24be0a4c915e46303d7fae6f732b7c57d130f09e8eaa7e94c561bd",
       "author": "X-F1REBALL-X",
-      "stars": 49,
+      "stars": 50,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -255,7 +271,7 @@
       "checksum": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2",
       "author": "earthonion",
       "port": 8082,
-      "stars": 276,
+      "stars": 277,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -271,7 +287,7 @@
       "category": "System & Jailbreak",
       "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
       "author": "EchoStretch",
-      "stars": 1147,
+      "stars": 1163,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -288,7 +304,7 @@
       "checksum": "ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 685,
+      "stars": 689,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
@@ -305,7 +321,7 @@
       "category": "Loaders",
       "checksum": "77f7a6c2c8ced3328694ab82f8fe6502f4115a527dd6007e4c858771b613a2d4",
       "author": "VivaLaVent",
-      "stars": 655,
+      "stars": 657,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -322,7 +338,7 @@
       "checksum": "a1053262b03730a0854be070f61cda08379a4201955bb2c2e248714b1ccfaba5",
       "author": "HSgod",
       "port": 6160,
-      "stars": 749,
+      "stars": 753,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -338,7 +354,7 @@
       "category": "PPSA38500",
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "author": "Swordpdf",
-      "stars": 551,
+      "stars": 577,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -354,7 +370,7 @@
       "category": "PPSA38500",
       "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
       "author": "Swordpdf",
-      "stars": 551,
+      "stars": 577,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -370,7 +386,7 @@
       "category": "PPSA38500",
       "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
       "author": "Swordpdf",
-      "stars": 551,
+      "stars": 577,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -434,9 +450,9 @@
       "last_update": "2026-12-04",
       "version": "v1.9.4",
       "category": "PPSA38500",
-      "checksum": "83bad0e843b0e7c51c29f0db70717458ac89df8f65ba44a0af748b40432d84b3",
+      "checksum": "a1f304f23f776e123e6ab5c24dbfc48d578c7fda5041dd7eba7886d222ca444a",
       "author": "ZiZc3",
-      "stars": 1203,
+      "stars": 1220,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -453,7 +469,7 @@
       "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 555,
+      "stars": 562,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -470,7 +486,7 @@
       "checksum": "0a05fab160a53cc19e7e46e1f365eec55c38ae9f8019159091787b75d7722562",
       "author": "sub0x00001",
       "port": 8090,
-      "stars": 23,
+      "stars": 24,
       "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
     },
     {
@@ -487,7 +503,7 @@
       "checksum": "748c0e291546054822608cdbe83668833c55901c1b3808b51b150fe102d131be",
       "author": "sub0x00001",
       "port": 8090,
-      "stars": 23,
+      "stars": 24,
       "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
     },
     {
@@ -504,7 +520,7 @@
       "checksum": "98f2fa914cf1b1cc65e15391a3b9df667c49fa405e1e852c2536b8e365d8a797",
       "author": "coru182",
       "port": 8099,
-      "stars": 39,
+      "stars": 40,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -521,7 +537,7 @@
       "checksum": "a1de4332d480c52935a1c3c01a8b35049a7134de0b76a656062ef2a18402e19a",
       "author": "coru182",
       "port": 8099,
-      "stars": 39,
+      "stars": 40,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -586,7 +602,7 @@
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "author": "OpenSourcereR-dev",
       "port": 744,
-      "stars": 215,
+      "stars": 219,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
@@ -785,7 +801,7 @@
       "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
       "author": "owendswang",
       "port": 8888,
-      "stars": 416,
+      "stars": 417,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -802,7 +818,7 @@
       "checksum": "6acc2972d358dfc92b5ac66cf8cb9ca8613c096bde56ce790077a6831fb17825",
       "author": "owendswang",
       "port": 8888,
-      "stars": 416,
+      "stars": 417,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -818,7 +834,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "9b647d6f38d395beaf613c1311d41bda72216cfc381fb17ec62ed4b6943eef5a",
       "author": "porhe911",
-      "stars": 45,
+      "stars": 46,
       "icon_key": "21a41aa8f9e3727b9a48d2ccd4727b8466cd8e9af3f31fc8d6e06e37ebfc790e"
     },
     {
@@ -936,7 +952,7 @@
       "category": "Loaders",
       "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6",
       "author": "itsPLK",
-      "stars": 1821,
+      "stars": 1822,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -971,7 +987,7 @@
       "category": "Utilities & Tools",
       "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
       "author": "zerodayofficial",
-      "stars": 148,
+      "stars": 149,
       "fw_min": 600,
       "fw_max": 1360,
       "icon_key": "dfde01f3d9e5bcdd4588db68fe304252a73693b8839e95fb856580288e24ee46"
@@ -1006,7 +1022,7 @@
       "checksum": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458",
       "author": "ps5-payload-dev",
       "port": 9021,
-      "stars": 207,
+      "stars": 208,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -1093,7 +1109,7 @@
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
       "author": "notmaj0r",
       "port": 7070,
-      "stars": 409,
+      "stars": 411,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
@@ -1126,7 +1142,7 @@
       "checksum": "257cce632b9ad701094dad3f8c0206ff87ab6b417415a57ebfd558c5ee3b0c50",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 344,
+      "stars": 345,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -1433,7 +1449,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1663,
+      "stars": 1664,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -1501,7 +1517,7 @@
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 341,
+      "stars": 340,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -1811,7 +1827,7 @@
       "category": "Games",
       "checksum": "8af6c1b1a83caadd83e2e1dbdf4f5decd1aa3b6dfd02951672b11df960f9bff2",
       "author": "ZiZc3",
-      "stars": 5,
+      "stars": 6,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1847,22 +1863,6 @@
       "port": 445,
       "stars": 9,
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
-    },
-    {
-      "id": "snes9xps5",
-      "name": "snes9xPS5",
-      "filename": "Snes9xPS5-v2.11.elf",
-      "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.11/Snes9xPS5-v2.11.elf",
-      "source": "https://github.com/MisterTemaki/snes9xPS5/releases",
-      "source_direct": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.11/Snes9xPS5-v2.11.elf",
-      "description": "Port of Snes9x 1.63 for PS5",
-      "last_update": "2026-10-31",
-      "version": "v2.11",
-      "category": "Games",
-      "checksum": "bb3d2fcb53500551bf9b0314444939fee08970c29ef11f07bbe12737bd8c9c83",
-      "author": "MisterTemaki",
-      "stars": 69,
-      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "storetilehider-ps5",
@@ -2260,7 +2260,7 @@
       "category": "Games",
       "checksum": "4a0250329e63b376f620511c4b6e2c6a2eb959e056824abde27947bf53f07b59",
       "author": "BrinooTk",
-      "stars": 428,
+      "stars": 427,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -2889,7 +2889,7 @@
       "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
       "author": "diegobarbosaa",
       "port": 8095,
-      "stars": 92,
+      "stars": 91,
       "fw_min": 700,
       "fw_max": 1360,
       "icon_key": "75c489a700e293a345d48d7f28e6efa4d2feac5438d153a8a2677a97abad94d1"
@@ -2925,7 +2925,7 @@
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "author": "Loopayeh",
       "port": 12800,
-      "stars": 246,
+      "stars": 248,
       "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {
@@ -2942,7 +2942,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
-      "stars": 214,
+      "stars": 215,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
@@ -3123,7 +3123,7 @@
       "category": "System & Jailbreak",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1065,
+      "stars": 1064,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
@@ -3142,7 +3142,7 @@
       "checksum": "6f13d230916f5278d0a348f767531e1a7ad9a81b410bbb27160d294615bf4b14",
       "author": "drakmor",
       "port": 2121,
-      "stars": 180,
+      "stars": 179,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -3159,7 +3159,7 @@
       "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
       "author": "drakmor",
       "port": 2121,
-      "stars": 180,
+      "stars": 179,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -3435,7 +3435,7 @@
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
       "author": "drakmor",
       "port": 53,
-      "stars": 668,
+      "stars": 671,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -3454,7 +3454,7 @@
       "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180",
       "author": "drakmor",
       "port": 53,
-      "stars": 668,
+      "stars": 671,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -3473,7 +3473,7 @@
       "checksum": "fc91ea233cdbb47acd8087b93d557d9f8a663d0f47cb75908a05a024d07e7efb",
       "author": "ps5-payload-dev",
       "port": 2159,
-      "stars": 17,
+      "stars": 18,
       "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
     {
@@ -3490,7 +3490,7 @@
       "checksum": "80952d75f423768b95385f0944e5a5c2f417dcc10c22c1bb6516a923ad8894e5",
       "author": "ps5-payload-dev",
       "port": 2159,
-      "stars": 17,
+      "stars": 18,
       "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
     {
@@ -3721,7 +3721,7 @@
       "category": "System & Jailbreak",
       "checksum": "2b699d411079a21dba7c39a02993fc0fb21e52f434103e884a0c892fafe56b75",
       "author": "drakmor",
-      "stars": 247,
+      "stars": 246,
       "fw_max": 1270,
       "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },
@@ -3907,7 +3907,7 @@
       "category": "Games",
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
       "author": "BestPig",
-      "stars": 301,
+      "stars": 302,
       "fw_max": 1200,
       "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     },
@@ -3974,7 +3974,7 @@
       "category": "System & Jailbreak",
       "checksum": "f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
       "author": "EchoStretch",
-      "stars": 416,
+      "stars": 414,
       "fw_min": 300,
       "fw_max": 1001,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"
@@ -4080,7 +4080,7 @@
       "category": "Networking & Servers",
       "checksum": "1d611c1856dd2f4b4b6cb42ead1128a7f08a26585788f92de79fa4f67d721472",
       "author": "idlesauce",
-      "stars": 57,
+      "stars": 58,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     }
   ]

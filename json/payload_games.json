@@ -5,15 +5,15 @@
     {
       "id": "alembic",
       "name": "Alembic",
-      "filename": "alembic-v0.8.1.elf",
-      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-v0.8.1.elf",
+      "filename": "alembic-v0.8.2.elf",
+      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-v0.8.2.elf",
       "source": "https://github.com/fthdgn-gh/Alembic/releases",
-      "source_direct": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-v0.8.1.elf",
+      "source_direct": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-v0.8.2.elf",
       "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC.",
       "last_update": "2026-12-05",
-      "version": "v0.8.1",
+      "version": "v0.8.2",
       "category": "Games",
-      "checksum": "200962f7dc358927768eedfd062bb8215b79d982369fc562a7ee40cad01b1e09",
+      "checksum": "a31d566c92bbe8affedffb8b019f47ebf9c782e5d799077174ef85ca5f5c868c",
       "author": "fthdgn-gh",
       "port": 5940,
       "stars": 89,
@@ -32,7 +32,7 @@
       "category": "Games",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1135,
+      "stars": 1136,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -51,6 +51,22 @@
       "port": 8095,
       "stars": 651,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
+    },
+    {
+      "id": "snes9xps5",
+      "name": "snes9xPS5",
+      "filename": "Snes9xPS5-v2.12.elf",
+      "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12.elf",
+      "source": "https://github.com/MisterTemaki/snes9xPS5/releases",
+      "source_direct": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12.elf",
+      "description": "Port of Snes9x 1.63 for PS5",
+      "last_update": "2026-12-05",
+      "version": "v2.12",
+      "category": "Games",
+      "checksum": "2a7143dfe4c8c4071a1e7e50c59e841c8ff68dc15e1342c92bcd2788be10cfd3",
+      "author": "MisterTemaki",
+      "stars": 69,
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "solanum",
@@ -262,7 +278,7 @@
       "checksum": "257cce632b9ad701094dad3f8c0206ff87ab6b417415a57ebfd558c5ee3b0c50",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 344,
+      "stars": 345,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -314,7 +330,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1663,
+      "stars": 1664,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -349,7 +365,7 @@
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 341,
+      "stars": 340,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -381,24 +397,8 @@
       "category": "Games",
       "checksum": "8af6c1b1a83caadd83e2e1dbdf4f5decd1aa3b6dfd02951672b11df960f9bff2",
       "author": "ZiZc3",
-      "stars": 5,
+      "stars": 6,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
-    },
-    {
-      "id": "snes9xps5",
-      "name": "snes9xPS5",
-      "filename": "Snes9xPS5-v2.11.elf",
-      "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.11/Snes9xPS5-v2.11.elf",
-      "source": "https://github.com/MisterTemaki/snes9xPS5/releases",
-      "source_direct": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.11/Snes9xPS5-v2.11.elf",
-      "description": "Port of Snes9x 1.63 for PS5",
-      "last_update": "2026-10-31",
-      "version": "v2.11",
-      "category": "Games",
-      "checksum": "bb3d2fcb53500551bf9b0314444939fee08970c29ef11f07bbe12737bd8c9c83",
-      "author": "MisterTemaki",
-      "stars": 69,
-      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "stellaps5",
@@ -462,7 +462,7 @@
       "category": "Games",
       "checksum": "4a0250329e63b376f620511c4b6e2c6a2eb959e056824abde27947bf53f07b59",
       "author": "BrinooTk",
-      "stars": 428,
+      "stars": 427,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -564,7 +564,7 @@
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "author": "Loopayeh",
       "port": 12800,
-      "stars": 246,
+      "stars": 248,
       "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {
@@ -581,7 +581,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
-      "stars": 214,
+      "stars": 215,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
@@ -668,7 +668,7 @@
       "category": "Games",
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
       "author": "BestPig",
-      "stars": 301,
+      "stars": 302,
       "fw_max": 1200,
       "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     }
