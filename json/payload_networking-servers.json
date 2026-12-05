@@ -5,18 +5,18 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.3.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.3/ps5upload-13.1.3.elf",
+      "filename": "ps5upload-13.1.4.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.4/ps5upload-13.1.4.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.3/ps5upload-13.1.3.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.4/ps5upload-13.1.4.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-04",
-      "version": "v13.1.3",
+      "last_update": "2026-12-05",
+      "version": "v13.1.4",
       "category": "Networking & Servers",
-      "checksum": "135174cab1633a35aa0c34811cbd2b0a3b11346cb74d31a4890eb6de22f9a53a",
+      "checksum": "8627f93197ca6d27be4c6bf5e314ad57716b751a8e3a213e10e9aff47b9a3227",
       "author": "phantomptr",
       "port": 9120,
-      "stars": 1655,
+      "stars": 1660,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
@@ -188,7 +188,7 @@
       "checksum": "5e845b93dac8906f15f72dbe5b3ee07d3a4c47474a3afd4126d8ba4a280b106d",
       "author": "ps5-payload-dev",
       "port": 2121,
-      "stars": 252,
+      "stars": 253,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -205,7 +205,7 @@
       "checksum": "50a5d2bb188a825eedce13b4d3ca92f5c6c71852f591f1506860fd30d6f45363",
       "author": "ps5-payload-dev",
       "port": 2121,
-      "stars": 252,
+      "stars": 253,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -222,7 +222,7 @@
       "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
       "author": "ps5-payload-dev",
       "port": 2121,
-      "stars": 252,
+      "stars": 253,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -458,7 +458,7 @@
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
       "author": "drakmor",
       "port": 53,
-      "stars": 663,
+      "stars": 665,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -477,7 +477,7 @@
       "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180",
       "author": "drakmor",
       "port": 53,
-      "stars": 663,
+      "stars": 665,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"

@@ -5,15 +5,15 @@
     {
       "id": "pldmgr",
       "name": "Payload Manager NG",
-      "filename": "pldmgr-ng_v0.7.2.elf",
-      "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.2/pldmgr-ng_v0.7.2.elf",
+      "filename": "pldmgr-ng_v0.7.3.elf",
+      "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.3/pldmgr-ng_v0.7.3.elf",
       "source": "https://github.com/corgan2222/ps5-payload-manager/releases",
-      "source_direct": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.2/pldmgr-ng_v0.7.2.elf",
+      "source_direct": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.3/pldmgr-ng_v0.7.3.elf",
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "last_update": "2026-12-05",
-      "version": "v0.7.2",
+      "version": "v0.7.3",
       "category": "Utilities & Tools",
-      "checksum": "a55be8412a202e120d1d0fff0dba630dc74092f670a5bf23551017d277ee4bb7",
+      "checksum": "bec830c9baab2dd10531139332a66337a7b175d09d1a78978dd2efad4d403dae",
       "author": "corgan2222",
       "stars": 1,
       "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
@@ -762,7 +762,7 @@
       "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
       "author": "eladharels",
       "port": 8060,
-      "stars": 158,
+      "stars": 157,
       "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
     },
     {
