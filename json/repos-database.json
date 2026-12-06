@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportedAt": "2026-12-06T20:59:10.247Z",
+  "exportedAt": "2026-12-06T21:02:46.239Z",
   "appName": "PS5-Repository-List",
   "categories": [
     {
@@ -305,7 +305,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808746117-59",
@@ -443,7 +443,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808747594-776",
@@ -499,7 +499,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808749198-249",
@@ -637,7 +637,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808750704-337",
@@ -759,7 +759,7 @@
             "id": 780744986,
             "name": "ntfs-browser.elf",
             "size": 358312,
-            "downloadCount": 384,
+            "downloadCount": 385,
             "downloadUrl": "https://github.com/abcde6543/PS5-NTFS-BROWSER/releases/download/v1.4.0/ntfs-browser.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:e2e0b1f6b3501edf703a25fdafb0b08b3e1b9568de11c581a42b1fc953d35fb0",
@@ -777,7 +777,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808752216-953",
@@ -905,7 +905,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808754915-972",
@@ -1153,7 +1153,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808756279-79",
@@ -1243,7 +1243,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808757888-835",
@@ -1421,7 +1421,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808759499-531",
@@ -1549,7 +1549,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808761161-400",
@@ -1677,7 +1677,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808762627-12",
@@ -1805,7 +1805,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808763849-105",
@@ -1850,7 +1850,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808765283-6",
@@ -1998,7 +1998,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808766768-116",
@@ -2043,7 +2043,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808768404-347",
@@ -2155,7 +2155,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808769769-696",
@@ -2283,7 +2283,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808771165-175",
@@ -2411,7 +2411,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808772614-328",
@@ -2503,7 +2503,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808774019-502",
@@ -2641,7 +2641,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808775400-6",
@@ -2713,7 +2713,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808777065-251",
@@ -2861,7 +2861,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808778518-666",
@@ -2999,7 +2999,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808780038-994",
@@ -3127,7 +3127,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808781783-995",
@@ -3275,7 +3275,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808783204-220",
@@ -3433,7 +3433,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808784696-57",
@@ -3561,7 +3561,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808786365-733",
@@ -3574,14 +3574,14 @@
       "customNotes": "",
       "tags": [],
       "categoryId": "cat-ps5_emulator",
-      "stars": 180,
+      "stars": 181,
       "forks": 14,
       "openIssues": 23,
       "language": "C",
       "license": "GPL-3.0",
       "defaultBranch": "main",
       "pushedAt": "2026-12-06T20:07:11Z",
-      "updatedAt": "2026-12-06T19:58:58Z",
+      "updatedAt": "2026-12-06T21:01:11Z",
       "htmlUrl": "https://github.com/bornaradusin/PC5",
       "readme": "# PC5\n\n<p align=\"center\"><img src=\"art/icon0.png\" width=\"200\" alt=\"PC5's icon\"></p>\n<p align=\"center\"><img src=\"art/background-source.png\" width=\"600\" alt=\"PC5's home screen background\"></p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/bornaradusin/PC5/releases/latest\"><b>Download</b></a> ·\n  <a href=\"https://github.com/bornaradusin/PC5/wiki\"><b>Wiki</b></a> ·\n  <a href=\"https://github.com/bornaradusin/PC5/wiki/Game-compatibility\"><b>Game compatibility</b></a> ·\n  <a href=\"https://github.com/bornaradusin/PC5/issues\"><b>Report a problem</b></a>\n</p>\n\nPC5 is a launcher for your own PC games on a PS5 that runs homebrew. It installs games from a\nUSB drive, shows them as a row of covers, and runs them with\n[prospero-win](https://github.com/mpereiraesaa/prospero-win) (Wine on the PS5). The app is\n`PPSA11018`, and its tile is called **PC5**.\n\nNo game is part of PC5, and PC5 downloads none: you install the games you own.\n\n<p align=\"right\">\n  <a href=\"https://www.buymeacoffee.com/bornaradusin\">\n    <img src=\"https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png\" alt=\"Buy Me a Coffee\" width=\"140\">\n  </a>\n</p>\n\n## Getting started\n\n1. Install PC5 from **ProsperoStore**, or download `PPSA11018.zip` from\n   [the releases](https://github.com/bornaradusin/PC5/releases/latest), unzip it and copy the\n   `PPSA11018` folder to the console the way you add any homebrew app.\n2. Put each game's installed folder (the one with its `.exe`) at the top of an **exFAT** USB\n   drive, or in a `Games` folder there. A game's installer works too: an Inno Setup one, as GOG's\n   offline installers are (`setup_<game>.exe` with its `.bin` files), which PC5 unpacks itself.\n3. In PC5 open the **Install** tab (R1 twice) › **Install games from USB**, choose the game,\n   then press **✕** to play. Hold the **touchpad** and **Options** for two seconds to leave a game.\n\nEach game has its own menu (**△**) for its controller, graphics, cover, home screen tile,\nprogram, updating and uninstalling. PC5 updates itself from **Settings** › **System**.\nPC5 shows in the console's language, or the one chosen in **Settings** › **System** ›\n**Language**; [translations](https://github.com/bornaradusin/PC5/wiki/Translations) are\nwelcome, one `.po` file a language in [`lang/`](lang).\n\n## The wiki\n\nEverything else is in the **[wiki](https://github.com/bornaradusin/PC5/wiki)**:\n\n| Page | What it covers |\n| --- | --- |\n| [Installing and updating PC5](https://github.com/bornaradusin/PC5/wiki/Installing-and-updating) | Putting PC5 on the console, and updating it |\n| [Installing games](https://github.com/bornaradusin/PC5/wiki/Installing-games) | USB drives, several games in a row, the right program, uninstalling |\n| [Playing games](https://github.com/bornaradusin/PC5/wiki/Playing-games) | The game's menu: frame generation, resolution, aspect ratio, memory, .NET |\n| [Controllers](https://github.com/bornaradusin/PC5/wiki/Controllers) | Xbox controller, DualSense, keyboard and mouse, button mapping, more players |\n| [Settings](https://github.com/bornaradusin/PC5/wiki/Settings) | The overlay, vibration, light bar, adaptive triggers, updates |\n| [Translations](https://github.com/bornaradusin/PC5/wiki/Translations) | PC5's languages, and fixing or adding a translation |\n| [Covers](https://github.com/bornaradusin/PC5/wiki/Covers) | Where covers and backgrounds come from, and your own |\n| [Home screen tiles](https://github.com/bornaradusin/PC5/wiki/Home-screen-tiles) | A game on the PS5's home screen |\n| [Launch options](https://github.com/bornaradusin/PC5/wiki/Launch-options) | A game's command line (`launch.txt`) |\n| [File manager](https://github.com/bornaradusin/PC5/wiki/File-manager) | A game's own files, and the console's, from PC5 |\n| [Files and folders](https://github.com/bornaradusin/PC5/wiki/Files-and-folders) | What PC5 keeps where on the console |\n| [Troubleshooting](https://github.com/bornaradusin/PC5/wiki/Troubleshooting) and [FAQ](https://github.com/bornaradusin/PC5/wiki/FAQ) | When something doesn't work |\n| [Reporting a problem](https://github.com/bornaradusin/PC5/wiki/Reporting-a-problem) | How to report one, and which log to attach |\n| [Game compatibility](https://github.com/bornaradusin/PC5/wiki/Game-compatibility) | Games players have tried; [add one](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility) |\n\n## What runs\n\nDirect3D 8 to 11 run through DXVK, Direct3D 12 through VKD3D-Proton, Vulkan on RADV, OpenGL\non Mesa Zink, DirectDraw through Wine's Direct3D, and .NET Framework games with Wine Mono.\nGames that need a store's launcher or client running (Steam, EA app, Ubisoft Connect, Rockstar\nGames Launcher), online DRM, anti-cheat or kernel drivers don't run. Whether a game runs is only\nknown by trying it: PC5 makes no promise about any game.\n\n## Reporting a problem\n\nReport problems as [GitHub issues](https://github.com/bornaradusin/PC5/issues), not in\nProsperoStore's comments, with the game's log attached (from `/data/prospero-win/logs/`). When\na game crashes, PC5 says so the next time it opens, and **△** there shows a QR code for\nGitHub's issue form, already filled in. See\n[Reporting a problem](https://github.com/bornaradusin/PC5/wiki/Reporting-a-problem).\n\n## Helping\n\nPC5 has grown beyond what one person can keep up with, and help is very welcome: testing games, checking translations, or fixing an issue and sending a pull request (tested on a PS5 first). See [CONTRIBUTING.md](CONTRIBUTING.md) for how.\n\n## Building\n\nOn Debian 13 or Ubuntu 24.04 (x86-64), as root:\n\n```sh\napt-get install -y $(cat tools/packages.txt)\ntools/build.sh\n```\n\nThe app comes out as `release/PPSA11018/` and `release/PPSA11018.zip`, with the source of\neverything in it as `release/PPSA11018-sources.tar.xz`. A first build takes a few hours, most\nof it Wine. GitHub's build (**Actions** › **Build** › **Run workflow**) runs the same steps and\nmakes a draft release.\n\n<details>\n<summary>More on the build, tests and releases</summary>\n\n- The build is in pieces (the script's first lines name them). Each fetches what it is built\n  from, writes `.build/logs/<piece>.log`, and is skipped when its key\n  (`tools/build.sh key <piece>`) hasn't changed. `tools/build.sh <piece>` runs one on its own.\n  Elsewhere the script runs itself in Docker (`tools/Dockerfile`).\n- `tests/test.sh` runs the host checks (after `tools/build.sh sources`), `tests/test.sh --shots`\n  also draws every screen, and `tests/PS5-CHECKLIST.md` is what to try on a console.\n- Releasing: raise `PC5_VERSION` in `title/pc5.h` and `contentVersion` in\n  `sce_sys/param.json`, then publish the build's draft. PC5's updater installs the release's\n  `PPSA11018-update.zip` (only the files that changed) or `PPSA11018.zip`, checked against the\n  size and SHA-256 GitHub lists, so those names must stay.\n\n</details>\n\n## How it is made\n\n- `title/`: PC5's own code, plain C built into prospero-win's title.\n- `patches/prospero-win/`: PC5's patches to prospero-win v0.2.0 and its Wine.\n- `patches/dxvk/`, `patches/radv/` and `patches/zink/`: PC5's patches to DXVK, RADV and Mesa's Zink (OpenGL games).\n- `tools/`: the build, the Windows template, the font atlas and the app.\n- `lang/`: PC5's text in other languages (`pc5.pot` and a `.po` a language; `tools/update-po.py`).\n- `wiki/`: the wiki's pages, copied to the wiki when they change.\n\n## Credits and licence\n\nPC5's own code is free software under the GNU GPL 3.0 or later ([LICENSE](LICENSE)), since 2.5.6\n(before, the LGPL 2.1 or later). Its patches to prospero-win and Wine (`patches/`) stay under the\nLGPL 2.1 or later, as prospero-win and Wine are. The app as a whole is under the GPL 3.0 or later; its source is\n`PPSA11018-sources.tar.xz`, with Wine Mono's in `wine-mono-11.3.0-src.tar.xz`.\n\nIt is built on [prospero-win](https://github.com/mpereiraesaa/prospero-win) by mpereiraesaa and\nthe projects it uses: Wine, DXVK, Mesa (RADV, Zink; including mihawk-99's PS5 work), the PS5\npayload SDK and boilerplate, and the Lapy helper. Also:\n\n- Wine patches from PS5_MihawkOS by mihawk-99 (LGPL 2.1 or later)\n- a logging patch from NFS Black Box by lavavex (LGPL 2.1 or later)\n- movie and controller fixes by SuperLeiyan (LGPL 2.1 or later, the DXVK one zlib)\n- FAudio's resampler fix as Leo Lobato backported it to prospero-win (zlib)\n- Wine Mono (MIT, its parts under their own licences), FFmpeg (LGPL 2.1 or later)\n- ps5-framegen by Swordpdf (GPL 3.0 or later, its shaders from AMD's FSR3 under MIT)\n- VKD3D-Proton (LGPL 2.1 or later), Mbed TLS (Apache 2.0 or GPL 2.0 or later), GnuTLS and nettle (LGPL), Mozilla's root\n  certificates (MPL 2.0)\n- stb_image and stb_image_write (public domain / MIT), Project Nayuki's QR Code generator (MIT)\n- the PS5 Forwarder Format by heydemoura (GPL 3.0 or later)\n- the Liberation fonts (SIL OFL 1.1), Droid Sans Fallback (Apache 2.0), Inter (SIL OFL 1.1) and\n  Noto Sans KR (SIL OFL 1.1)\n\nPC5 is not made by or connected to Sony, Valve, GOG, GitHub, PCGamingWiki or the Wikimedia\nFoundation.\n",
       "readmeFetchedAt": "2026-12-06T20:56:54.335Z",
@@ -3711,7 +3711,7 @@
             "id": 842353658,
             "name": "wine-mono-11.3.0-src.tar.xz",
             "size": 306872028,
-            "downloadCount": 1,
+            "downloadCount": 2,
             "downloadUrl": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test5/wine-mono-11.3.0-src.tar.xz",
             "contentType": "application/x-xz",
             "digest": "sha256:9f4f03285fbeed484980efbb1eba1c19069244aea401d2ff1585e3990782edf7",
@@ -3719,7 +3719,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808787667-520",
@@ -3857,7 +3857,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808789111-832",
@@ -3997,7 +3997,7 @@
             "id": 733902811,
             "name": "Lineup-2.0.1.zip",
             "size": 14006692,
-            "downloadCount": 748,
+            "downloadCount": 749,
             "downloadUrl": "https://github.com/bps2414/lineup/releases/download/v2.0.1/Lineup-2.0.1.zip",
             "contentType": "application/zip",
             "digest": "sha256:f358e620d261df02d4e577a07c10745031ebfdf09a51f9f55ac9581df0051115",
@@ -4025,7 +4025,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808790431-590",
@@ -4159,7 +4159,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808791971-272",
@@ -4297,7 +4297,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808793407-636",
@@ -4435,7 +4435,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808794904-304",
@@ -4555,7 +4555,7 @@
             "id": 667384748,
             "name": "PPSA50011.zip",
             "size": 86415109,
-            "downloadCount": 34731,
+            "downloadCount": 34734,
             "downloadUrl": "https://github.com/BrinooTk/PS5X360/releases/download/v1.0.2/PPSA50011.zip",
             "contentType": "application/zip",
             "digest": "sha256:230359c2638f99add3972147e1690e62d8984a37c00181501680bdda7c1096c8",
@@ -4593,7 +4593,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808796275-769",
@@ -4741,7 +4741,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808797577-98",
@@ -4899,7 +4899,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808798974-314",
@@ -5057,7 +5057,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808800414-569",
@@ -5205,7 +5205,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808801864-31",
@@ -5314,7 +5314,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808803300-721",
@@ -5426,7 +5426,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808804622-771",
@@ -5535,7 +5535,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808806183-825",
@@ -5685,7 +5685,7 @@
             "id": 762429890,
             "name": "version.txt",
             "size": 4,
-            "downloadCount": 720,
+            "downloadCount": 721,
             "downloadUrl": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.22/version.txt",
             "contentType": "text/plain",
             "digest": "sha256:b068068a10c8a4cc4a9abbd79fac8aa2a49d58825a168b7b5e6044fd91741c9d",
@@ -5693,7 +5693,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808807721-289",
@@ -5821,7 +5821,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808808947-866",
@@ -5941,7 +5941,7 @@
             "id": 823947600,
             "name": "BlackBox.exfat",
             "size": 337641472,
-            "downloadCount": 4777,
+            "downloadCount": 4782,
             "downloadUrl": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.3/BlackBox.exfat",
             "contentType": "application/octet-stream",
             "digest": "sha256:9f1be7901d087fb5a9ac049e1ac20d765ced7a0b3120402b9ed33111f40c2097",
@@ -5951,7 +5951,7 @@
             "id": 823992788,
             "name": "PPSA11453.zip",
             "size": 54400225,
-            "downloadCount": 5333,
+            "downloadCount": 5340,
             "downloadUrl": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.3/PPSA11453.zip",
             "contentType": "application/zip",
             "digest": "sha256:46094ac0813394f2328dbf0065e4638b915308a8da34b67365262d18bc78b533",
@@ -5961,7 +5961,7 @@
             "id": 823950351,
             "name": "update.zip",
             "size": 52562313,
-            "downloadCount": 6237,
+            "downloadCount": 6241,
             "downloadUrl": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.3/update.zip",
             "contentType": "application/octet-stream",
             "digest": "sha256:377fa27f96eaa2a8a933a1a0d7991a00183a29f8cdefd9a6dd952bdf0df28c98",
@@ -5969,7 +5969,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808810454-916",
@@ -6107,7 +6107,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808812231-689",
@@ -6235,7 +6235,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808813620-746",
@@ -6355,7 +6355,7 @@
             "id": 838805487,
             "name": "PPSA99000.zip",
             "size": 32016716,
-            "downloadCount": 4459,
+            "downloadCount": 4491,
             "downloadUrl": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.122/PPSA99000.zip",
             "contentType": "application/zip",
             "digest": "sha256:104a09a9b2c9a4d23ff3689071150debbcf5550156dd635134473fb56b52d0c0",
@@ -6373,7 +6373,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808815354-203",
@@ -6503,7 +6503,7 @@
             "id": 756984211,
             "name": "PPSA98510.zip",
             "size": 19486774,
-            "downloadCount": 6789,
+            "downloadCount": 6791,
             "downloadUrl": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.6/PPSA98510.zip",
             "contentType": "application/zip",
             "digest": "sha256:de4d05545858d6bdafb00574ae7598e468a243cc1eff6c20e46162c0514a8ecf",
@@ -6513,7 +6513,7 @@
             "id": 756984206,
             "name": "SwanStationPS5-DiscDaemon.elf",
             "size": 132864,
-            "downloadCount": 324,
+            "downloadCount": 325,
             "downloadUrl": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.6/SwanStationPS5-DiscDaemon.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:f91922d10437855f177034aa14d75a58fb6473bfb4840dadf4e8eb91d515f4fd",
@@ -6521,7 +6521,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808816728-481",
@@ -6649,7 +6649,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808818297-204",
@@ -6777,7 +6777,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808819756-579",
@@ -6915,7 +6915,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808821260-639",
@@ -6979,7 +6979,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808822562-475",
@@ -7043,7 +7043,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808823950-289",
@@ -7181,7 +7181,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808825342-497",
@@ -7290,7 +7290,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808827058-471",
@@ -7418,7 +7418,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808828602-749",
@@ -7479,7 +7479,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808829943-532",
@@ -7609,7 +7609,7 @@
             "id": 577528354,
             "name": "libSceAmpr.sprx",
             "size": 423350,
-            "downloadCount": 550276,
+            "downloadCount": 550327,
             "downloadUrl": "https://github.com/drakmor/ampr_emu/releases/download/0.4.2.1/libSceAmpr.sprx",
             "contentType": "application/octet-stream",
             "digest": "sha256:69e6c4d5e4f5fb83c9e01815db5861c4c75734acbf4595cafa50d4c218116d1a",
@@ -7647,7 +7647,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808831653-931",
@@ -7775,7 +7775,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808833067-384",
@@ -7855,7 +7855,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808835612-132",
@@ -7993,7 +7993,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808836939-261",
@@ -8121,7 +8121,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808838327-465",
@@ -8251,7 +8251,7 @@
             "id": 577444042,
             "name": "nanodns.elf",
             "size": 132352,
-            "downloadCount": 59081,
+            "downloadCount": 59089,
             "downloadUrl": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
@@ -8259,7 +8259,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808839619-466",
@@ -8397,7 +8397,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808840989-145",
@@ -8479,7 +8479,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808842525-11",
@@ -8599,7 +8599,7 @@
             "id": 725073038,
             "name": "shadowmountplus.elf",
             "size": 3626576,
-            "downloadCount": 44381,
+            "downloadCount": 44389,
             "downloadUrl": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
@@ -8617,7 +8617,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808844014-124",
@@ -8765,7 +8765,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808845508-359",
@@ -8973,7 +8973,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808847430-47",
@@ -9069,7 +9069,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808848678-137",
@@ -9189,7 +9189,7 @@
             "id": 832226771,
             "name": "garlic-savemgr.elf",
             "size": 1866616,
-            "downloadCount": 972,
+            "downloadCount": 974,
             "downloadUrl": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.4/garlic-savemgr.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2",
@@ -9197,7 +9197,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808849998-729",
@@ -9335,7 +9335,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808851637-77",
@@ -9463,7 +9463,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808853310-30",
@@ -9583,7 +9583,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808854806-118",
@@ -9711,7 +9711,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808856218-543",
@@ -9839,7 +9839,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808857824-913",
@@ -9959,7 +9959,7 @@
             "id": 336198744,
             "name": "kstuff.elf",
             "size": 1550152,
-            "downloadCount": 75047,
+            "downloadCount": 75048,
             "downloadUrl": "https://github.com/EchoStretch/kstuff/releases/download/v1.6.7/kstuff.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
@@ -9967,7 +9967,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808859173-129",
@@ -10095,7 +10095,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808860492-827",
@@ -10223,7 +10223,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808861968-795",
@@ -10371,7 +10371,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808863279-542",
@@ -10509,7 +10509,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808864609-192",
@@ -10623,7 +10623,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808865927-538",
@@ -10751,7 +10751,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808867206-230",
@@ -10871,7 +10871,7 @@
             "id": 813389095,
             "name": "Porpoise-5.0.zip",
             "size": 27874171,
-            "downloadCount": 4555,
+            "downloadCount": 4563,
             "downloadUrl": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Porpoise-5.0.zip",
             "contentType": "application/x-zip-compressed",
             "digest": "sha256:e373d6f7e83d4a892141928b9f1c25ab7918cd320db262c9fdcd1767345d5b3a",
@@ -10889,7 +10889,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808870263-972",
@@ -10998,7 +10998,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808871665-798",
@@ -11118,7 +11118,7 @@
             "id": 332745950,
             "name": "etaHEN-2.5B.bin",
             "size": 4678728,
-            "downloadCount": 99512,
+            "downloadCount": 99514,
             "downloadUrl": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin",
             "contentType": "application/octet-stream",
             "digest": "sha256:4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
@@ -11126,7 +11126,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808873147-86",
@@ -11246,7 +11246,7 @@
             "id": 686521826,
             "name": "HomeHider.elf",
             "size": 2604480,
-            "downloadCount": 337,
+            "downloadCount": 338,
             "downloadUrl": "https://github.com/Euphoric-Dev/HomeHider/releases/download/RELEASE-V2.1/HomeHider.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:ba4e135e11a2528048b1b5c21c252fed450c59a156203ff765e7bbffb82265ac",
@@ -11274,7 +11274,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808874574-218",
@@ -11452,7 +11452,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808876105-338",
@@ -11566,7 +11566,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808877458-415",
@@ -11674,7 +11674,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808879471-328",
@@ -11806,7 +11806,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808881089-653",
@@ -11890,7 +11890,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808882499-108",
@@ -11990,7 +11990,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808884246-973",
@@ -12118,7 +12118,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808886018-308",
@@ -12276,7 +12276,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808887616-390",
@@ -12484,7 +12484,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808889027-824",
@@ -12672,7 +12672,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808890718-124",
@@ -12810,7 +12810,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808892062-24",
@@ -12948,7 +12948,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808893867-643",
@@ -13086,7 +13086,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808895469-782",
@@ -13190,7 +13190,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808896925-355",
@@ -13288,7 +13288,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808898561-171",
@@ -13506,7 +13506,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808899840-715",
@@ -13562,7 +13562,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808901381-17",
@@ -13690,7 +13690,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808902870-682",
@@ -13848,7 +13848,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808904546-584",
@@ -14036,7 +14036,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808906235-874",
@@ -14145,7 +14145,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808907961-427",
@@ -14353,7 +14353,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808909718-295",
@@ -14541,7 +14541,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808911368-890",
@@ -14689,7 +14689,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808912978-107",
@@ -14753,7 +14753,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808914446-526",
@@ -14961,7 +14961,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808916127-938",
@@ -15099,7 +15099,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808917770-809",
@@ -15237,7 +15237,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808919116-654",
@@ -15301,7 +15301,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808920679-271",
@@ -15389,7 +15389,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808922183-42",
@@ -15517,7 +15517,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808923883-676",
@@ -15675,7 +15675,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808925561-539",
@@ -15817,7 +15817,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808926973-114",
@@ -15881,7 +15881,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808928660-561",
@@ -16011,7 +16011,7 @@
             "id": 836459097,
             "name": "ps5-appearance-sounds.webp",
             "size": 27336,
-            "downloadCount": 4,
+            "downloadCount": 5,
             "downloadUrl": "https://github.com/ilyasturki/universe/releases/download/v0.0.19/ps5-appearance-sounds.webp",
             "contentType": "image/webp",
             "digest": "sha256:310c8e19381e546423cc95c0d7b4ab6e992be15c7dae64557d663a36de0137ff",
@@ -16029,7 +16029,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808930460-992",
@@ -16187,7 +16187,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808932092-994",
@@ -16375,7 +16375,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808933727-502",
@@ -16523,7 +16523,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808935484-657",
@@ -16711,7 +16711,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808937038-772",
@@ -16889,7 +16889,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808938411-174",
@@ -17009,7 +17009,7 @@
             "id": 834589994,
             "name": "pldmgr_v0.6.6.elf",
             "size": 2845144,
-            "downloadCount": 5741,
+            "downloadCount": 5759,
             "downloadUrl": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
@@ -17017,7 +17017,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808939948-119",
@@ -17145,7 +17145,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808941661-265",
@@ -17273,7 +17273,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808943187-935",
@@ -17393,7 +17393,7 @@
             "id": 781024353,
             "name": "webkit-autoloader-host_v0.8.4.exe",
             "size": 10732434,
-            "downloadCount": 20348,
+            "downloadCount": 20355,
             "downloadUrl": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-host_v0.8.4.exe",
             "contentType": "application/octet-stream",
             "digest": "sha256:5bbb9309d05a5fbf109949a58d2baa67fd9c7df0dbeef034eb7b36a91671985b",
@@ -17421,7 +17421,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808944709-107",
@@ -17474,7 +17474,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808946384-526",
@@ -17622,7 +17622,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808948172-873",
@@ -17810,7 +17810,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808949807-884",
@@ -17948,7 +17948,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808951194-210",
@@ -18076,7 +18076,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808952777-315",
@@ -18090,7 +18090,7 @@
       "tags": [],
       "categoryId": "cat-ps5_freeshop",
       "stars": 338,
-      "forks": 31,
+      "forks": 32,
       "openIssues": 24,
       "language": "JavaScript",
       "license": "NOASSERTION",
@@ -18214,7 +18214,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808954124-43",
@@ -18320,7 +18320,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808955639-27",
@@ -18440,7 +18440,7 @@
             "id": 693038845,
             "name": "SwitchPS5-1.005.000.zip",
             "size": 49846657,
-            "downloadCount": 1018,
+            "downloadCount": 1019,
             "downloadUrl": "https://github.com/kasobos67/SwitchPS5/releases/download/1.005.000/SwitchPS5-1.005.000.zip",
             "contentType": "application/x-zip-compressed",
             "digest": "sha256:7e3383932f19730efbfca1ffe6e1b11be98de7a65571177c3f2808973e8e4ebf",
@@ -18448,7 +18448,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808957262-713",
@@ -18576,7 +18576,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808958821-107",
@@ -18640,7 +18640,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808960810-5",
@@ -18778,7 +18778,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808962277-684",
@@ -18876,7 +18876,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808963806-304",
@@ -19014,7 +19014,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808965585-851",
@@ -19078,7 +19078,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808966962-3",
@@ -19316,7 +19316,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808968364-870",
@@ -19372,7 +19372,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808970090-448",
@@ -19560,7 +19560,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808971699-830",
@@ -19624,7 +19624,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808973146-890",
@@ -19712,7 +19712,7 @@
             "id": 506631431,
             "name": "ProsperoPlayer_MediaLauncher.elf",
             "size": 20596032,
-            "downloadCount": 3171,
+            "downloadCount": 3172,
             "downloadUrl": "https://github.com/KINGDKAK/ProsperoPlayer/releases/download/v1.0/ProsperoPlayer_MediaLauncher.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:40b9955273982cd563e1b16bd428ea6a9c399e7d4bc55b220fe223948572cdad",
@@ -19720,7 +19720,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808974600-155",
@@ -19878,7 +19878,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808976052-900",
@@ -19998,7 +19998,7 @@
             "id": 747380108,
             "name": "patchdl_0.3.13.elf",
             "size": 10475456,
-            "downloadCount": 3604,
+            "downloadCount": 3606,
             "downloadUrl": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.13/patchdl_0.3.13.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:257cce632b9ad701094dad3f8c0206ff87ab6b417415a57ebfd558c5ee3b0c50",
@@ -20016,7 +20016,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808977579-883",
@@ -20164,7 +20164,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808979049-839",
@@ -20273,7 +20273,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808982356-541",
@@ -20421,7 +20421,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808983755-112",
@@ -20551,7 +20551,7 @@
             "id": 842184799,
             "name": "playden-kit-0.42.zip",
             "size": 457406221,
-            "downloadCount": 93,
+            "downloadCount": 103,
             "downloadUrl": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/playden-kit-0.42.zip",
             "contentType": "application/zip",
             "digest": "sha256:719ee376f816f00c22ff996770575a196abdb0203c6371068726c769f410ec02",
@@ -20561,7 +20561,7 @@
             "id": 842184800,
             "name": "playden-ps5-0.13.0.zip",
             "size": 60831043,
-            "downloadCount": 123,
+            "downloadCount": 130,
             "downloadUrl": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/playden-ps5-0.13.0.zip",
             "contentType": "application/zip",
             "digest": "sha256:c540010826d020f73d2a7815a2cf1428b565a6cee570e0480790f0b2c5889f75",
@@ -20571,7 +20571,7 @@
             "id": 842184807,
             "name": "playden-update.json",
             "size": 712,
-            "downloadCount": 140,
+            "downloadCount": 154,
             "downloadUrl": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/playden-update.json",
             "contentType": "application/json",
             "digest": "sha256:c10e35fed035f67ba6c31a4b549b3ed9291ac60bb773adebff2784edf76afe00",
@@ -20589,7 +20589,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808985114-531",
@@ -20645,7 +20645,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808986750-97",
@@ -20773,7 +20773,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808988255-561",
@@ -20953,7 +20953,7 @@
             "id": 609547156,
             "name": "PkgSender-Setup-1.2.9.exe",
             "size": 73437647,
-            "downloadCount": 9229,
+            "downloadCount": 9230,
             "downloadUrl": "https://github.com/Loopayeh/pkg-sender/releases/download/v1.2.9/PkgSender-Setup-1.2.9.exe",
             "contentType": "application/x-msdownload",
             "digest": "sha256:8449dadaeb03e6c42be671bef4a3d5815467b364d24f81b84ebb09cec2125c13",
@@ -20961,7 +20961,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808989710-399",
@@ -21149,7 +21149,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808991187-584",
@@ -21287,7 +21287,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808993778-151",
@@ -21415,7 +21415,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808995499-428",
@@ -21555,7 +21555,7 @@
             "id": 703502427,
             "name": "PPSA74126.zip",
             "size": 38315867,
-            "downloadCount": 4509,
+            "downloadCount": 4510,
             "downloadUrl": "https://github.com/LoZazaMastro/Stremio-Plus/releases/download/0.6.00/PPSA74126.zip",
             "contentType": "application/zip",
             "digest": "sha256:dd3156a660abf15f4ceea299c4e439765cce5a2a0b97e79284c2793ce5f453b0",
@@ -21593,7 +21593,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808996822-255",
@@ -21670,7 +21670,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808998328-530",
@@ -21808,7 +21808,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793808999778-341",
@@ -22026,7 +22026,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809001224-148",
@@ -22174,7 +22174,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809002872-150",
@@ -22322,7 +22322,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809004708-297",
@@ -22460,7 +22460,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809006162-185",
@@ -22618,7 +22618,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809007698-704",
@@ -22756,7 +22756,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809009563-80",
@@ -22852,7 +22852,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809011191-186",
@@ -22964,7 +22964,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809012749-394",
@@ -23074,7 +23074,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809014234-709",
@@ -23183,7 +23183,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809015685-88",
@@ -23311,7 +23311,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809017269-869",
@@ -23485,7 +23485,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809018645-0",
@@ -23567,7 +23567,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809020278-881",
@@ -23725,7 +23725,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809022137-576",
@@ -23845,7 +23845,7 @@
             "id": 784897316,
             "name": "zstd-1.6.0.tar.gz",
             "size": 2564432,
-            "downloadCount": 131766,
+            "downloadCount": 131812,
             "downloadUrl": "https://github.com/meta/zstd/releases/download/v1.6.0/zstd-1.6.0.tar.gz",
             "contentType": "application/x-gtar",
             "digest": "sha256:2ba599ae2a257976278e7e71e998433a387bfd18aa7b78678229fd5d84f5e9b8",
@@ -23865,7 +23865,7 @@
             "id": 784897328,
             "name": "zstd-1.6.0.tar.gz.sig",
             "size": 858,
-            "downloadCount": 4044,
+            "downloadCount": 4047,
             "downloadUrl": "https://github.com/meta/zstd/releases/download/v1.6.0/zstd-1.6.0.tar.gz.sig",
             "contentType": "application/pgp-signature",
             "digest": "sha256:cb0c87a42a3d256ea20790e21233807e51b806d18f2b43d92e43220555b50585",
@@ -23875,7 +23875,7 @@
             "id": 784897320,
             "name": "zstd-1.6.0.tar.zst",
             "size": 1962795,
-            "downloadCount": 3377,
+            "downloadCount": 3382,
             "downloadUrl": "https://github.com/meta/zstd/releases/download/v1.6.0/zstd-1.6.0.tar.zst",
             "contentType": "application/zstd",
             "digest": "sha256:2ca30d45c7a61f255e17024373f7fe75b6403b2ade6b21220c1472964d8a466a",
@@ -23933,7 +23933,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809023660-875",
@@ -24083,7 +24083,7 @@
             "id": 706696806,
             "name": "HyperHEN-v0.9.5.elf",
             "size": 34805168,
-            "downloadCount": 2541,
+            "downloadCount": 2542,
             "downloadUrl": "https://github.com/Michele-M-Media/HYPERHEN/releases/download/HYPERHEN_V0_9_5/HyperHEN-v0.9.5.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:dbdecc6187bd43a1f3e84c47874c50c8546673accc969918340c7522a3bb299e",
@@ -24101,7 +24101,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809025110-280",
@@ -24229,7 +24229,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809026518-748",
@@ -24367,7 +24367,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809028070-376",
@@ -24487,7 +24487,7 @@
             "id": 777617782,
             "name": "PS5_RetroArch-v4.7.0-beta-4.zip",
             "size": 1558895879,
-            "downloadCount": 17412,
+            "downloadCount": 17422,
             "downloadUrl": "https://github.com/mihawk-99/PS5_RetroArch/releases/download/v4.7.0-beta-4/PS5_RetroArch-v4.7.0-beta-4.zip",
             "contentType": "application/zip",
             "digest": "sha256:31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
@@ -24505,7 +24505,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809029645-151",
@@ -24625,7 +24625,7 @@
             "id": 679304057,
             "name": "breeze.elf",
             "size": 459560,
-            "downloadCount": 2307,
+            "downloadCount": 2311,
             "downloadUrl": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.1/breeze.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:7f6720795036c51025ddaef5692f62cda3988c67c7c338e3b617b9c98d36cff3",
@@ -24635,7 +24635,7 @@
             "id": 679304059,
             "name": "PPSA92878.zip",
             "size": 3471185,
-            "downloadCount": 3459,
+            "downloadCount": 3460,
             "downloadUrl": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.1/PPSA92878.zip",
             "contentType": "application/zip",
             "digest": "sha256:1feb0321a4b79c965b86e8ebd3b7b6a7294a19ef311df5ba831a642dd4dd527e",
@@ -24643,7 +24643,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809031004-998",
@@ -24791,7 +24791,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809032466-163",
@@ -24911,7 +24911,7 @@
             "id": 672246262,
             "name": "BeetlePCEPS5-v1.1.1-PPSA99925.zip",
             "size": 27882809,
-            "downloadCount": 1899,
+            "downloadCount": 1900,
             "downloadUrl": "https://github.com/MisterTemaki/beetlepcePS5/releases/download/v1.1.1/BeetlePCEPS5-v1.1.1-PPSA99925.zip",
             "contentType": "application/zip",
             "digest": "sha256:ce29038a8f1e43a063cd1c0bb1881df9d73a7611c97abeff0bd7928882d7874c",
@@ -24939,7 +24939,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809034057-204",
@@ -25069,7 +25069,7 @@
             "id": 731399928,
             "name": "FBNeoPS5-v2.4-PPSA99924.zip",
             "size": 91941418,
-            "downloadCount": 2509,
+            "downloadCount": 2510,
             "downloadUrl": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.4/FBNeoPS5-v2.4-PPSA99924.zip",
             "contentType": "application/zip",
             "digest": "sha256:8594d2586b6d280642a4373222afb88ed830605d56cb389eb6e23dfb0b840743",
@@ -25097,7 +25097,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809035754-500",
@@ -25245,7 +25245,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809037554-496",
@@ -25365,7 +25365,7 @@
             "id": 808746913,
             "name": "GenesisPlusGXPS5-v2.2.2-PPSA99921.zip",
             "size": 79798100,
-            "downloadCount": 1340,
+            "downloadCount": 1341,
             "downloadUrl": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.2.2/GenesisPlusGXPS5-v2.2.2-PPSA99921.zip",
             "contentType": "application/zip",
             "digest": "sha256:8c2b7224a3bef5e6ba3756d5b8a6a088ae72fe51adeb316a311de9c4b88b4ed9",
@@ -25393,7 +25393,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809040862-169",
@@ -25581,7 +25581,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809042529-283",
@@ -25731,7 +25731,7 @@
             "id": 838325744,
             "name": "Snes9xPS5-v2.12-PPSA99922.zip",
             "size": 26644290,
-            "downloadCount": 569,
+            "downloadCount": 572,
             "downloadUrl": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12-PPSA99922.zip",
             "contentType": "application/zip",
             "digest": "sha256:45c99600a3988c54ef8b8ef42d0b81b347916655aad2793efc91245e10e6845c",
@@ -25749,7 +25749,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809044147-324",
@@ -25897,7 +25897,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809045785-182",
@@ -26025,7 +26025,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809047354-24",
@@ -26213,7 +26213,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809048821-560",
@@ -26301,7 +26301,7 @@
             "id": 514780472,
             "name": "PSPlay-2.1.elf",
             "size": 32294128,
-            "downloadCount": 4389,
+            "downloadCount": 4390,
             "downloadUrl": "https://github.com/MounirHero/PS-Play/releases/download/2.1/PSPlay-2.1.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:e3392379d5bc6ca4e44cb0d2a1d8921083b2c3ea480725f68378831874542d8d",
@@ -26309,7 +26309,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809050245-502",
@@ -26447,7 +26447,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809051811-90",
@@ -26575,7 +26575,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809053300-980",
@@ -26644,7 +26644,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809054837-389",
@@ -26772,7 +26772,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809056439-973",
@@ -26910,7 +26910,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809057961-947",
@@ -27019,7 +27019,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809059429-573",
@@ -27147,7 +27147,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809060950-861",
@@ -27259,7 +27259,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809062990-12",
@@ -27587,7 +27587,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809065775-470",
@@ -27643,7 +27643,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809067325-373",
@@ -27763,7 +27763,7 @@
             "id": 706941738,
             "name": "CheatRunner.elf",
             "size": 8289200,
-            "downloadCount": 9983,
+            "downloadCount": 9985,
             "downloadUrl": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
@@ -27771,7 +27771,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809068677-937",
@@ -27880,7 +27880,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809070073-517",
@@ -28000,7 +28000,7 @@
             "id": 750205194,
             "name": "ProsperoMgr.elf",
             "size": 9717896,
-            "downloadCount": 20352,
+            "downloadCount": 20359,
             "downloadUrl": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
@@ -28008,7 +28008,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809071747-844",
@@ -28156,7 +28156,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809073751-153",
@@ -28314,7 +28314,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809075203-618",
@@ -28492,7 +28492,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809077642-474",
@@ -28612,7 +28612,7 @@
             "id": 809651865,
             "name": "ps5debug-NG_v1.3.3.elf",
             "size": 4059688,
-            "downloadCount": 6956,
+            "downloadCount": 6961,
             "downloadUrl": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
@@ -28620,7 +28620,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809079324-322",
@@ -28748,7 +28748,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809080569-354",
@@ -28804,7 +28804,7 @@
             "id": 637037144,
             "name": "Overdrive-PPSA99058.exfat.zip",
             "size": 17152825,
-            "downloadCount": 61113,
+            "downloadCount": 61114,
             "downloadUrl": "https://github.com/overdriveps5/overdrive-releases/releases/download/v0.2.5/Overdrive-PPSA99058.exfat.zip",
             "contentType": "application/zip",
             "digest": "sha256:f4e889ac8fdbe97b05ea5cba68c923c09a4f063c4732484e8687d422b6e0b245",
@@ -28822,7 +28822,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809082235-460",
@@ -28950,7 +28950,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809083747-504",
@@ -29032,7 +29032,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809085172-69",
@@ -29170,7 +29170,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809086610-496",
@@ -29290,7 +29290,7 @@
             "id": 796235980,
             "name": "web-file-mgr-v1.15.elf",
             "size": 1019312,
-            "downloadCount": 8182,
+            "downloadCount": 8184,
             "downloadUrl": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/web-file-mgr-v1.15.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
@@ -29300,7 +29300,7 @@
             "id": 842046224,
             "name": "wfm-7zip-helper.elf",
             "size": 1181448,
-            "downloadCount": 10,
+            "downloadCount": 11,
             "downloadUrl": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/wfm-7zip-helper.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
@@ -29308,7 +29308,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809088373-408",
@@ -29466,7 +29466,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809089958-193",
@@ -29614,7 +29614,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809091831-255",
@@ -29720,7 +29720,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809093395-639",
@@ -29860,7 +29860,7 @@
             "id": 678763425,
             "name": "PPSA99998.ffpfsc",
             "size": 46333952,
-            "downloadCount": 18114,
+            "downloadCount": 18117,
             "downloadUrl": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.5/PPSA99998.ffpfsc",
             "contentType": "application/octet-stream",
             "digest": "sha256:a533e183cd015249276e8b750ab30b0e734d678e74b0c8324e9776a4aa91be6e",
@@ -29878,7 +29878,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809095570-996",
@@ -30008,7 +30008,7 @@
             "id": 841537796,
             "name": "latest.json",
             "size": 8005,
-            "downloadCount": 3884,
+            "downloadCount": 3996,
             "downloadUrl": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/latest.json",
             "contentType": "application/json",
             "digest": "sha256:af197fa5a9778a7b68e71df9e1443c432eafe1687e178a06247cf7ad21c89220",
@@ -30038,7 +30038,7 @@
             "id": 841537833,
             "name": "PS5Upload-13.1.10-android.apk",
             "size": 148561842,
-            "downloadCount": 358,
+            "downloadCount": 366,
             "downloadUrl": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/PS5Upload-13.1.10-android.apk",
             "contentType": "application/vnd.android.package-archive",
             "digest": "sha256:a0b1bbee27c78055fa0382ceb603640ad93627caf84a86b6a91dd5a46b6b5e5f",
@@ -30048,7 +30048,7 @@
             "id": 841537828,
             "name": "PS5Upload-13.1.10-ios-unsigned.ipa",
             "size": 70420855,
-            "downloadCount": 59,
+            "downloadCount": 61,
             "downloadUrl": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/PS5Upload-13.1.10-ios-unsigned.ipa",
             "contentType": "application/octet-stream",
             "digest": "sha256:6ef7ddc67e653b105d037dedc242c40739ded259de830dd01d37fdffae049e06",
@@ -30128,7 +30128,7 @@
             "id": 841537851,
             "name": "PS5Upload-13.1.10-linux-x64.zip",
             "size": 253765322,
-            "downloadCount": 79,
+            "downloadCount": 83,
             "downloadUrl": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/PS5Upload-13.1.10-linux-x64.zip",
             "contentType": "application/zip",
             "digest": "sha256:656fa179de45f490881733faaf57d98980593f00e12082decf55789cafcd5cca",
@@ -30178,7 +30178,7 @@
             "id": 841537818,
             "name": "PS5Upload-13.1.10-win-x64-setup.exe",
             "size": 71544236,
-            "downloadCount": 1320,
+            "downloadCount": 1344,
             "downloadUrl": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/PS5Upload-13.1.10-win-x64-setup.exe",
             "contentType": "application/x-msdos-program",
             "digest": "sha256:6d24133e7d8d9abfde22cb0957ca1b94ac388f3822563db727b4df7b287f973f",
@@ -30188,7 +30188,7 @@
             "id": 841537789,
             "name": "PS5Upload-13.1.10-win-x64.zip",
             "size": 89107010,
-            "downloadCount": 784,
+            "downloadCount": 796,
             "downloadUrl": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/PS5Upload-13.1.10-win-x64.zip",
             "contentType": "application/zip",
             "digest": "sha256:892932e5743ca498162230df7e149fcfecc4dea33b8e994b6b7cb97075b977a8",
@@ -30198,7 +30198,7 @@
             "id": 841537819,
             "name": "ps5upload-13.1.10.elf",
             "size": 14545528,
-            "downloadCount": 150,
+            "downloadCount": 155,
             "downloadUrl": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/ps5upload-13.1.10.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:6bf0789e619a249e8fdc6af278491859c63810b75bdb391ea5fa8cb622e975ed",
@@ -30258,7 +30258,7 @@
             "id": 841537812,
             "name": "ps5upload-engine-13.1.10-windows-x64.exe",
             "size": 146139136,
-            "downloadCount": 38,
+            "downloadCount": 40,
             "downloadUrl": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/ps5upload-engine-13.1.10-windows-x64.exe",
             "contentType": "application/x-msdos-program",
             "digest": "sha256:9c6c3d742ed5e25f1270bd1c876d2fa09c5e764d15f665871c740ea34b76f0e8",
@@ -30268,7 +30268,7 @@
             "id": 841537805,
             "name": "PS5Upload-Play-FAKE99261-13.1.10.pkg",
             "size": 56219614,
-            "downloadCount": 29,
+            "downloadCount": 32,
             "downloadUrl": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/PS5Upload-Play-FAKE99261-13.1.10.pkg",
             "contentType": "application/octet-stream",
             "digest": "sha256:f89c04315f66a23f61e624313616651fd23bf88e53dc5a0281eb34897b14ec52",
@@ -30278,7 +30278,7 @@
             "id": 841537813,
             "name": "PS5Upload-Play-FAKE99261-13.1.10.zip",
             "size": 19439758,
-            "downloadCount": 140,
+            "downloadCount": 146,
             "downloadUrl": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/PS5Upload-Play-FAKE99261-13.1.10.zip",
             "contentType": "application/zip",
             "digest": "sha256:e20664e2e47611f4b6ab21f454d45672706c7564f62d76c1888fd2dba5db0e4d",
@@ -30356,7 +30356,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809098422-261",
@@ -30514,7 +30514,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809100055-598",
@@ -30644,7 +30644,7 @@
             "id": 797723382,
             "name": "PLKR00001.zip",
             "size": 15760430,
-            "downloadCount": 494,
+            "downloadCount": 495,
             "downloadUrl": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases/download/v0.3.0/PLKR00001.zip",
             "contentType": "application/zip",
             "digest": "sha256:2cb11756c973cc3b9c27270a31429368dd75958eb61611563b3da9c587ca6379",
@@ -30652,7 +30652,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809101582-128",
@@ -30790,7 +30790,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809103106-54",
@@ -30948,7 +30948,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809104726-902",
@@ -31065,7 +31065,7 @@
         "htmlUrl": "https://github.com/PratikHackTR/PS5-PHStore/releases/tag/PS4-FreeGamestore",
         "assets": []
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809106148-50",
@@ -31193,7 +31193,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809107567-285",
@@ -31341,7 +31341,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809109292-416",
@@ -31461,7 +31461,7 @@
             "id": 811522376,
             "name": "PSFlyCast-v1.4.3.zip",
             "size": 22278842,
-            "downloadCount": 1123,
+            "downloadCount": 1125,
             "downloadUrl": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.3/PSFlyCast-v1.4.3.zip",
             "contentType": "application/x-zip-compressed",
             "digest": "sha256:6c276ff9210a251748960302d37cd42313dace21ec9e64607f1b3f7e858ea772",
@@ -31479,7 +31479,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809111129-195",
@@ -31617,7 +31617,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809112940-85",
@@ -31731,7 +31731,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809114272-152",
@@ -31848,7 +31848,7 @@
         "htmlUrl": "https://github.com/ps5-linux/ps5-linux-image/releases/tag/latest",
         "assets": []
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809115748-601",
@@ -31976,7 +31976,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809117201-126",
@@ -32085,7 +32085,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809118700-720",
@@ -32233,7 +32233,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809119981-142",
@@ -32326,7 +32326,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809121573-225",
@@ -32454,7 +32454,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809123130-441",
@@ -32602,7 +32602,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809124643-761",
@@ -32740,7 +32740,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809126330-924",
@@ -32878,7 +32878,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809127943-512",
@@ -33006,7 +33006,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809129366-5",
@@ -33126,7 +33126,7 @@
             "id": 769511918,
             "name": "ps5-payload-sdk.zip",
             "size": 8839112,
-            "downloadCount": 7257,
+            "downloadCount": 7263,
             "downloadUrl": "https://github.com/ps5-payload-dev/sdk/releases/download/v0.50/ps5-payload-sdk.zip",
             "contentType": "application/zip",
             "digest": "sha256:2993a69e52fea04a32bf1753318fc60b3f918ab635bdf946870e7d1849557bb2",
@@ -33134,7 +33134,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809130925-462",
@@ -33262,7 +33262,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809133058-63",
@@ -33580,7 +33580,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809135044-394",
@@ -33708,7 +33708,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809136573-887",
@@ -33809,7 +33809,7 @@
         "htmlUrl": "https://github.com/QuartConz/ps5-pro-viola-bluetooth/releases/tag/v0.1.0-preview",
         "assets": []
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809138064-146",
@@ -33822,14 +33822,14 @@
       "customNotes": "",
       "tags": [],
       "categoryId": "cat-ps5_game_dump",
-      "stars": 356,
+      "stars": 357,
       "forks": 18,
       "openIssues": 2,
       "language": "Rust",
       "license": "GPL-3.0",
       "defaultBranch": "main",
       "pushedAt": "2026-12-05T11:07:54Z",
-      "updatedAt": "2026-12-06T19:02:08Z",
+      "updatedAt": "2026-12-06T21:01:36Z",
       "htmlUrl": "https://github.com/quer3q/ampr-emu-ng",
       "readme": "# ampr-emu-ng\n\nA hard fork of [drakmor/ampr_emu](https://github.com/drakmor/ampr_emu), built to run PKG, zstd, LZ4 and plain games quickly and reliably.\n\n## How to\n\n### Use\n\nCopy `libSceAmpr.sprx` into the game's `fakelib/`, mount the game with\nShadowMountPlus and turn off fakelib updates in its settings. At launch the\nconsole shows `ampr-emu-ng: vx.x.x (zstd) running`, where the mode is `zstd`,\n`pkg`, `lz4`, or `plain` for a game with only loose files.\n\nA PKG game runs through [kraken-mount](https://github.com/quer3q/kraken-mount),\nthe PKG launcher, which copies `libSceAmpr.sprx` into the game's `fakelib/`\nitself.\n\n### Make packs\n\n[ps5-dump-forge](https://github.com/quer3q/ps5-dump-forge) builds PKGs, zstd\npacks and LZ4 packs. Other tools that write the same formats should work too,\nbut are untested.\n\n### Build\n\nThe build needs Docker. The first run builds the toolchain image\n`ampr-emu-ng-ps5:latest` from `ps5/Dockerfile` (Rust 1.100.0, LLVM 19,\nps5-payload-sdk v0.45); `AMPR_PS5_IMAGE` picks another image.\n\n```sh\n./ps5/build-docker.sh            # make dist\n```\n\n`dist` builds the PRX, checks it with `tools/verify_payload_prx.py` and\ncopies two files to the project root:\n\n- `libSceAmpr.sprx`, the release build;\n- `libSceAmpr-debug.sprx`, the same runtime plus metrics, tuning and\n  failure logs, for testing ([docs/debug-build.md](docs/debug-build.md)).\n\nEvery push to main also publishes both files as the\n[beta pre-release](https://github.com/quer3q/ampr-emu-ng/releases/tag/beta);\nits launch notice reads `v<version>-beta.<commit>`.\n\n## Thanks\n\n- [drakmor/ampr_emu](https://github.com/drakmor/ampr_emu), the C++ AMPR\n  emulator this project ports.\n- [ps5-payload-sdk](https://github.com/ps5-payload-dev/sdk), the PS5\n  toolchain and libraries.\n- [AnyPS5](https://github.com/boykopovar/AnyPS5), for its libSceAmpr\n  implementation and notes on the libc exports of retail libSceAmpr.\n\n## License\n\nGPL-3.0-or-later, the same as upstream (`LICENSE`).\n",
       "readmeFetchedAt": "2026-12-05T12:51:46.515Z",
@@ -33939,7 +33939,7 @@
             "id": 836354497,
             "name": "libSceAmpr.sprx",
             "size": 707568,
-            "downloadCount": 3559,
+            "downloadCount": 3573,
             "downloadUrl": "https://github.com/quer3q/ampr-emu-ng/releases/download/v0.5.2/libSceAmpr.sprx",
             "contentType": "application/octet-stream",
             "digest": "sha256:149c46321d93d24cda4833c9892228bc1c3ae94cc623390a55360ce4d524d1d4",
@@ -33957,7 +33957,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809139594-610",
@@ -34077,7 +34077,7 @@
             "id": 836881859,
             "name": "payloads.json",
             "size": 810,
-            "downloadCount": 144,
+            "downloadCount": 145,
             "downloadUrl": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/payloads.json",
             "contentType": "application/json",
             "digest": "sha256:b2e36e06e6ec30921b420f19e4f8547c2f3d5938a0f2aacf586b1d5eac77f83d",
@@ -34167,7 +34167,7 @@
             "id": 836882005,
             "name": "ps5-dump-forge-cli-0.6.2-linux-x86-64",
             "size": 15986032,
-            "downloadCount": 75,
+            "downloadCount": 77,
             "downloadUrl": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-cli-0.6.2-linux-x86-64",
             "contentType": "application/octet-stream",
             "digest": "sha256:9cefe5524ffd7393c478e220493c0fa17bd6571b77e392e412bad1dc1d5e3051",
@@ -34225,7 +34225,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809141069-165",
@@ -34345,7 +34345,7 @@
             "id": 836881859,
             "name": "payloads.json",
             "size": 810,
-            "downloadCount": 144,
+            "downloadCount": 145,
             "downloadUrl": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/payloads.json",
             "contentType": "application/json",
             "digest": "sha256:b2e36e06e6ec30921b420f19e4f8547c2f3d5938a0f2aacf586b1d5eac77f83d",
@@ -34435,7 +34435,7 @@
             "id": 836882005,
             "name": "ps5-dump-forge-cli-0.6.2-linux-x86-64",
             "size": 15986032,
-            "downloadCount": 75,
+            "downloadCount": 77,
             "downloadUrl": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-cli-0.6.2-linux-x86-64",
             "contentType": "application/octet-stream",
             "digest": "sha256:9cefe5524ffd7393c478e220493c0fa17bd6571b77e392e412bad1dc1d5e3051",
@@ -34493,7 +34493,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809142579-223",
@@ -34631,7 +34631,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809144202-433",
@@ -34707,7 +34707,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809145698-466",
@@ -34915,7 +34915,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809147372-278",
@@ -35073,7 +35073,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809148762-908",
@@ -35151,7 +35151,7 @@
             "id": 639746127,
             "name": "PKGMerge-v0.1.0-win-x64.zip",
             "size": 58139978,
-            "downloadCount": 1754,
+            "downloadCount": 1755,
             "downloadUrl": "https://github.com/RobbedColek/PKGMerge/releases/download/v0.1.0/PKGMerge-v0.1.0-win-x64.zip",
             "contentType": "application/zip",
             "digest": "sha256:253cab25d41af54067c1ec75427c5e04b79e44926bc9b7a16e8daacced17e063",
@@ -35209,7 +35209,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809150557-4",
@@ -35347,7 +35347,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809152065-528",
@@ -35421,7 +35421,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809153647-523",
@@ -35549,7 +35549,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809155176-65",
@@ -35653,7 +35653,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809157945-951",
@@ -35793,7 +35793,7 @@
             "id": 831044952,
             "name": "romm-sync-ps4.pkg",
             "size": 12517376,
-            "downloadCount": 683,
+            "downloadCount": 686,
             "downloadUrl": "https://github.com/s0liton/RommPS/releases/download/dev-build/romm-sync-ps4.pkg",
             "contentType": "application/x-xar",
             "digest": "sha256:55ed8f61f63446cb7603913e4184f6342c768df20398785446d94fbd377b4e93",
@@ -35821,7 +35821,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809159480-322",
@@ -36069,7 +36069,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809161254-286",
@@ -36319,7 +36319,7 @@
             "id": 782773577,
             "name": "orbit_store.elf",
             "size": 60174944,
-            "downloadCount": 28743,
+            "downloadCount": 28745,
             "downloadUrl": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
@@ -36339,7 +36339,7 @@
             "id": 782774129,
             "name": "PPSA99177.ffpkg",
             "size": 218824704,
-            "downloadCount": 19309,
+            "downloadCount": 19315,
             "downloadUrl": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/PPSA99177.ffpkg",
             "contentType": "application/octet-stream",
             "digest": "sha256:71424fb71b112912292aad7b5d230d9197258e421fa1bb2aa17b1051a020b4c1",
@@ -36349,7 +36349,7 @@
             "id": 782774140,
             "name": "PPSA99177.ffpkg.sha256",
             "size": 82,
-            "downloadCount": 689,
+            "downloadCount": 690,
             "downloadUrl": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/PPSA99177.ffpkg.sha256",
             "contentType": "application/octet-stream",
             "digest": "sha256:ecf68ba58586bfa4042dddc9fa4151e5eb4ecc1a0ce1c31d91e5c05488c44eeb",
@@ -36359,7 +36359,7 @@
             "id": 782774179,
             "name": "PPSA99177.zip",
             "size": 97460660,
-            "downloadCount": 2377,
+            "downloadCount": 2386,
             "downloadUrl": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/PPSA99177.zip",
             "contentType": "application/zip",
             "digest": "sha256:733f075ba5a861b16c5ac1839bc78c106675fa3e01fc744559ce3538962d813c",
@@ -36387,7 +36387,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809162745-689",
@@ -36545,7 +36545,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809164206-280",
@@ -36693,7 +36693,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809165653-998",
@@ -36821,7 +36821,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809168374-698",
@@ -36933,7 +36933,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809170233-749",
@@ -37231,7 +37231,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809171681-109",
@@ -37429,7 +37429,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809173332-215",
@@ -37597,7 +37597,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809174915-443",
@@ -37795,7 +37795,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809176279-657",
@@ -37883,7 +37883,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809177796-880",
@@ -38121,7 +38121,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809179334-88",
@@ -38249,7 +38249,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809181340-289",
@@ -38369,7 +38369,7 @@
             "id": 653182888,
             "name": "overlay_payload.elf",
             "size": 634856,
-            "downloadCount": 1721,
+            "downloadCount": 1722,
             "downloadUrl": "https://github.com/smoxa/ps5-new-overlay/releases/download/v1.0.19/overlay_payload.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:d663a8eb3756994a3f409a9a8624f838c4755f2924b8c936f62101920acfd285",
@@ -38397,7 +38397,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809182698-288",
@@ -38525,7 +38525,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809184040-731",
@@ -38653,7 +38653,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809185597-398",
@@ -38783,7 +38783,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809187047-494",
@@ -38873,7 +38873,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809188401-596",
@@ -38945,7 +38945,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809189873-982",
@@ -39027,7 +39027,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809191587-440",
@@ -39131,7 +39131,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809193100-529",
@@ -39203,7 +39203,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809194540-549",
@@ -39319,7 +39319,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809196037-41",
@@ -39487,7 +39487,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809197710-389",
@@ -39645,7 +39645,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809199563-949",
@@ -39943,7 +39943,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809201099-573",
@@ -40045,7 +40045,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809203853-509",
@@ -40203,7 +40203,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809205473-470",
@@ -40331,7 +40331,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809207031-428",
@@ -40403,7 +40403,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809208780-473",
@@ -40493,7 +40493,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809210456-286",
@@ -40621,7 +40621,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809212165-937",
@@ -40749,7 +40749,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809214246-499",
@@ -40869,7 +40869,7 @@
             "id": 808541495,
             "name": "PS5SX2-vk-285-355.zip",
             "size": 32199065,
-            "downloadCount": 9965,
+            "downloadCount": 9976,
             "downloadUrl": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SX2-vk-285-355.zip",
             "contentType": "application/zip",
             "digest": "sha256:ebd1eec529c7ea2fe846c880e7f2edcd189efc22d8b1318f226a4cc047d8eab5",
@@ -40907,7 +40907,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809215594-63",
@@ -41045,7 +41045,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809216822-91",
@@ -41154,7 +41154,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809218216-843",
@@ -41272,7 +41272,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809219841-536",
@@ -41392,7 +41392,7 @@
             "id": 840013946,
             "name": "PPSA99003.zip",
             "size": 42393700,
-            "downloadCount": 355,
+            "downloadCount": 358,
             "downloadUrl": "https://github.com/ThatGuyKalvin/ProsperoTV/releases/download/01.000.120/PPSA99003.zip",
             "contentType": "application/zip",
             "digest": "sha256:bd2b567b92a99f735ea2fea52ae93557c78495b3a1c209cd57c29d64b4863b3c",
@@ -41410,7 +41410,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809221140-626",
@@ -41538,7 +41538,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809222744-30",
@@ -41626,7 +41626,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809224204-933",
@@ -41714,7 +41714,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809225760-216",
@@ -41852,7 +41852,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809227417-171",
@@ -41929,7 +41929,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809228839-763",
@@ -42057,7 +42057,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809230253-315",
@@ -42177,7 +42177,7 @@
             "id": 634165316,
             "name": "PPSA99131.zip",
             "size": 39569154,
-            "downloadCount": 11099,
+            "downloadCount": 11102,
             "downloadUrl": "https://github.com/tsuramatsu1/psp5/releases/download/v1.000.100/PPSA99131.zip",
             "contentType": "application/x-zip-compressed",
             "digest": "sha256:7944efe11211fe0299d4c68234fe3739e0f43f5ef076ee02c55c314828762c97",
@@ -42185,7 +42185,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809231921-900",
@@ -42313,7 +42313,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809233423-288",
@@ -42413,7 +42413,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809235025-186",
@@ -42651,7 +42651,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809237431-2",
@@ -42779,7 +42779,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809238922-281",
@@ -42917,7 +42917,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809240338-950",
@@ -43115,7 +43115,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809242070-184",
@@ -43273,7 +43273,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809243473-68",
@@ -43355,7 +43355,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809244968-736",
@@ -43483,7 +43483,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1794489963913-1",
@@ -43631,7 +43631,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1794489964548-3",
@@ -43779,7 +43779,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1794489964108-2",
@@ -43917,7 +43917,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1794489964712-4",
@@ -44055,7 +44055,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809253172-644",
@@ -44175,7 +44175,7 @@
             "id": 840148962,
             "name": "PPSA99062.zip",
             "size": 42646598,
-            "downloadCount": 113,
+            "downloadCount": 116,
             "downloadUrl": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.201.000/PPSA99062.zip",
             "contentType": "application/zip",
             "digest": "sha256:f8303cfe41a520daeffc7a190fdf68ad94a731665925253ed15b1b7acf79ced6",
@@ -44193,7 +44193,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809254624-654",
@@ -44321,7 +44321,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1795913658897-1",
@@ -44441,7 +44441,7 @@
             "id": 836181942,
             "name": "PS5-Cleanup-1.5.zip",
             "size": 17415154,
-            "downloadCount": 77,
+            "downloadCount": 78,
             "downloadUrl": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/PS5-Cleanup-1.5.zip",
             "contentType": "application/zip",
             "digest": "sha256:2aa4ea9619eae5570c39f81aaf140f00c7a68acc143df2b677170b9c2408faab",
@@ -44451,7 +44451,7 @@
             "id": 836181941,
             "name": "PS5Cleanup_App_1.5.zip",
             "size": 27343937,
-            "downloadCount": 787,
+            "downloadCount": 789,
             "downloadUrl": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/PS5Cleanup_App_1.5.zip",
             "contentType": "application/zip",
             "digest": "sha256:6abbaddec245b15a79c04b8322d9f826ab46134daa54db0b6ae703788f0e3dc2",
@@ -44461,7 +44461,7 @@
             "id": 836181944,
             "name": "ps5cleanup_v1.5.elf",
             "size": 32226184,
-            "downloadCount": 614,
+            "downloadCount": 617,
             "downloadUrl": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/ps5cleanup_v1.5.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:ae0a35f9dfc7097ea5d7f2de3bb70b06376895fd77de9aae9570508c556476bb",
@@ -44469,7 +44469,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809257670-481",
@@ -44657,7 +44657,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809259084-310",
@@ -44729,7 +44729,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809260823-101",
@@ -44833,7 +44833,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809262540-67",
@@ -44897,7 +44897,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809264190-881",
@@ -45035,7 +45035,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809265837-65",
@@ -45173,7 +45173,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809267579-454",
@@ -45311,7 +45311,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809269335-926",
@@ -45439,7 +45439,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809270892-747",
@@ -45567,7 +45567,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809272750-451",
@@ -45695,7 +45695,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809274146-513",
@@ -45853,7 +45853,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809275657-261",
@@ -45981,7 +45981,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809277327-739",
@@ -46109,7 +46109,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809278754-662",
@@ -46247,7 +46247,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809280362-107",
@@ -46385,7 +46385,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809281709-965",
@@ -46461,7 +46461,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809283146-943",
@@ -46581,7 +46581,7 @@
             "id": 792150261,
             "name": "PPSA67670.zip",
             "size": 19464482,
-            "downloadCount": 985,
+            "downloadCount": 986,
             "downloadUrl": "https://github.com/Marice/ps5-payloader/releases/download/v00.001.004/PPSA67670.zip",
             "contentType": "application/zip",
             "digest": "sha256:eaf901598b0a2334f27b0d556dc789b881f2927ed4798d8dbeb9daa1be317126",
@@ -46599,7 +46599,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809285615-433",
@@ -46727,7 +46727,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809287249-288",
@@ -46851,7 +46851,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809290159-724",
@@ -46989,7 +46989,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809291456-368",
@@ -47034,7 +47034,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809292933-116",
@@ -47124,7 +47124,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809294452-433",
@@ -47264,7 +47264,7 @@
             "id": 842148953,
             "name": "update.sig",
             "size": 69,
-            "downloadCount": 10,
+            "downloadCount": 13,
             "downloadUrl": "https://github.com/abhi245y/dcord/releases/download/v0.8.2-alpha.1/update.sig",
             "contentType": "application/pgp-signature",
             "digest": "sha256:bf877942281725f1f7f27537985aded3d1a50f8d248312ea8bad8ea249496d4b",
@@ -47274,7 +47274,7 @@
             "id": 842148952,
             "name": "update.txt",
             "size": 187,
-            "downloadCount": 10,
+            "downloadCount": 13,
             "downloadUrl": "https://github.com/abhi245y/dcord/releases/download/v0.8.2-alpha.1/update.txt",
             "contentType": "text/plain; charset=utf-8",
             "digest": "sha256:0f5d002d3ab70cd1fae80a5bdb6b016e136beed5f01fc0612f177d83a904087b",
@@ -47282,7 +47282,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809295799-641",
@@ -47412,7 +47412,7 @@
             "id": 788717586,
             "name": "PRWB00001.zip",
             "size": 169783529,
-            "downloadCount": 2168,
+            "downloadCount": 2170,
             "downloadUrl": "https://github.com/kvaps/ProsperoWeb/releases/download/v0.3.1/PRWB00001.zip",
             "contentType": "application/zip",
             "digest": "sha256:3d5a85f2cc86a891de46d1b6e9a70a8b8b3806ee3b176fe46791d791c038c2f9",
@@ -47420,7 +47420,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809297221-639",
@@ -47516,7 +47516,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809298711-197",
@@ -47590,7 +47590,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809300380-526",
@@ -47720,7 +47720,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809303521-376",
@@ -47868,7 +47868,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809304931-917",
@@ -47940,7 +47940,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809306443-301",
@@ -48070,7 +48070,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809309177-180",
@@ -48190,7 +48190,7 @@
             "id": 785204440,
             "name": "EglantinePS5-v1.000.004.zip",
             "size": 38940373,
-            "downloadCount": 8147,
+            "downloadCount": 8149,
             "downloadUrl": "https://github.com/heydemoura/EglantinePS5/releases/download/v1.000.004/EglantinePS5-v1.000.004.zip",
             "contentType": "application/zip",
             "digest": "sha256:8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
@@ -48208,7 +48208,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809310739-90",
@@ -48336,7 +48336,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809312300-557",
@@ -48474,7 +48474,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809315485-386",
@@ -48594,7 +48594,7 @@
             "id": 730881762,
             "name": "EglantinePS5-v1.219.029.zip",
             "size": 37502238,
-            "downloadCount": 6236,
+            "downloadCount": 6237,
             "downloadUrl": "https://github.com/viejunerd/Eglantine-PS5-/releases/download/v1.219.029/EglantinePS5-v1.219.029.zip",
             "contentType": "application/zip",
             "digest": "sha256:807cb84530e12607ea8a0a9a3154b78bd06ce7e394e1d0e5ff070dcece230f29",
@@ -48602,7 +48602,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809316906-223",
@@ -48722,7 +48722,7 @@
             "id": 706660611,
             "name": "NSP-Box-v4.0.0-source.zip",
             "size": 12555585,
-            "downloadCount": 3199,
+            "downloadCount": 3200,
             "downloadUrl": "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-source.zip",
             "contentType": "application/zip",
             "digest": "sha256:2fb2291ec460190a95ac3e9a1bf1da20147b24ac6eefb9ea8aa7e1acbf2d08a0",
@@ -48732,7 +48732,7 @@
             "id": 706660613,
             "name": "NSP-Box-v4.0.0-Windows-x64.zip",
             "size": 31319070,
-            "downloadCount": 26468,
+            "downloadCount": 26471,
             "downloadUrl": "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-Windows-x64.zip",
             "contentType": "application/zip",
             "digest": "sha256:36d6d252f9322dc41ae182ecebb6b23332d097da36667fbbb7f89744e79f42f3",
@@ -48750,7 +48750,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809318502-152",
@@ -48908,7 +48908,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809320052-289",
@@ -48996,7 +48996,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809321432-829",
@@ -49105,7 +49105,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809322903-825",
@@ -49243,7 +49243,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809324317-672",
@@ -49336,7 +49336,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809325825-94",
@@ -49524,7 +49524,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809327236-668",
@@ -49633,7 +49633,7 @@
         }
       ],
       "latestRelease": null,
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809328891-656",
@@ -49705,7 +49705,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809330276-665",
@@ -49903,7 +49903,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809331839-358",
@@ -49979,7 +49979,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809333434-850",
@@ -50107,7 +50107,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809334775-397",
@@ -50213,7 +50213,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809336215-839",
@@ -50341,7 +50341,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809337925-909",
@@ -50471,7 +50471,7 @@
             "id": 806427574,
             "name": "PerfectEye-1.4.1.zip",
             "size": 50689795,
-            "downloadCount": 592,
+            "downloadCount": 593,
             "downloadUrl": "https://github.com/thesmokesession-bit/perfect-eye/releases/download/v1.4.1/PerfectEye-1.4.1.zip",
             "contentType": "application/zip",
             "digest": "sha256:1477b5dd0b2afa9e3761c300a8e38c377617bf54e8cebda07e97253bea3d94fc",
@@ -50489,7 +50489,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809340299-875",
@@ -50689,7 +50689,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809341819-899",
@@ -50877,7 +50877,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809343149-172",
@@ -51007,7 +51007,7 @@
             "id": 837217566,
             "name": "PPSA47989.zip",
             "size": 25754830,
-            "downloadCount": 401,
+            "downloadCount": 403,
             "downloadUrl": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.1/PPSA47989.zip",
             "contentType": "application/zip",
             "digest": "sha256:1ac178725eb395a81eeac28e836a411446dad5a70f90b077ee7adacd0c1ec5c2",
@@ -51045,7 +51045,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809344698-582",
@@ -51275,7 +51275,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809346208-620",
@@ -51523,7 +51523,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809347860-545",
@@ -51661,7 +51661,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809349469-744",
@@ -51799,7 +51799,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809350741-664",
@@ -51927,7 +51927,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809352189-996",
@@ -52055,7 +52055,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809353687-486",
@@ -52183,7 +52183,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809355380-739",
@@ -52311,7 +52311,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809356927-814",
@@ -52431,7 +52431,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809358611-187",
@@ -52579,7 +52579,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809359951-803",
@@ -52731,7 +52731,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809361324-275",
@@ -52859,7 +52859,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809362906-277",
@@ -53057,7 +53057,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809364378-495",
@@ -53205,7 +53205,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809366055-586",
@@ -53333,7 +53333,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809367551-383",
@@ -53461,7 +53461,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809369228-129",
@@ -53641,7 +53641,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809370549-404",
@@ -53713,7 +53713,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809371999-750",
@@ -53841,7 +53841,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809373526-556",
@@ -53979,7 +53979,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809374904-48",
@@ -54117,7 +54117,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809376509-965",
@@ -54325,7 +54325,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809378126-846",
@@ -54453,7 +54453,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809379690-736",
@@ -54581,7 +54581,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809381072-458",
@@ -54709,7 +54709,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809383556-975",
@@ -54847,7 +54847,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809385239-425",
@@ -54985,7 +54985,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809386546-558",
@@ -55223,7 +55223,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809388222-302",
@@ -55351,7 +55351,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809389876-877",
@@ -55549,7 +55549,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809391371-79",
@@ -55629,7 +55629,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809392877-592",
@@ -55757,7 +55757,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809396034-93",
@@ -55885,7 +55885,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809397700-328",
@@ -56023,7 +56023,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809399409-62",
@@ -56151,7 +56151,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809400874-884",
@@ -56233,7 +56233,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809402432-123",
@@ -56491,7 +56491,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809403849-509",
@@ -56567,7 +56567,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809405724-780",
@@ -56763,7 +56763,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809407320-227",
@@ -56901,7 +56901,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809408771-364",
@@ -57039,7 +57039,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809410335-301",
@@ -57167,7 +57167,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809411795-205",
@@ -57315,7 +57315,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809413462-62",
@@ -57445,7 +57445,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809415005-15",
@@ -57583,7 +57583,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809416331-922",
@@ -57679,7 +57679,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809417748-993",
@@ -57775,7 +57775,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809419409-41",
@@ -57913,7 +57913,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809420775-44",
@@ -58023,7 +58023,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809422340-114",
@@ -58107,7 +58107,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809423831-960",
@@ -58207,7 +58207,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809425254-581",
@@ -58335,7 +58335,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809426683-133",
@@ -58595,7 +58595,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809428344-90",
@@ -58733,7 +58733,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809429828-177",
@@ -58855,7 +58855,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809431257-595",
@@ -58919,7 +58919,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809432880-820",
@@ -59047,7 +59047,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809434416-330",
@@ -59225,7 +59225,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809436233-152",
@@ -59383,7 +59383,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809437914-702",
@@ -59521,7 +59521,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809439343-438",
@@ -59593,7 +59593,7 @@
             "id": 634941579,
             "name": "PPSA69421.zip",
             "size": 746285994,
-            "downloadCount": 2364,
+            "downloadCount": 2371,
             "downloadUrl": "https://github.com/Marice/stk-ps5/releases/download/00.001.000/PPSA69421.zip",
             "contentType": "application/zip",
             "digest": "sha256:f2240bf0e67cf585ae7c6acc16068e1b8bef5e3c1b5f7e8ae550053d937b712a",
@@ -59601,7 +59601,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809440977-713",
@@ -59697,7 +59697,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809442509-915",
@@ -59825,7 +59825,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809444137-868",
@@ -59983,7 +59983,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809445594-986",
@@ -60081,7 +60081,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809447151-331",
@@ -60209,7 +60209,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809448761-544",
@@ -60347,7 +60347,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809450857-828",
@@ -60747,7 +60747,7 @@
             "id": 814370065,
             "name": "update.json",
             "size": 16310,
-            "downloadCount": 594,
+            "downloadCount": 595,
             "downloadUrl": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.25.0/update.json",
             "contentType": "application/json",
             "digest": "sha256:7aa5b718229c4f6dd91a616dbcae738ad6095ec13f6bf00ca28e2af49f5472e7",
@@ -60755,7 +60755,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809452303-929",
@@ -60811,7 +60811,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809453959-871",
@@ -60959,7 +60959,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809455549-523",
@@ -61087,7 +61087,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809457250-148",
@@ -61175,7 +61175,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809458858-692",
@@ -61343,7 +61343,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809460458-712",
@@ -61541,7 +61541,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809462144-882",
@@ -61679,7 +61679,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809463743-949",
@@ -61791,7 +61791,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809465707-670",
@@ -61929,7 +61929,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809467476-155",
@@ -62087,7 +62087,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809468926-509",
@@ -62215,7 +62215,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809470606-477",
@@ -62343,7 +62343,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809471972-427",
@@ -62481,7 +62481,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809473333-474",
@@ -62619,7 +62619,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809474741-428",
@@ -62739,7 +62739,7 @@
             "id": 652127974,
             "name": "Mupen64PlusPS5.zip",
             "size": 22729542,
-            "downloadCount": 7306,
+            "downloadCount": 7307,
             "downloadUrl": "https://github.com/TheRealRetro/mupen64plus-ps5/releases/download/0.7.5/Mupen64PlusPS5.zip",
             "contentType": "application/zip",
             "digest": "sha256:4c6d2fab14c696304527bdf3123647fd543b5b91edbec80607833ee9bf25eaaa",
@@ -62747,7 +62747,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809476457-260",
@@ -62935,7 +62935,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1793809477978-160",
@@ -63055,7 +63055,7 @@
             "id": 838397728,
             "name": "PS-Stream-v1.3.17-windows-x64.zip",
             "size": 53451503,
-            "downloadCount": 20,
+            "downloadCount": 21,
             "downloadUrl": "https://github.com/Warhead500metalmonster/ps-stream/releases/download/v1.3.17/PS-Stream-v1.3.17-windows-x64.zip",
             "contentType": "application/zip",
             "digest": "sha256:5142a245744753f656070688ed7e29dcdda83ecd651c822fa38eba8c1629da4f",
@@ -63063,7 +63063,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1796402267207-4",
@@ -63193,7 +63193,7 @@
             "id": 828531939,
             "name": "lpz_framegen.elf",
             "size": 4932056,
-            "downloadCount": 7163,
+            "downloadCount": 7169,
             "downloadUrl": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.3/lpz_framegen.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
@@ -63201,7 +63201,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1796402266994-2",
@@ -63297,7 +63297,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1796402266941-1",
@@ -63310,14 +63310,14 @@
       "customNotes": "",
       "tags": [],
       "categoryId": "cat-PPSA38500",
-      "stars": 620,
+      "stars": 621,
       "forks": 64,
       "openIssues": 60,
       "language": "C",
       "license": "GPL-3.0",
       "defaultBranch": "main",
       "pushedAt": "2026-12-06T20:19:39Z",
-      "updatedAt": "2026-12-06T20:40:04Z",
+      "updatedAt": "2026-12-06T21:00:48Z",
       "htmlUrl": "https://github.com/Swordpdf/ps5-mvfg",
       "readme": "<p align=\"center\">\n  <img src=\"docs/social-preview.png\" alt=\"ps5-mvfg: frame generation for PS5 and PS5 Pro, 30 → 60 and 40 → 120 fps, with an in-game menu\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Swordpdf/ps5-mvfg/releases/latest\"><img src=\"https://img.shields.io/github/v/release/Swordpdf/ps5-mvfg?style=flat-square&color=ff2fd6&label=release\" alt=\"Latest release\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-GPL--3.0-965aff?style=flat-square\" alt=\"License: GPL-3.0\"></a>\n  <img src=\"https://img.shields.io/badge/PS5%20%C2%B7%20PS5%20Pro-jailbroken-2ee6ff?style=flat-square\" alt=\"PS5 and PS5 Pro, jailbroken\">\n  <a href=\"https://github.com/Swordpdf/ps5-mvfg/actions/workflows/host-checks.yml\"><img src=\"https://img.shields.io/github/actions/workflow/status/Swordpdf/ps5-mvfg/host-checks.yml?branch=main&style=flat-square&label=host%20tests\" alt=\"Host tests\"></a>\n</p>\n\n**ps5-mvfg** adds frame generation to a PS5 game on a jailbroken PS5 or PS5 Pro: **40 → 120 fps** on a 120 Hz screen,\n**30 → 60** on a 60 Hz one. Its own generator, **MOTION**, builds the in-between frames from the game's own motion\nvectors and depth, the same inputs FSR 3 and DLSS frame generation use. AMD's **FSR 3.1** frame interpolation and\n**Lossless Scaling's LSFG** are one menu row away.\n\nEverything is set from an in-game menu, nothing needs a PC after the first send, and the whole project is open source\nunder the GPL-3.0.\n\n## Highlights\n\n| Feature | What you get |\n|---|---|\n| ⚡ **Three generators, switched live** | **MOTION** (the game's motion vectors and depth), **FSR3** (AMD FidelityFX FSR 3.1 optical flow + frame interpolation) and **LSFG** (Lossless Scaling, with your own `Lossless.dll`). |\n| ✦ **A clean picture where it counts** | The HUD and menus come from the real frame through exact masks of the game's own UI layer. The character guard keeps the player free of ghosting, and menus, pauses and camera cuts show real frames. |\n| ☰ **An in-game menu** | **L1 + R1 + touchpad.** Presets, modes, sharpening and colour, upscaling and game patches, all while you play. |\n| ▦ **Upscaling under your control** | On a Pro: PSSR at 35 % or the game's own TAA. Output 1440p or 4K, render 1440p / 1080p / 720p changed live, and texture detail that follows the render. |\n| ⚙ **Game patches built in** | Frame rate and 120 Hz output, motion blur off, lighter shadows (more GPU time for frame generation), skip intro logos, the story-mode seasons or dynamic weather, field of view and the close-game fix, plus your own PS Patch System XML patches. No PS Patch System needed. |\n| ★ **One file, any firmware** | One ELF for PS5 and PS5 Pro. A resident auto-launcher arms every launch, and a firmware without its own row runs the generic recipe. |\n| ▤ **Stats overlay** | Real and total fps, CPU and GPU temperature, CPU use, GPU clock, fan and APU power. |\n\n## How it works\n\n<p align=\"center\"><img src=\"docs/readme/how-it-works.png\" alt=\"The game renders 40 real frames a second; frame generation builds two frames between each pair from the game's motion vectors and depth; the TV shows 120 frames a second\" width=\"100%\"></p>\n\nThe payload hooks two places in the game: the call that hands each frame to the display, and the upscaler call that\nalready receives the frame's **motion vectors and depth**. Each time the game finishes a frame, frame generation runs\nas part of the game's own GPU work and paces the real and generated frames out evenly at 120 Hz (or 60).\n\n**MOTION** moves both real frames along the game's motion vectors to the in-between moment and uses depth to decide\nwhat is in front. Background that a moving object uncovers comes from the one real frame that shows it. The HUD,\nmenus and the player's own outline are kept from the real frame, so text stays sharp and nothing trails behind the\nplayer. **FSR3** does the same job with AMD's optical flow, and **LSFG** with Lossless Scaling's, which needs no motion\nvectors at all.\n\n## The in-game menu\n\n<p align=\"center\"><img src=\"docs/readme/menu-pages.png\" alt=\"The in-game menu's four pages: Main, Tuning, Upscaling and Game patches\" width=\"88%\"></p>\n\nHold **L1 + R1 and click the touchpad** to open it. Up / Down select, Left / Right / Cross change, Circle goes back.\nTriangle / Square switch the menu's look between 11 styles (the footer names the one shown).\nEvery change is saved at once and kept for the next launch.\n\n| Page | Rows |\n|---|---|\n| **Main** | Preset (`AUTO` / `QUALITY` (Pro) / `BALANCED` / `PERFORMANCE` / yours), Mode (`40→120`, `60→120`, `30→60`, `UNLOCKED`, `OFF`), Generator, Sharpness, Color & contrast |\n| **Tuning** | HUD, UI masks, Scene changes, Character guard, LSFG flow scale, LSFG in HDR, Anti-Lag, Save as preset |\n| **Upscaling** | Upscaler, Output (1440p / 4K), Render resolution, Texture detail, Keep after restart |\n| **Game patches** | Overlay, Motion blur, Lighter shadows (`AUTO` / `ON` / `OFF`), Skip intro logos, Dynamic weather, Story Mode Weather Fix, Field of view, Auto-launch, Your XML patches |\n\nA small banner in the top-right corner says when frame generation starts and when a resolution change is applied.\n\n<img align=\"right\" src=\"docs/readme/overlay.png\" alt=\"The stats overlay: 40 real and 120 total fps, CPU 63 °C 47 %, GPU 71 °C 2230 MHz, fan 38 %, APU 186 W\" width=\"320\">\n\n**Stats overlay** (Game patches > Overlay > `STATS`): real and total fps, CPU temperature and use, GPU temperature and\nclock, fan duty and APU power, in the top-left corner. A warm reading turns amber, a hot one red.\n\n<br clear=\"right\">\n\n## Getting started\n\n**You need:**\n\n- a jailbroken PS5 or PS5 Pro with an ELF loader on port 9021 (kstuff running);\n- the game at version 01.002.001;\n- your own `Lossless.dll` from Lossless Scaling 3.2.2.0 in `/data/ps5-lsfg/` (Lossless Scaling is a paid app, so it\n  is not included: every player needs their own copy);\n- if no logs show up in `/data/ps5-fg/logs/` after a launch, the game cannot reach `/data` on your setup: start\n  ShadowMount+ first.\n\n**Install:**\n\n1. Download the latest **[release](https://github.com/Swordpdf/ps5-mvfg/releases/latest)**. Its notes say which file\n   to send.\n2. Close the game, then send the `.elf` to port 9021. It stays in the background and catches every launch until the\n   console restarts.\n3. Start the game and load your save. Frame generation starts once you are in the world, and the banner says\n   **FRAME GEN ON**.\n4. Open the menu with **L1 + R1 + touchpad**. A new install starts on the **AUTO** preset, which picks 40 → 120 on a\n   Pro with a 120 Hz screen and 30 → 60 otherwise.\n\n**Updating:** send the new file in place of the old one. Your settings, presets and XML patches are kept.\n\n## Consoles and firmware\n\nAny firmware runs: a firmware without its own row in `native/m2r/fw_profiles.h` gets the generic recipe, and the loader\nlog says it is untested. What decides whether a console has room is its free memory, not its firmware. On a base PS5\nthe payload makes the game's GPU block 1 GiB smaller by itself so frame generation fits.\n\n| Console | Reported working |\n|---|---|\n| **PS5 Pro** | 11.60 · 13.00 · 13.40 · 13.60 |\n| **PS5** (fat, slim) | 4.03 · 4.50 · 4.51 · 5.50 · 6.02 · 7.20 · 8.00 · 9.60 · 10.01 · 11.00 · 11.20 · 11.40 · 11.60 · 12.02 · 13.00 · 13.20 · 13.60 |\n\nOur own test console is a PS5 Pro on 13.00. Patched copies of the game (backports, PSSR on or off) run too: every place\nthe payload writes is checked against the game's own bytes first and skipped if they differ.\n\n## Settings, presets and problems\n\n- **Presets:** built in and worked out for your console and screen. `AUTO` sets frame generation only. The others set\n  the Upscaling page too:\n  - PS5 Pro (upscaler and graphics apply at the next launch): `QUALITY` = PS5 PRO graphics, PSSR NATIVE, 30→60\n    MOTION, sharpness MED, CINEMA grade; `BALANCED` = PS5 PRO graphics, PSSR 35%, MOTION, sharpness LOW;\n    `PERFORMANCE` = PS5 graphics, PSSR 35%, FSR3, no sharpening (both 40→120 on a 120 Hz screen, else 30→60).\n  - Base PS5 (applies at once; no `QUALITY`): `BALANCED` = the game's own 1440p (Upscaler OFF), 30→60 MOTION;\n    `PERFORMANCE` = GAME TAA from 1080p to 1440p (Keep after restart ON), 30→60 FSR3. Neither sharpens.\n\n  Save your own from the Tuning page, or write them as text files in `/data/ps5-fg/presets/`:\n  ```\n  name=Night drive\n  mode=40-120          # 40-120 | 60-120 | 30-60 | unlocked | off\n  generator=fsr3       # motion | lsfg | fsr3\n  sharpness=med        # off | low | med | high\n  color=cinema         # off | subtle | vivid | cinema\n  ```\n- **Everything in one folder:** `/data/ps5-fg/` - `settings.txt`, `report.zip`, and `switches/`, `patches/`,\n  `presets/`, `logs/`, `state/`, `cache/`, `captures/`. An install from before December 2026 (loose `/data/ps5-fg-*`,\n  `/data/ps5-framegen-logs`) is moved in by itself at the first start, settings kept; `Lossless.dll` stays in\n  `/data/ps5-lsfg`.\n- **All settings in one file:** `/data/ps5-fg/settings.txt` lists every switch, grouped, with a few words on each.\n  Edit it over FTP if you prefer that to the menu.\n- **Your own XML patches:** PS Patch System XML files in `/data/ps5-fg/patches/` (and the PS Patch System's own\n  file) show up on the menu's **Your XML patches** page. An entry is applied whole or not at all, and never over the\n  mod's own code.\n- **Something wrong?** Close the game and send `/data/ps5-fg/report.zip` with your console, firmware and mode. It holds\n  the session's logs and your settings, nothing else.\n\n## Built-in game patches\n\n| Patch | What it does | Thanks to |\n|---|---|---|\n| Frame rate, 120 Hz output | The game's frame step for 40, 60 or unlocked, and 120 Hz output (the Mode row) | illusionyy (the 120 Hz call) |\n| Motion blur off | No blur smearing what frame generation interpolates | leomars32012-cyber, Lilpez |\n| Lighter shadows | Simpler shadows and fog (volumetrics): GPU time for frame generation. `AUTO`: on by itself on a base PS5, off on a Pro; next launch | Lilpez (LPZ Framegen), Roospi22 |\n| Skip intro logos | Straight to the title screen | ZiZc3 |\n| Dynamic weather | Rain, clouds and storms again: the weather picks from all 181 of the game's cycles (experimental) | HSgod, arctco |\n| Story Mode Weather Fix | The season follows the story chapter (winter, spring, summer, autumn) instead of winter all game; one weather patch at a time | ZiZc3, TaPiOn-, idarius |\n| Field of view | A 10-40 % wider third-person view; first person as shipped | ZiZc3, Kemerd |\n| Close game fix | No hang (CE-108255-1) closing the game after a save; on by default | Eizovoid |\n| GPU memory -1 GiB | Room for frame generation on a base PS5, or beside PSSR on a Pro (automatic) | Lilpez (the approach), artjsalina5 |\n| PSSR at 35 % | PSSR's own settings tuned for frame generation on a Pro | bsk193 |\n\n## Building\n\nSee **[BUILD.md](BUILD.md)**. In short: a Linux or WSL shell (macOS works too), a PS5 payload SDK with its LLVM\ntoolchain, the Vulkan headers, and your own `Lossless.dll`, which the build reads the LSFG shaders from.\n\n| Folder | What is in it |\n|---|---|\n| `native/one/` | the one-file payload: launch, game patches, settings |\n| `native/auto/` | the auto-launcher that stays resident and arms every launch |\n| `native/m3b3/` | the in-game module: frame generation (`mvfg.comp`), FSR3, LSFG, the menu |\n| `native/m2r/`, `native/m3b2/` | the launch-time injector, firmware rows, and the loader's shared parts |\n| `driver/` | the PS5 Vulkan driver the module links (GPL-3.0, Mihawk-99) |\n| `third_party/lsfg-vk/` | the Lossless Scaling frame-generation backend (GPL-3.0, lsfg-vk + Eden Emulator Project) |\n| `patches/` | the game patches as a PS Patch System XML file, and the script that builds them in |\n\n**How it works in detail**, what is tied to the game and the firmware, and every switch behind the menu:\n**[docs/technical.md](docs/technical.md)**. FSR3: [docs/fsr3.md](docs/fsr3.md).\n\nNot included: `Lossless.dll` (each player needs their own copy), builds, frame captures.\n\n## Contributors\n\nThis project is built on its contributors' work. Thank you:\n\n- **[@bsk193](https://github.com/bsk193)**: 11.60 support, the per-firmware profiles, the \"PSSR off\" patch and the\n  firmware probe (#4); the 11.60 Pro pacing fix (#92); PSSR at 35 % with frame generation (#164); the Pro's TAA mode\n  with a clean L3 + R3, the status banner, `settings.txt` and `report.zip` (#188).\n- **[@hadobedo](https://github.com/hadobedo)**: one ELF for every console and the Auto-launch row (#124), frame-rate\n  modes that apply at once (#167, #168), the refresh-rate fix (#166), the HDR format veto (#42), FSR3 priming (#158),\n  Keep after restart, sharpening once in HDR (#185), Mode OFF without a copy (#186), no `/data` I/O on the worker\n  (#93), and showing that packed HDR output is the correct one.\n- **[@arctco](https://github.com/arctco)**: AMD FidelityFX FSR 3.1 frame generation with HUD protection and the\n  HUD-safe sharpening and colour pass (#128); exact UI masks, the LSFG head fix, the optical-flow fallback and HDR HUD\n  fixes (#153); Anti-Lag and the weather 181-cycle fix (#178); FSR3 quality work and a PC replay of its shaders (#182).\n- **[@ljk1291](https://github.com/ljk1291)**: LSFG with 10-bit (HDR) buffers (#29); the live render resolution and\n  4K output (#157); the heat-haze fix after a live change (#194) and texture detail that follows the render (#195).\n- **[@VibePorter](https://github.com/VibePorter)**: exact UI masks from the game's own UI layer (#138) and UI motion\n  for prompts and markers (#163).\n- **[@emoose](https://github.com/emoose)**: payloads that name themselves (#110); thin objects in front of the sky\n  (#107); the character's double on camera turns (#123); UI masks after a resolution change (#183).\n- **[@idarius](https://github.com/idarius)**: the 13.60 Pro row (#21) and its test sessions, frame generation with\n  PSSR left on (#36), MOTION's shader optimised (#141), and the stock 13.60 work (#196).\n- **[@dr00tb](https://github.com/dr00tb)**: HDR output (#8), the reproducible toolchain (#9), launch diagnostics\n  (#10), probe labels (#11), the scrub check (#12), and the PSSR-check research (#7).\n- **[@thenayr](https://github.com/thenayr)**: following the game's display buffers across re-registrations (#25),\n  HUD boxes only while the minimap or compass is on screen (#27), and 13.60 with the stock game (#26).\n- **[@holdmysocks](https://github.com/holdmysocks)**: the runtime PSSR + fallback upscaler hooks (#73), and the\n  occlusion and edge rules for motion vectors (#75).\n- **[@dilalej](https://github.com/dilalej)**: the host tests and CI (#55, #57-#61), isolated shader builds (#54), the\n  test report form (#52), and the auto-launcher judging an OFF session correctly (#71).\n- **[@illusionyy](https://github.com/illusionyy)** ([PS Patch System](https://github.com/illusionyy/ps-patch-system)):\n  the 120 Hz output call the Mode row makes, and writing into the game one page at a time on 13.60 (#196).\n- **[@matteobakalli](https://github.com/matteobakalli)**: the base PS5 12.02 row and the macOS build fixes (#187).\n- **[@syedshaazam6-dev](https://github.com/syedshaazam6-dev)**: keeping clear of the PS Patch System's padding\n  lines (#161).\n- **[@XarquiZ](https://github.com/XarquiZ)**: the macOS toolchain (#51), and base PS5 / 13.60 MOTION-only work and the\n  early patcher (#24).\n- **[@artjsalina5](https://github.com/artjsalina5)**: the base PS5 11.40 results and docs (#6), the base PS5 row,\n  GPU memory -1 GiB and the built-in FPS counter (from #15).\n- **[@newHeath](https://github.com/newHeath)**: disocclusion and shadow tuning, the live near plane and render size,\n  and the Zen 2 copy (#22).\n- **[@unsuns06](https://github.com/unsuns06)**: base PS5 on 5.50 and the vblank fit (#100).\n- **[@iliyanpetevpetrov](https://github.com/iliyanpetevpetrov)**: firmware 13.40 and waiting for the hook's result\n  (#130).\n- **[@JMUtechnologies](https://github.com/JMUtechnologies)** (4.50, #53), **[@Alez36](https://github.com/Alez36)**\n  (base PS5 13.60 report, #56), **[@Dreh42](https://github.com/Dreh42)** (base PS5 13.60 memory findings, #5),\n  **[@emrankha97](https://github.com/emrankha97)** (13.60 Pro with PSSR, #33) and\n  **[@Aznracer](https://github.com/Aznracer)** (13.60 Pro tuning and packed HDR on 13.60, #34).\n- **[@Lilpez](https://github.com/Lilpez)** ([LPZ Framegen](https://github.com/Lilpez/LPZ-Framegen), GPL-3.0): the\n  motion-blur-off patch as applied there, the \"Lighter shadows\" patch sites (its GFX_FIX), the launch-time GPU-memory\n  cut and its base PS5 13.60 results, the Guard method behind the character guard, and ideas this project adopted\n  (launcher, crash fallback, in-game menu).\n- **[@Roospi22](https://github.com/Roospi22)**: the \"Lighter shadows and volumetrics\" game patch, on by itself on a\n  base PS5 (#170, from LPZ Framegen's GFX_FIX).\n- **[@ZiZc3](https://github.com/ZiZc3)** ([VI-Patch](https://github.com/ZiZc3/VI-Patch), GPL-3.0): the \"Skip intro\n  logos\" patch, the \"Field of view\" code (VI-Patch's view cave) and the \"Story Mode Weather Fix\" (VI-Patch's Weather\n  fix 3.3 with TaPiOn-'s chapter findings and idarius), their bytes as VI-Patch publishes them.\n- **[@Kemerd](https://github.com/Kemerd)** ([Broadside-RT](https://github.com/Kemerd/Broadside-RT), GPL-3.0): the\n  projection filter and widen rule the \"Field of view\" code is built on.\n- **[@HSgod](https://github.com/HSgod)** (GPL-3.0): the \"Dynamic weather\" patch sites (its weather fix and 181-cycle\n  fix; no code included).\n- **[@Eizovoid](https://github.com/Eizovoid)**: the \"Close game fix\" patch.\n- **[@leomars32012-cyber](https://github.com/leomars32012-cyber)**: the game-patch sites for motion blur (no code\n  included).\n- **[@X1NONs](https://github.com/X1NONs)** ([PrefBar](https://github.com/X1NONs/PrefBar), GPL-3.0): how the stats\n  overlay reads the console's sensors (no code included).\n- **Tombons** (Discord): the base PS5 L3 + R3 findings behind the automatic fix there.\n- Everyone testing in the Discord: your logs and captures made every release better.\n\n## License\n\n**GPL-3.0-or-later** (see [LICENSE](LICENSE)). The payload links the GPL-3.0 PS5 Vulkan driver in `driver/`\n(Copyright (C) 2026 Mihawk-99), so the whole work is GPL-3.0. Menu text: DejaVu Sans\n([license](third_party/dejavu-fonts/LICENSE)).\n",
       "readmeFetchedAt": "2026-12-06T20:56:54.335Z",
@@ -63417,7 +63417,7 @@
             "id": 834277663,
             "name": "auto-mvfg120.elf",
             "size": 23009112,
-            "downloadCount": 7625,
+            "downloadCount": 7638,
             "downloadUrl": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
@@ -63445,7 +63445,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1796402267005-3",
@@ -63458,14 +63458,14 @@
       "customNotes": "",
       "tags": [],
       "categoryId": "cat-PPSA38500",
-      "stars": 1243,
+      "stars": 1244,
       "forks": 50,
       "openIssues": 127,
       "language": "C",
       "license": "NOASSERTION",
       "defaultBranch": "main",
       "pushedAt": "2026-12-06T19:25:19Z",
-      "updatedAt": "2026-12-06T20:51:56Z",
+      "updatedAt": "2026-12-06T20:59:29Z",
       "htmlUrl": "https://github.com/ZiZc3/VI-Patch",
       "readme": "<h1 align=\"center\">VI-Patch</h1>\n\n<p align=\"center\">\n  <strong>Patches for Grand Theft Auto VI PS5.</strong><br>\n</p>\n\n<p align=\"center\">\n  <code>PPSA38500</code> &nbsp;&middot;&nbsp;\n  <code>v01.002.001</code> &nbsp;&middot;&nbsp;\n  <code>v01.002.002</code>\n</p>\n\n---\n\nVI-Patch is a set of patches for Grand Theft Auto VI. Use them with [PS Patch System](https://github.com/illusionyy/ps-patch-system), or with the **VI-Patch Payload**.\n\n---\n\n## Patches\n\n- **Unlock FPS (XML only)**: 60 FPS at 60 Hz, or 120 FPS at 120 Hz (forced on in PS Patch System settings).\n\n- **60 FPS**: removes the 30 fps cap. Needs 120 Hz forced on in PS Patch System settings.\n\n- **40 FPS**: locks the game at a steady 40 FPS. Needs 120 Hz output (forced on in PS Patch System settings).\n\n- **1080p**: renders the game at 1080p instead of 1440p. Works on its own (30 FPS) or together with 60 FPS.\n\n- **720p**: renders at 720p instead of 1440p, Use it together with 60 FPS.\n\n- **PS5 Pro (TAA / PSSR) preset**: The game uses the base PS5 graphics preset, for more FPS. **with TAA** gives the most FPS; **with PSSR** keeps the Pro's PSSR upscaler Use only one. Made By [Criminal](https://github.com/TheaCriminal) and Raul.\n\n- **Ultrawide 21:9 / 32:9**: for ultrawide monitors. The game renders 21:9 or 32:9 squeezed into the 16:9 signal (the PS5 only outputs 16:9), and your monitor stretches it back. Not compatible with Third person FOV patch.\n\n- **Weather fix**: on version 01.002.001 the weather gets stuck on sunny days (a game bug). This brings back rain, storms, hurricanes, fog and the four seasons.\n\n- **Weather fix Classic**: the first Weather fix. Rain, storms, fog and all seasons come back, without following the story chapters. Use this **or** Weather fix, not both.\n\n- **Uncensored Experimental Patch**: Australia/New Zealand version Restores the removed items and their stamina boost.\n\n- **Close game fix**: fixes the hang and the `CE-108255-1` error when you close the game. Made by [Eizovoid](https://github.com/Eizovoid/gta-vi-ps5-patches).\n\n- **First person**: press **R3** + **D-pad Right** to switch between first and third person. FOV can be change using the Unlock hidden settings patch.\n\n- **Skip intro logos**: the Rockstar logo movie is skipped, so the game goes straight to loading.\n\n- **Mandy replaces Lucia**: Lucia becomes Mandy, with her own face, body and outfits. Works in a new game and on loaded saves: on a save, Lucia's saved look turns into Mandy a few seconds after loading.\n\n- **Vicky replaces Lucia**: Lucia becomes Vicky, with her own face and default outfit. Just a model swap, expect bugs. Works in a new game and on loaded saves: on a save, Lucia's saved look turns into Vicky a few seconds after loading.\n\n- **Custom radio (payload only)**: a new **Custom** station in the radio wheel that plays **your own music**. Put **MP3, FLAC, OGG or WAV** files in `/data/vi-patch/radio/` or in a folder called `radio` on a USB drive. In a car, open the radio wheel and pick **Custom** (the [VI icon](https://github.com/ZiZc3/VI-Patch/blob/main/src/icon/custom-icon-flat.png)).\n  - **Folders:** make folders inside `radio`, one per playlist (up to 16). Each one shows its own name and picture in the wheel (put a `cover.png` or `cover.jpg` in the folder).\n  - **Controls:** **R2 / L2** (wheel open) = next / previous song · **L3** (wheel open) = next folder · **L3 + D-pad Right / Left** = next / previous song anytime.\n> [!NOTE]\n> **Custom radio** needs Unlock hidden settings = 1 to show song names, folder names and covers in the radio wheel.\n\n- **Unlock hidden settings (payload only)**: shows the settings game hide in the menu. **Camera → First Person** field of view and in vehicles, head bob, camera auto level, first person in cover / vehicles / ragdoll, hood camera, underwater and **Controller → First Person Aim and Look** first-person look and aim sensitivity and acceleration, plus mouse settings.\n\n- **Third person FOV (payload only)**: a wider or closer third-person view, set in `/data/vi-patch/fov.txt` and can be changed while you play.\n\n- **No clothing**: hold **D-pad Down** and press **R3** to take the clothes off. Do it again to put them back on. Works on Jason and Lucia.\n\n- **Freecam**: press **R3** + **D-pad Left** to fly the camera freely, and again to go back. **Left stick** moves, **right stick** looks, **R1** / **L1** go up / down, hold **R2** to go faster or **L2** to go slower, **D-pad Up** / **Down** double or halve the speed (with the payload it is kept in `/data/vi-patch/freecam.txt`). The game keeps running and the character stays where it is. Made by [SoftCastleCode](https://github.com/SoftCastleCode).\n\n- **Gyro aim**: aim by moving your controller. Hold **L2** in third person, first person and when aiming down sights (**R3** while aiming in first person). In the payload it is the **Gyro Aim** row in the **VI-PATCH** tab (off by default). The **Camera** tab has separate **Gyro Sensitivity X** and **Gyro Sensitivity Y** sliders for the left/right and up/down sensitivity.\n\n- **Gore dead bodies**: now you can shoot off heads, arms and legs of dead bodies too.\n\n- **Dismemberment**: shoot off heads, arms and legs. Pick how often: 25%, 50% or 100% (100% = one shot). In the payload it is the **Dismemberment** slider (0-100) in the **VI-PATCH** tab → **Gore**.\n\n- **Explosion dismemberment**: every explosion near a person blows arms, legs and heads off, on living people and on dead bodies (rockets, grenades, cars blowing up). Works together with Gore dead bodies.\n\n- **No criminal profile**: crimes no longer lower your criminal profile. It always shows Professional, like a new game, also on old saves.\n\n- **No Vignette**: no dark corners when you drive fast or aim.\n\n- **No Dark Edges**: removes the darkening at the top, bottom and sides of the screen.\n\n- **No Motion Blur**: fully removes the motion blur, The game's own setting only lowers it.\n\n- **No Bloom**: removes the bloom glow around lights, the sun and the sky.\n\n- **No depth of field**: turns off the depth of field effect.\n\n- **No lens flare**: removes lens flares from the sun and lights.\n\n- **No Camera Shake**: removes the camera shake when shooting, from explosions and while driving fast.\n\n- **Color filter (payload only)**: give the whole game a color look from the VI-PATCH tab → Picture. Color Filter picks the look Changes live and is kept for the next start; the game's own effects (and cutscenes that use them) take over while they run. **Needs Unlock hidden settings**. Made by [SoftCastleCode](https://github.com/SoftCastleCode).\n\n  <table>\n  <tr><td align=\"center\"><a href=\"images/color-filter/off.jpg\"><img src=\"images/color-filter/off.jpg\" width=\"260\" alt=\"0 Off (the game)\"></a><br>0 Off (the game)</td><td align=\"center\"><a href=\"images/color-filter/vice-neon.jpg\"><img src=\"images/color-filter/vice-neon.jpg\" width=\"260\" alt=\"1 Vice Neon\"></a><br>1 Vice Neon</td><td align=\"center\"><a href=\"images/color-filter/miami-pink.jpg\"><img src=\"images/color-filter/miami-pink.jpg\" width=\"260\" alt=\"2 Miami Pink\"></a><br>2 Miami Pink</td></tr>\n  <tr><td align=\"center\"><a href=\"images/color-filter/mexico-filter.jpg\"><img src=\"images/color-filter/mexico-filter.jpg\" width=\"260\" alt=\"3 Mexico Filter\"></a><br>3 Mexico Filter</td><td align=\"center\"><a href=\"images/color-filter/golden-hour.jpg\"><img src=\"images/color-filter/golden-hour.jpg\" width=\"260\" alt=\"4 Golden Hour\"></a><br>4 Golden Hour</td><td align=\"center\"><a href=\"images/color-filter/synthwave.jpg\"><img src=\"images/color-filter/synthwave.jpg\" width=\"260\" alt=\"5 Synthwave\"></a><br>5 Synthwave</td></tr>\n  <tr><td align=\"center\"><a href=\"images/color-filter/noir.jpg\"><img src=\"images/color-filter/noir.jpg\" width=\"260\" alt=\"6 Noir\"></a><br>6 Noir</td><td align=\"center\"><a href=\"images/color-filter/old-film.jpg\"><img src=\"images/color-filter/old-film.jpg\" width=\"260\" alt=\"7 Old Film\"></a><br>7 Old Film</td><td align=\"center\"><a href=\"images/color-filter/night-vision.jpg\"><img src=\"images/color-filter/night-vision.jpg\" width=\"260\" alt=\"8 Night Vision\"></a><br>8 Night Vision</td></tr>\n  <tr><td align=\"center\"><a href=\"images/color-filter/bleach.jpg\"><img src=\"images/color-filter/bleach.jpg\" width=\"260\" alt=\"9 Bleach\"></a><br>9 Bleach</td><td align=\"center\"><a href=\"images/color-filter/cold-blue.jpg\"><img src=\"images/color-filter/cold-blue.jpg\" width=\"260\" alt=\"10 Cold Blue\"></a><br>10 Cold Blue</td><td align=\"center\"><a href=\"images/color-filter/matrix.jpg\"><img src=\"images/color-filter/matrix.jpg\" width=\"260\" alt=\"11 Matrix\"></a><br>11 Matrix</td></tr>\n  </table>\n\n---\n\n## XML or Payload?\n\nMost patches work with **both**. A few don't:\n\n- 📦 **Payload only:** Custom radio · Unlock hidden settings · Third person FOV · Color filter · 120 Hz switch\n- 📄 **XML only:** Unlock FPS\n\n> [!NOTE]\n> Patches marked **(payload only)** or **(XML only)** in the list below only work with that one.\n\n---\n\nUse either the XML or the payload, not both.\n\n## Run XML\n\nYou need a PS5 with **[PS Patch System](https://github.com/illusionyy/ps-patch-system)** running.\n\n1. Copy `PPSA38500.xml` to `/data/user/patches/xml_prospero/`.\n2. Turn on the patches you want in PS Patch System.\n3. Start the game.\n\n## Run Payload\n\n1. Send `vi-patch.elf` with your payload loader **before** you start the game.\n2. Start the game.\n3. 60 FPS and Weather fix on by default. and you can enable other patches in `/data/vi-patch/vipatch.txt`\n\n> [!TIP]\n> **Choose your patches** in `/data/vi-patch/vipatch.txt` (made on the first run). Set a patch to `1` for on or `0` for off, then send the payload again before you start the game.\n>\n> ```ini\n> 60 FPS=1\n> 40 FPS=0\n> 120 Hz=1\n> 1080p=0\n> 720p=0\n> First person=0\n> No Vignette=0\n> No depth of field=0\n> No lens flare=0\n> No Motion Blur=0\n> No Bloom=0\n> No Camera Shake=0\n> Gore dead bodies=0\n> No criminal profile=0\n> Explosion dismemberment=0\n> Freecam=0\n> Gyro aim=0\n> Custom radio=0\n> Skip intro logos=0\n> Weather fix=1\n> Weather fix Classic=0\n> No clothing=0\n> Mandy replaces Lucia=0\n> Vicky replaces Lucia=0\n> Close game fix=0\n> Uncensored=0\n> PS5 preset on PS5 Pro with PSSR=0\n> PS5 preset on PS5 Pro with TAA=0\n> No Dark Edges=0\n> Unlock hidden settings=1\n> Ultrawide 21:9=0\n> Ultrawide 32:9=0\n> FOV=1\n> ```\n\n### Payload Manager\n\nInstall and update the payload from **[PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager)**:\n\n1. Go to **Settings** → **Manage Sources** → **Add Source**.\n2. Paste this URL and press **Add**:\n   ```\n   https://github.com/ZiZc3/VI-Patch/releases/latest/download/payloads.json\n   ```\n3. Install **VI-Patch** from the **Get Payloads** category. New versions show up as updates.\n\n> [!IMPORTANT]\n> The patches are made for game version **01.002.001** and **01.002.002** only.\n\n---\n\n## Credits\n\n- **[PS Patch System](https://github.com/illusionyy/ps-patch-system)** by illusionyy: the patch loader\n- **[Eizovoid](https://github.com/Eizovoid/gta-vi-ps5-patches)**: the Close game fix\n- **[idarius](https://github.com/idarius)** & **[TaPiOn-](https://github.com/TaPiOn-)**: findings behind the Weather fix\n- **Criminal**: the 60 FPS patch, Unlock FPS, the frame-time fix and the PS5 Pro presets\n- **[HSgod](https://github.com/HSgod/ps5-fpsunlocker-gta6)**: research on the 30 FPS cap and the render resolution, and the 120 Hz route\n- **[OverkillLabs3](https://github.com/OverkillLabs3)**: the research and patch behind No Dark Edges\n- **[Kemerd / Broadside-RT](https://github.com/Kemerd/Broadside-RT)**: the projection method used by the FOV patch\n- **[SoftCastleCode](https://github.com/SoftCastleCode)**: the Freecam, the no clothing fix and the Color filter, Mandy / Vicky on loaded saves\n- **[Swordpdf](https://github.com/Swordpdf/ps5-mvfg)**: the 120 Hz timing used by the payload\n- **[mackron / dr_libs](https://github.com/mackron/dr_libs)** and **Sean Barrett / stb_vorbis**: the MP3, FLAC, WAV and OGG decoders of Custom radio (public domain)\n- **[Gyro4All](https://github.com/gfgerard/Gyro4All)** by gfgerard: the camera method behind Gyro aim (MIT)\n- **[lowbit](https://github.com/lowbit)**: the work behind the song name in the wheel, R2 / L2 skip, live broadcast and loudness levelling of Custom radio, and Custom in stereo\n",
       "readmeFetchedAt": "2026-12-06T20:56:54.335Z",
@@ -63565,7 +63565,7 @@
             "id": 842036980,
             "name": "icons.json",
             "size": 5598,
-            "downloadCount": 67,
+            "downloadCount": 71,
             "downloadUrl": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/icons.json",
             "contentType": "application/json",
             "digest": "sha256:f27bb98892ed28449d96302e21018ade61901ee3b018a35eadf4945d252fd226",
@@ -63575,7 +63575,7 @@
             "id": 842036976,
             "name": "payloads.json",
             "size": 723,
-            "downloadCount": 183,
+            "downloadCount": 195,
             "downloadUrl": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/payloads.json",
             "contentType": "application/json",
             "digest": "sha256:57f586735658da9b263d2bd4915c3227d3f7ee4a50e54a776284677dc7f149af",
@@ -63585,7 +63585,7 @@
             "id": 842028045,
             "name": "PPSA38500-XML.zip",
             "size": 19583,
-            "downloadCount": 298,
+            "downloadCount": 314,
             "downloadUrl": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/PPSA38500-XML.zip",
             "contentType": "application/x-zip-compressed",
             "digest": "sha256:7800d8e89d6d1b92023f719580eb9c8ae842d76f32fed8d4dc4d3ffb15734529",
@@ -63595,7 +63595,7 @@
             "id": 842028258,
             "name": "vi-patch.elf",
             "size": 1096704,
-            "downloadCount": 444,
+            "downloadCount": 472,
             "downloadUrl": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
@@ -63603,7 +63603,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1796403358030-1",
@@ -63723,7 +63723,7 @@
             "id": 840377469,
             "name": "ViceTuner_v2.1.0.elf",
             "size": 473648,
-            "downloadCount": 1179,
+            "downloadCount": 1193,
             "downloadUrl": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.0/ViceTuner_v2.1.0.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:96fa56c7915721136f6270efa15aefb833fe765363f57b12b42246f78c16a505",
@@ -63731,7 +63731,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1796404612017-1",
@@ -63853,7 +63853,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1796410860981-1",
@@ -63981,7 +63981,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1796430056298-1",
@@ -64101,7 +64101,7 @@
             "id": 834401478,
             "name": "kstuff.elf",
             "size": 1987896,
-            "downloadCount": 18151,
+            "downloadCount": 18170,
             "downloadUrl": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
             "contentType": "application/octet-stream",
             "digest": "sha256:e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
@@ -64111,7 +64111,7 @@
             "id": 834401482,
             "name": "kstuff.elf.sha256",
             "size": 77,
-            "downloadCount": 752,
+            "downloadCount": 753,
             "downloadUrl": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf.sha256",
             "contentType": "application/octet-stream",
             "digest": "sha256:6c98130fd08578dc0727881ef7ad93ea6c23975525b9d2d5eba92a0a2f9a9501",
@@ -64119,7 +64119,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     },
     {
       "id": "repo-1796430056448-2",
@@ -64247,7 +64247,7 @@
           }
         ]
       },
-      "lastCheckedAt": "2026-12-06T20:59:10.247Z"
+      "lastCheckedAt": "2026-12-06T21:02:46.239Z"
     }
   ]
 }
