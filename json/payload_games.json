@@ -3,6 +3,22 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "filename": "kstuff-ng-e065672.elf",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.5/kstuff-ng-e065672.elf",
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.5/kstuff-ng-e065672.elf",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-06",
+      "version": "v0.13.0-beta.5",
+      "category": "Games",
+      "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
+      "author": "leolobato",
+      "stars": 1137,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
       "id": "alembic",
       "name": "Alembic",
       "filename": "alembic-v0.8.2.elf",
@@ -20,22 +36,6 @@
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "filename": "kstuff-ng-e065672.elf",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.4/kstuff-ng-e065672.elf",
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.4/kstuff-ng-e065672.elf",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-05",
-      "version": "v0.13.0-beta.4",
-      "category": "Games",
-      "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
-      "author": "leolobato",
-      "stars": 1136,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
-    },
-    {
       "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
       "filename": "ps5-dump-forge-0.6.2-ps5.elf",
@@ -49,7 +49,7 @@
       "checksum": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
       "author": "quer3q",
       "port": 8095,
-      "stars": 651,
+      "stars": 653,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -229,7 +229,7 @@
       "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
       "author": "saawant12",
       "port": 34177,
-      "stars": 1514,
+      "stars": 1515,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -330,7 +330,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1664,
+      "stars": 1665,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {

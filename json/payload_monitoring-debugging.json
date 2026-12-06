@@ -16,7 +16,7 @@
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "author": "OpenSourcereR-dev",
       "port": 744,
-      "stars": 219,
+      "stars": 220,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
@@ -389,7 +389,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "f1754521caa92a6a1ac313a1b6c969ec49d67750e290ba99870958290a0961f0",
       "author": "illusionyy",
-      "stars": 44,
+      "stars": 45,
       "icon_key": "192b65acfd4f9bf35bb39ac4714fffa3d651275f9db8d126a955a521648d5edc"
     },
     {
