@@ -37,18 +37,32 @@ jobs:
           git config --global user.email "actions@github.com"
           git fetch --no-tags "$UPSTREAM" main
           UP=$(git rev-parse FETCH_HEAD)
-          if git merge-base --is-ancestor FETCH_HEAD HEAD; then
-            echo "Upstream already merged."
-          # A real merge commit, so GitHub sees this fork as up to date with upstream; its message is ours.
+          # .upstream-sync names the upstream commit taken last.
+          PREV=$(cat .upstream-sync 2>/dev/null || git merge-base HEAD FETCH_HEAD)
+          SUMMARY="$RUNNER_TEMP/upstream-summary.txt"
+          RC=0
+          [ "$PREV" = "$UP" ] || node scripts/upstream-summary.js "$PREV" "$UP" > "$SUMMARY" || RC=$?
+          if [ "$PREV" = "$UP" ]; then
+            echo "Upstream already taken."
+          # The summary says in English what changed upstream; it has nothing to say (exit 3) when upstream
+          # only regenerated its statistics, which this fork does itself in the next step.
+          elif [ "$RC" = 3 ]; then
+            echo "Upstream changed its statistics only: nothing to take."
+          elif [ "$RC" != 0 ]; then
+            echo "::warning::The upstream summary failed ($RC), upstream not taken."
+          # Squashed into one commit with that summary as its message, so upstream's own commit messages
+          # stay out of this fork's history and notifications. GitHub therefore counts the fork as behind
+          # upstream, although nothing is missing.
           # -X ours: on conflicts (e.g. repos-database.json, regenerated right after) keep our version.
-          elif git merge --no-ff --no-commit -X ours FETCH_HEAD; then
+          elif git merge --squash -X ours FETCH_HEAD; then
             # GITHUB_TOKEN cannot push modified workflows: keep ours.
             git checkout HEAD -- .github/workflows
-            COUNT=$(git rev-list --count "HEAD..$UP")
-            git commit -m "Merge upstream nexgen999/main ${UP:0:7} [skip ci]"               -m "$COUNT upstream commits; on conflicts this fork's version stays."
-            echo "Upstream merged: $(git log --oneline -1 FETCH_HEAD)"
+            echo "$UP" > .upstream-sync
+            git add .upstream-sync
+            git commit -F "$SUMMARY"
+            echo "Upstream synced: $(git log --oneline -1 FETCH_HEAD)"
           else
-            git merge --abort 2>/dev/null || git reset --hard HEAD
+            git reset --hard HEAD
             echo "::warning::Upstream merge failed, merge manually."
           fi
 
