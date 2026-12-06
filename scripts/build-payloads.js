@@ -69,7 +69,19 @@ const DEFAULT_CATEGORY = 'Utilities & Tools';
 const slug = (s) => String(s).toLowerCase().replace(/\.elf$/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 // Game lists (title ID categories such as PPSA38500) always win over the mirror's category.
 const GAME_CATEGORIES = { 'cat-PPSA38500': 'PPSA38500' };
+// Single repositories with a category of their own choosing, whatever their list or the mirror says
+// (lower-case "owner/repo"). Payload Manager knows "AI" and "Dev & Debug" from 0.7.4.
+const REPO_CATEGORIES = {
+  'cobanov/ps5lm': 'AI',
+  'abhi245y/ps5lm-plus': 'AI',
+  'portablelle/codex-ps5': 'AI',
+  'darkatek7/ps5sd': 'AI',
+  'griches/ps5_devtools': 'Dev & Debug',
+  'seregonwar/memdbg': 'Dev & Debug',
+  'alfizari/ps5debug-studio': 'Dev & Debug',
+};
 const categoryFor = (repo, mirrorEntry) => GAME_CATEGORIES[repo.categoryId] ||
+  REPO_CATEGORIES[String(repo.fullName || '').toLowerCase()] ||
   (mirrorEntry ? mirrorEntry.category : (CATEGORY_MAP[repo.categoryId] || DEFAULT_CATEGORY));
 const SELF_REPO = 'corgan2222/ps5-payload-manager';
 const repoKey = (url) => String(url || '').toLowerCase().split('/').slice(3, 5).join('/');
