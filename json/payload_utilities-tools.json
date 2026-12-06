@@ -3,6 +3,23 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "hearbridge-ps5",
+      "name": "HearBridge-PS5",
+      "filename": "HearBridge-1.4.4.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.4/HearBridge-1.4.4.elf",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.4/HearBridge-1.4.4.elf",
+      "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
+      "last_update": "2026-12-06",
+      "version": "v1.4.4",
+      "category": "Utilities & Tools",
+      "checksum": "25ae2e73a2ec0627c4d45f61a5f7c420fe688cbb4a7de2cf4167764d95d0f3d8",
+      "author": "X-F1REBALL-X",
+      "port": 6767,
+      "stars": 247,
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
+    },
+    {
       "id": "elf-launcher",
       "name": "elf-launcher",
       "filename": "elf-launcher.elf",
@@ -49,7 +66,7 @@
       "checksum": "ae0a35f9dfc7097ea5d7f2de3bb70b06376895fd77de9aae9570508c556476bb",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 167,
+      "stars": 171,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -87,7 +104,7 @@
       "checksum": "0a05fab160a53cc19e7e46e1f365eec55c38ae9f8019159091787b75d7722562",
       "author": "sub0x00001",
       "port": 8090,
-      "stars": 24,
+      "stars": 25,
       "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
     },
     {
@@ -104,7 +121,7 @@
       "checksum": "748c0e291546054822608cdbe83668833c55901c1b3808b51b150fe102d131be",
       "author": "sub0x00001",
       "port": 8090,
-      "stars": 24,
+      "stars": 25,
       "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
     },
     {
@@ -121,7 +138,7 @@
       "checksum": "98f2fa914cf1b1cc65e15391a3b9df667c49fa405e1e852c2536b8e365d8a797",
       "author": "coru182",
       "port": 8099,
-      "stars": 40,
+      "stars": 42,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -138,7 +155,7 @@
       "checksum": "a1de4332d480c52935a1c3c01a8b35049a7134de0b76a656062ef2a18402e19a",
       "author": "coru182",
       "port": 8099,
-      "stars": 40,
+      "stars": 42,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -186,27 +203,10 @@
       "category": "Utilities & Tools",
       "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
       "author": "zerodayofficial",
-      "stars": 149,
+      "stars": 151,
       "fw_min": 600,
       "fw_max": 1360,
       "icon_key": "dfde01f3d9e5bcdd4588db68fe304252a73693b8839e95fb856580288e24ee46"
-    },
-    {
-      "id": "hearbridge-ps5",
-      "name": "HearBridge-PS5",
-      "filename": "HearBridge-1.4.3.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.3/HearBridge-1.4.3.elf",
-      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.3/HearBridge-1.4.3.elf",
-      "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
-      "last_update": "2026-11-19",
-      "version": "v1.4.3",
-      "category": "Utilities & Tools",
-      "checksum": "cc3ed39ee208ab76d0da2b3e99596a7037474f6d7238f98452c23130bdc7f379",
-      "author": "X-F1REBALL-X",
-      "port": 6767,
-      "stars": 246,
-      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "playbridge",
@@ -361,7 +361,7 @@
       "checksum": "16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8",
       "author": "0xZ3n0x",
       "port": 7733,
-      "stars": 58,
+      "stars": 59,
       "icon_key": "7a865b9f9db964c2e5c273d89d670b658204ae48f83c55e774dd1628bcac3488"
     },
     {
@@ -444,7 +444,7 @@
       "category": "Utilities & Tools",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
-      "stars": 26,
+      "stars": 29,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {

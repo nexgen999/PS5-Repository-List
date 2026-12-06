@@ -6,16 +6,16 @@
       "id": "playden-ps5",
       "name": "playden-ps5",
       "filename": "kstuff-ng-e065672.elf",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.5/kstuff-ng-e065672.elf",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/kstuff-ng-e065672.elf",
       "source": "https://github.com/leolobato/playden-ps5/releases",
-      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.5/kstuff-ng-e065672.elf",
+      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/kstuff-ng-e065672.elf",
       "description": "Play your Steam library's Windows games on a jailbroken PS5.",
       "last_update": "2026-12-06",
-      "version": "v0.13.0-beta.5",
+      "version": "v0.13.0",
       "category": "Games",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1138,
+      "stars": 1139,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -49,7 +49,7 @@
       "checksum": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
       "author": "quer3q",
       "port": 8095,
-      "stars": 657,
+      "stars": 663,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -75,7 +75,7 @@
       "url": "https://github.com/Oliv3rmoon/Solanum/releases/download/1.0.0/shadowmountplus.elf",
       "source": "https://github.com/Oliv3rmoon/Solanum/releases",
       "source_direct": "https://github.com/Oliv3rmoon/Solanum/releases/download/1.0.0/shadowmountplus.elf",
-      "description": "A store for open-source PS5 homebrew: installs and updates the apps of the open Solanum catalog from their own GitHub releases. A Nightshade app.",
+      "description": "N° 04 · Solanum 1.0: Herbarium · Open-source PS5 homebrew store for 155 SHA-256-pinned apps and the Project Quicksilver Nightshade family.",
       "last_update": "2026-12-04",
       "version": "1.0.0",
       "category": "Games",
@@ -145,7 +145,7 @@
       "category": "Games",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1731,
+      "stars": 1732,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -161,7 +161,7 @@
       "category": "Games",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1731,
+      "stars": 1732,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -177,7 +177,7 @@
       "category": "Games",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1731,
+      "stars": 1732,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -210,7 +210,7 @@
       "checksum": "0be44a3d2f5f60550167844da991aafa859f733358077a1e45ee6cb77c1c064a",
       "author": "gasb07",
       "port": 8765,
-      "stars": 259,
+      "stars": 260,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
@@ -330,7 +330,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1672,
+      "stars": 1677,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -375,7 +375,7 @@
       "url": "https://github.com/Oliv3rmoon/Mandrake/releases/download/1.8.1/SwanStationPS5-DiscDaemon.elf",
       "source": "https://github.com/Oliv3rmoon/Mandrake/releases",
       "source_direct": "https://github.com/Oliv3rmoon/Mandrake/releases/download/1.8.1/SwanStationPS5-DiscDaemon.elf",
-      "description": "Nightshade Station: Oliv3rmoon's release of SwanStationPS5 (darkxex), the PS1 emulator for PS5 homebrew built on SwanStation, in Nightshade's black and red.",
+      "description": "N° 06 · Mandrake 2.0: Sovereign · PS1 emulator for PS5 (SwanStation & Beetle PSX, built on darkxex's SwanStationPS5). A Nightshade app.",
       "last_update": "2026-10-31",
       "version": "1.8.1",
       "category": "Games",
@@ -531,7 +531,7 @@
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "author": "itsPLK",
       "port": 8844,
-      "stars": 304,
+      "stars": 305,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
