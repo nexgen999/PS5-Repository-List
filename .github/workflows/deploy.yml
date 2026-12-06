@@ -36,17 +36,24 @@ jobs:
           git config --global user.name "GitHub Actions Bot"
           git config --global user.email "actions@github.com"
           git fetch --no-tags "$UPSTREAM" main
-          if git merge-base --is-ancestor FETCH_HEAD HEAD; then
+          UP=$(git rev-parse FETCH_HEAD)
+          PREV=$(cat .upstream-sync 2>/dev/null || true)
+          if git merge-base --is-ancestor FETCH_HEAD HEAD || [ "$PREV" = "$UP" ]; then
             echo "Upstream already merged."
+          # Squashed into one English commit, so upstream's own commit messages do not show up in this
+          # fork's history and notifications; .upstream-sync remembers what was taken.
           # -X ours: on conflicts (e.g. repos-database.json, regenerated right after) keep our version.
-          elif git merge --no-edit -X ours -m "chore: merge upstream nexgen999/main [skip ci]" FETCH_HEAD; then
+          elif git merge --squash -X ours FETCH_HEAD; then
             # GITHUB_TOKEN cannot push modified workflows: keep ours.
-            if ! git diff --quiet ORIG_HEAD HEAD -- .github/workflows; then
-              git checkout ORIG_HEAD -- .github/workflows && git commit --amend --no-edit
-            fi
-            echo "Upstream merged: $(git log --oneline -1 FETCH_HEAD)"
+            git checkout HEAD -- .github/workflows
+            echo "$UP" > .upstream-sync
+            git add .upstream-sync
+            COUNT=$(git rev-list --count "${PREV:-HEAD}..$UP" 2>/dev/null || echo "?")
+            git commit -m "Sync with upstream nexgen999/main ${UP:0:7} [skip ci]" \
+              -m "$COUNT upstream commits; on conflicts this fork's version stays."
+            echo "Upstream synced: $(git log --oneline -1 FETCH_HEAD)"
           else
-            git merge --abort || true
+            git reset --hard HEAD
             echo "::warning::Upstream merge failed, merge manually."
           fi
 
@@ -65,6 +72,10 @@ jobs:
           git config --global user.name "GitHub Actions Bot"
           git config --global user.email "actions@github.com"
           git add -A json/
-          # Commit if the JSON changed; also pushes a pending upstream merge (no-op otherwise)
-          git diff --staged --quiet || git commit -m "chore: automatic repository stats update [skip ci]"
+          # Commit if the JSON changed, naming new, updated and removed payloads; also pushes a pending
+          # upstream sync (no-op otherwise)
+          if ! git diff --staged --quiet; then
+            node scripts/commit-message.js > "$RUNNER_TEMP/commit-message.txt"
+            git commit -F "$RUNNER_TEMP/commit-message.txt"
+          fi
           git push
