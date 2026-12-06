@@ -9,6 +9,10 @@
  * Output (json/):
  *  - payload_all.json            all payloads
  *  - payload_<category>.json     one file per mirror category (e.g. payload_networking-servers.json)
+ *  - package_all.json            zip assets that hold a homebrew app (a title ID folder with eboot.bin and
+ *                                sce_sys/param.json, for /data/homebrew) or .elf payloads; a catalog of its
+ *                                own, so a Payload Manager that only knows .elf payloads is never handed a zip
+ *  - package-cache.json          what each zip asset was found to be, so a zip is looked into only once
  *  - payload_icons.json          icon catalog referenced via icons_url / icon_key
  *
  * Icons: original icon from itsPLK/ps5-payloads-mirror when the repo is listed there,
@@ -22,6 +26,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { classify, listZip } = require('./zip-packages');
 const crypto = require('crypto');
 
 const JSON_DIR = path.join(__dirname, '../json');
@@ -30,6 +35,10 @@ const ALL_PATH = path.join(JSON_DIR, 'payload_all.json');
 const ICONS_FILE = 'payload_icons.json';
 const PORTS_PATH = path.join(JSON_DIR, 'repo-ports.json'); // { "owner/repo": { port, protocol, ... } }
 const FIRMWARE_PATH = path.join(JSON_DIR, 'payload-firmware.json'); // { "<id>": { fw_min: "4.03", fw_max: "10.40", evidence, url } }
+const PACKAGES_FILE = 'package_all.json';
+const PACKAGE_ICONS_FILE = 'package_icons.json';
+const PACKAGE_CACHE_PATH = path.join(JSON_DIR, 'package-cache.json'); // { "<asset url>": { kind, ... } | null }
+const ZIP_CONCURRENCY = 8;
 const MIRROR = 'https://itsplk.github.io/ps5-payloads-mirror';
 const MAX_ICON_CHARS = 12288; // Payload Manager limit per data URI
 
@@ -132,6 +141,44 @@ function writeJson(file, data) {
   fs.renameSync(`${full}.tmp`, full);
 }
 
+/** Zip assets of every repository's latest release, classified (zip-packages.js); known ones from the cache. */
+async function zipPackages(repos) {
+  let cache = {};
+  try {
+    cache = JSON.parse(fs.readFileSync(PACKAGE_CACHE_PATH, 'utf8'));
+  } catch { /* first run */ }
+  const jobs = [];
+  const seen = new Set();
+  for (const repo of repos) {
+    const rel = repo.latestRelease;
+    if (!rel || seen.has(repo.fullName)) continue;
+    seen.add(repo.fullName);
+    for (const asset of rel.assets || []) if (/\.zip$/i.test(asset.name)) jobs.push({ repo, rel, asset });
+  }
+  const next = {};
+  let looked = 0;
+  const work = async (job) => {
+    const url = job.asset.downloadUrl;
+    if (url in cache) {
+      next[url] = cache[url];
+    } else {
+      try {
+        const entries = await listZip(url, job.asset.size);
+        next[url] = entries ? classify(entries) : null;
+        looked++;
+      } catch (e) {
+        console.warn(`zip not read (tried again next run): ${e.message}`);
+        return;
+      }
+    }
+    job.found = next[url];
+  };
+  for (let i = 0; i < jobs.length; i += ZIP_CONCURRENCY) await Promise.all(jobs.slice(i, i + ZIP_CONCURRENCY).map(work));
+  fs.writeFileSync(PACKAGE_CACHE_PATH, JSON.stringify(Object.fromEntries(Object.entries(next).sort()), null, 1) + '\n', 'utf8');
+  console.log(`${jobs.length} zip assets, ${looked} looked into, ${jobs.filter((j) => j.found).length} packages`);
+  return jobs.filter((j) => j.found);
+}
+
 async function main() {
   const db = JSON.parse(fs.readFileSync(DB_PATH, 'utf8'));
   const previous = {};
@@ -140,11 +187,12 @@ async function main() {
   } catch { /* first run */ }
 
   const mirror = await loadMirror();
-  const icons = {};
+  const payloadIcons = {};
   const avatarKeys = new Map(); // avatar url -> Promise<icon key|null>
   // Payload Manager NG shows its app icon, not the owner's avatar.
   const selfIcon = `data:image/png;base64,${fs.readFileSync(path.join(__dirname, '../assets/payload-manager-ng.png')).toString('base64')}`;
-  const iconKeyFor = (repo, mirrorEntry) => {
+  const packageIcons = {}; // the packages' icons, in a file of their own: the payloads' file stays as small as it was
+  const iconKeyFor = (repo, mirrorEntry, icons = payloadIcons) => {
     if (repoKey(repo.htmlUrl) === SELF_REPO) {
       icons[sha256(selfIcon)] = selfIcon;
       return Promise.resolve(sha256(selfIcon));
@@ -153,15 +201,16 @@ async function main() {
       icons[mirrorEntry.icon_key] = mirror.icons[mirrorEntry.icon_key];
       return Promise.resolve(mirrorEntry.icon_key);
     }
-    if (!avatarKeys.has(repo.ownerAvatar)) {
-      avatarKeys.set(repo.ownerAvatar, avatarDataUri(repo.ownerAvatar).then((uri) => {
+    const cacheKey = (icons === payloadIcons ? 'p:' : 'k:') + repo.ownerAvatar;
+    if (!avatarKeys.has(cacheKey)) {
+      avatarKeys.set(cacheKey, avatarDataUri(repo.ownerAvatar).then((uri) => {
         if (!uri) return null;
         const key = sha256(uri);
         icons[key] = uri;
         return key;
       }));
     }
-    return avatarKeys.get(repo.ownerAvatar);
+    return avatarKeys.get(cacheKey);
   };
 
   const seen = new Set();
@@ -224,14 +273,48 @@ async function main() {
     }
   }
 
-  for (const p of payloads) {
+  // Zip packages, with the same category, icon and port rules as the payloads.
+  const packages = [];
+  const found = await zipPackages(db.repos || []);
+  for (const { repo, rel, asset, found: what } of found) {
+    const many = found.filter((j) => j.repo.fullName === repo.fullName).length > 1;
+    let id = many ? `${slug(repo.name)}-${slug(asset.name.replace(/\.zip$/i, ''))}` : slug(repo.name);
+    if (packages.some((p) => p.id === id)) id = `${slug(repo.owner)}-${id}`;
+    const mirrorEntry = mirror.byRepo.get(repoKey(repo.htmlUrl));
+    packages.push({
+      id,
+      name: many ? `${repo.name} (${asset.name})` : repo.name,
+      kind: what.kind, // "app": copy the title ID folder to /data/homebrew; "payloads": .elf files inside
+      ...(what.title_id ? { title_id: what.title_id } : {}),
+      filename: asset.name,
+      url: asset.downloadUrl,
+      size: asset.size,
+      installed_size: what.installed_size,
+      ...(what.elfs.length ? { elfs: what.elfs } : {}),
+      source: `${repo.htmlUrl}/releases`,
+      description: repo.description || '',
+      last_update: (rel.publishedAt || asset.updatedAt || '').slice(0, 10),
+      version: rel.tagName,
+      category: categoryFor(repo, mirrorEntry),
+      checksum: (asset.digest || '').replace(/^sha256:/, '') || null, // not hashed here: packages are large
+      author: repo.owner,
+      ...(ports[repoKey(repo.htmlUrl)] ? { port: ports[repoKey(repo.htmlUrl)].port } : {}),
+      ...(Number.isInteger(repo.stars) ? { stars: repo.stars } : {}),
+      icon_key: iconKeyFor(repo, mirrorEntry, packageIcons)
+    });
+  }
+
+  for (const p of payloads.concat(packages)) {
     p.icon_key = await p.icon_key;
     if (!p.icon_key) delete p.icon_key;
   }
+  packages.sort((a, b) => b.last_update.localeCompare(a.last_update) || a.id.localeCompare(b.id));
   payloads.sort((a, b) => b.last_update.localeCompare(a.last_update) || a.id.localeCompare(b.id));
 
-  writeJson(ICONS_FILE, { icons });
+  writeJson(ICONS_FILE, { icons: payloadIcons });
+  writeJson(PACKAGE_ICONS_FILE, { icons: packageIcons });
   writeJson('payload_all.json', { name: 'PS5 Payloads', icons_url: ICONS_FILE, payloads });
+  writeJson(PACKAGES_FILE, { name: 'PS5 Packages', icons_url: PACKAGE_ICONS_FILE, packages });
 
   const categories = [...new Set(payloads.map((p) => p.category))].sort();
   for (const old of fs.readdirSync(JSON_DIR)) {
@@ -243,7 +326,7 @@ async function main() {
     console.log(`  payload_${slug(cat)}.json: ${list.length}`);
   }
 
-  console.log(`${payloads.length} payloads, ${Object.keys(icons).length} icons, ${categories.length} categories`);
+  console.log(`${payloads.length} payloads, ${packages.length} packages, ${Object.keys(payloadIcons).length} icons, ${categories.length} categories`);
 }
 
 main().catch((e) => {
