@@ -49,7 +49,7 @@
       "checksum": "ae0a35f9dfc7097ea5d7f2de3bb70b06376895fd77de9aae9570508c556476bb",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 164,
+      "stars": 167,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -205,7 +205,7 @@
       "checksum": "cc3ed39ee208ab76d0da2b3e99596a7037474f6d7238f98452c23130bdc7f379",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 245,
+      "stars": 246,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -275,7 +275,7 @@
       "category": "Utilities & Tools",
       "checksum": "c16ddbdf5e84698281a5a18b48be4b1d3d9e153e704bcb6b8eaabe2c27fe95eb",
       "author": "ZiZc3",
-      "stars": 228,
+      "stars": 229,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -291,7 +291,7 @@
       "category": "Utilities & Tools",
       "checksum": "f67778c0130c56eaf6aed73f65c45282f719a4e8dfb890e4361b5c3b313299ab",
       "author": "ZiZc3",
-      "stars": 228,
+      "stars": 229,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -477,7 +477,7 @@
       "checksum": "127261aef8888d71b008dc0cebf3a1d8179fae77dae9368ac2388218eac7171f",
       "author": "MiladRTX",
       "port": 7231,
-      "stars": 20,
+      "stars": 19,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -829,7 +829,7 @@
       "checksum": "358a3b75c1c74b813a5eae3ceef9000c9913321a0f88261d969dd89f5373a1c1",
       "author": "elmonomalvad0",
       "port": 8095,
-      "stars": 30,
+      "stars": 31,
       "icon_key": "f34ab389575f313b7bc2677059fc713e08390c074747cc142bc79b7ab91eb6a8"
     },
     {
@@ -899,7 +899,7 @@
       "category": "Utilities & Tools",
       "checksum": "99f14fd628d0be27e981cc45781ef067c6ae8e640706e4c2cc273edf87de01fb",
       "author": "felipemelchior",
-      "stars": 6,
+      "stars": 7,
       "icon_key": "b31cc25b2ec0e253dfef6b834716c75e8970aa2dd46bee3082677ef86ff2e2c0"
     },
     {
