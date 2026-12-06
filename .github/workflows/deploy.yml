@@ -24,7 +24,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: 1. Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 0 # full history: needed to merge upstream
 
