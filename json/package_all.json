@@ -3,24 +3,49 @@
   "icons_url": "package_icons.json",
   "packages": [
     {
+      "id": "chiral-ftp",
+      "name": "Chiral-FTP",
+      "kind": "app",
+      "title_id": "PPSA96024",
+      "filename": "chiral-ftp-ps5-1.3.zip",
+      "url": "https://github.com/Herbrax/Chiral-FTP/releases/download/v1.3/chiral-ftp-ps5-1.3.zip",
+      "size": 5349500,
+      "installed_size": 29182686,
+      "elfs": [
+        "PPSA96024/lapy.elf",
+        "PPSA96024/self-updater.elf"
+      ],
+      "source": "https://github.com/Herbrax/Chiral-FTP/releases",
+      "description": "File manager & FTP Toolbox for Android, Windows, MacOS, Linux and Jailbroken PS5s & Nintendo Switch & Switch 2.",
+      "last_update": "2026-12-07",
+      "version": "v1.3",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "sha256": "6771c08b0c7698235860b17377ef8aa0ba3bdc65801ab4207989fcaa05e37f51",
+      "author": "Herbrax",
+      "port": 2121,
+      "stars": 13,
+      "icon_key": "a9410382e25577673d168480f82e4586f8c0cc72f2bb84e14290694ee255e663"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.12.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/PS5Upload-Play-FAKE99261-13.1.12.zip",
-      "size": 19727993,
-      "installed_size": 51520488,
+      "filename": "PS5Upload-Play-FAKE99261-13.1.13.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.13/PS5Upload-Play-FAKE99261-13.1.13.zip",
+      "size": 19795128,
+      "installed_size": 51698767,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-07",
-      "version": "v13.1.12",
+      "version": "v13.1.13",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "96f12b430d927930d2d6b8d729e709ece53cd14cacd93da8b5dde3ad78653f84",
+      "sha256": "15b33cc583590ceeccfd617632743d69ec8136b09740751550d58959ee3bd442",
       "author": "phantomptr",
       "port": 9120,
-      "stars": 1703,
+      "stars": 1706,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -120,7 +145,7 @@
       "group": "Emulators",
       "sha256": "3ecc2fcee26c1228b2fa779d885b8966f68b6952e171471d235d86157663e760",
       "author": "bornaradusin",
-      "stars": 186,
+      "stars": 187,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
@@ -145,7 +170,7 @@
       "group": "Emulators",
       "sha256": "c540010826d020f73d2a7815a2cf1428b565a6cee570e0480790f0b2c5889f75",
       "author": "leolobato",
-      "stars": 1140,
+      "stars": 1141,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -356,7 +381,7 @@
       "sha256": "6abbaddec245b15a79c04b8322d9f826ab46134daa54db0b6ae703788f0e3dc2",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 171,
+      "stars": 173,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -558,7 +583,7 @@
       "group": "Free shops",
       "sha256": "46094ac0813394f2328dbf0065e4638b915308a8da34b67365262d18bc78b533",
       "author": "D3ATHLY",
-      "stars": 930,
+      "stars": 931,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -587,7 +612,7 @@
       "group": "Game dumps",
       "sha256": "5aeb0794b714aaa91918d268b215e9611e9adbbe53e8c1cb2fd350d387a9d9d0",
       "author": "abasow",
-      "stars": 24,
+      "stars": 25,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -1014,7 +1039,7 @@
       "group": "Utilities",
       "sha256": "3d5a85f2cc86a891de46d1b6e9a70a8b8b3806ee3b176fe46791d791c038c2f9",
       "author": "kvaps",
-      "stars": 54,
+      "stars": 55,
       "icon_key": "384df0247d248379fd72e7bf085abcd1f528abe33935787e03ab05299dbb78d6"
     },
     {
@@ -1059,7 +1084,7 @@
       "sha256": "733f075ba5a861b16c5ac1839bc78c106675fa3e01fc744559ce3538962d813c",
       "author": "saawant12",
       "port": 34177,
-      "stars": 1515,
+      "stars": 1516,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1815,31 +1840,6 @@
       "icon_key": "bcc920583b12d3823501f108a919ca6c1bc6acefedfa08444a2550f359cf30c1"
     },
     {
-      "id": "chiral-ftp",
-      "name": "Chiral-FTP",
-      "kind": "app",
-      "title_id": "PPSA96024",
-      "filename": "chiral-ftp-ps5-1.2.zip",
-      "url": "https://github.com/Herbrax/Chiral-FTP/releases/download/v1.2/chiral-ftp-ps5-1.2.zip",
-      "size": 5332956,
-      "installed_size": 29152750,
-      "elfs": [
-        "PPSA96024/lapy.elf",
-        "PPSA96024/self-updater.elf"
-      ],
-      "source": "https://github.com/Herbrax/Chiral-FTP/releases",
-      "description": "Ultimate File Manager & FTP Toolbox",
-      "last_update": "2026-11-03",
-      "version": "v1.2",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "sha256": "725603652736190688cbd37fa99759d023507d4442a93b1744821f210c6f69f2",
-      "author": "Herbrax",
-      "port": 2121,
-      "stars": 13,
-      "icon_key": "a9410382e25577673d168480f82e4586f8c0cc72f2bb84e14290694ee255e663"
-    },
-    {
       "id": "console-shelf-ps5",
       "name": "console-shelf-ps5",
       "kind": "app",
@@ -2096,7 +2096,7 @@
       "sha256": "5421748f70080d212dfe99cfedb6bee3bc465eaea7883588497574490df5b42b",
       "author": "cobanov",
       "port": 8081,
-      "stars": 903,
+      "stars": 905,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -3406,7 +3406,7 @@
       "group": "Emulators",
       "sha256": "4c6d2fab14c696304527bdf3123647fd543b5b91edbec80607833ee9bf25eaaa",
       "author": "TheRealRetro",
-      "stars": 38,
+      "stars": 39,
       "icon_key": "6905cda65f4e545a42f07770f6a8058aaa7c4ade91aaa6c09ce8df74e2f4ddf2"
     },
     {
@@ -4619,7 +4619,7 @@
       "group": "Fan & cooling",
       "sha256": "6006a16f6862829d2c0a6dcf686e593c717fe3792d838ad79d298aa58d4b3c75",
       "author": "drakmor",
-      "stars": 93,
+      "stars": 94,
       "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },
     {

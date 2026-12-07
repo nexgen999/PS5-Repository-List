@@ -315,10 +315,10 @@
   "installed_size": 50652308,
   "elfs": []
  },
- "https://github.com/Herbrax/Chiral-FTP/releases/download/v1.2/chiral-ftp-ps5-1.2.zip": {
+ "https://github.com/Herbrax/Chiral-FTP/releases/download/v1.3/chiral-ftp-ps5-1.3.zip": {
   "kind": "app",
   "title_id": "PPSA96024",
-  "installed_size": 29152750,
+  "installed_size": 29182686,
   "elfs": [
    "PPSA96024/lapy.elf",
    "PPSA96024/self-updater.elf"
@@ -1860,14 +1860,14 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/PS5Upload-13.1.12-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/PS5Upload-13.1.12-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/PS5Upload-13.1.12-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/PS5Upload-13.1.12-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/PS5Upload-Play-FAKE99261-13.1.12.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.13/PS5Upload-13.1.13-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.13/PS5Upload-13.1.13-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.13/PS5Upload-13.1.13-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.13/PS5Upload-13.1.13-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.13/PS5Upload-Play-FAKE99261-13.1.13.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
-  "installed_size": 51520488,
+  "installed_size": 51698767,
   "elfs": []
  },
  "https://github.com/premohq/PlayTendoh/releases/download/es-de-1/ES-DE-PS5.zip": null,
