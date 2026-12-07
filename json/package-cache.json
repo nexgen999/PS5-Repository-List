@@ -1860,14 +1860,14 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/PS5Upload-13.1.11-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/PS5Upload-13.1.11-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/PS5Upload-13.1.11-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/PS5Upload-13.1.11-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/PS5Upload-Play-FAKE99261-13.1.11.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/PS5Upload-13.1.12-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/PS5Upload-13.1.12-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/PS5Upload-13.1.12-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/PS5Upload-13.1.12-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/PS5Upload-Play-FAKE99261-13.1.12.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
-  "installed_size": 50915490,
+  "installed_size": 51520488,
   "elfs": []
  },
  "https://github.com/premohq/PlayTendoh/releases/download/es-de-1/ES-DE-PS5.zip": null,
