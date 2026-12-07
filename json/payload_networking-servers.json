@@ -5,18 +5,18 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.10.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/ps5upload-13.1.10.elf",
+      "filename": "ps5upload-13.1.11.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/ps5upload-13.1.11.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/ps5upload-13.1.10.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/ps5upload-13.1.11.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-06",
-      "version": "v13.1.10",
+      "last_update": "2026-12-07",
+      "version": "v13.1.11",
       "category": "Networking & Servers",
-      "checksum": "6bf0789e619a249e8fdc6af278491859c63810b75bdb391ea5fa8cb622e975ed",
+      "checksum": "b307046fce2688a8d81cf86d76e3034e421360aa706b305350103f517a5383ec",
       "author": "phantomptr",
       "port": 9120,
-      "stars": 1690,
+      "stars": 1691,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
@@ -52,7 +52,7 @@
       "checksum": "b139b8701847643caef7a21a486b083804cab5da5423019b3397e5987a12d630",
       "author": "s0liton",
       "port": 8780,
-      "stars": 135,
+      "stars": 136,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -69,7 +69,7 @@
       "checksum": "093a4db5ce63739359c6b536116c1f691411ff041453b84d81a832a86b87f53d",
       "author": "s0liton",
       "port": 8780,
-      "stars": 135,
+      "stars": 136,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -188,7 +188,7 @@
       "category": "Networking & Servers",
       "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
       "author": "saawant12",
-      "stars": 63,
+      "stars": 64,
       "icon_key": "a034c5341fb8048dbf310ddf93e3bd0d43223c73594898807e30d44f043682f3"
     },
     {
@@ -458,7 +458,7 @@
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
       "author": "drakmor",
       "port": 53,
-      "stars": 692,
+      "stars": 695,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -477,7 +477,7 @@
       "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180",
       "author": "drakmor",
       "port": 53,
-      "stars": 692,
+      "stars": 695,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"

@@ -22,14 +22,14 @@
       "id": "ps-export-bridge",
       "name": "ps-export-bridge",
       "filename": "ps5-export-bridge.elf",
-      "url": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.48.0/ps5-export-bridge.elf",
+      "url": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.48.2/ps5-export-bridge.elf",
       "source": "https://github.com/corgan2222/ps-export-bridge/releases",
-      "source_direct": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.48.0/ps5-export-bridge.elf",
+      "source_direct": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.48.2/ps5-export-bridge.elf",
       "description": "PS5 payload that exports live values, games, trophies and captures to Home Assistant (MQTT or integration) and Prometheus",
       "last_update": "2026-12-07",
-      "version": "v0.48.0",
+      "version": "v0.48.2",
       "category": "Utilities & Tools",
-      "checksum": "6116f01156fd717958cd02ca686a61d15574379368daac0de136a5714ae2ae58",
+      "checksum": "3085a4ba3c37e72fb89780944b6bc2a4318eb7b9eed4e629dbe5953b4a4b6fe5",
       "author": "corgan2222",
       "port": 9161,
       "stars": 1,
@@ -49,7 +49,7 @@
       "checksum": "25ae2e73a2ec0627c4d45f61a5f7c420fe688cbb4a7de2cf4167764d95d0f3d8",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 247,
+      "stars": 248,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -83,7 +83,7 @@
       "checksum": "ae0a35f9dfc7097ea5d7f2de3bb70b06376895fd77de9aae9570508c556476bb",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 171,
+      "stars": 170,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -220,7 +220,7 @@
       "category": "Utilities & Tools",
       "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
       "author": "zerodayofficial",
-      "stars": 153,
+      "stars": 154,
       "fw_min": 600,
       "fw_max": 1360,
       "icon_key": "dfde01f3d9e5bcdd4588db68fe304252a73693b8839e95fb856580288e24ee46"
@@ -1048,7 +1048,7 @@
       "category": "Utilities & Tools",
       "checksum": "9ee1958ec24e4a927992fea9ee202f5a173756091bd3abc02ebf4d2d686211a4",
       "author": "FGGstore",
-      "stars": 18,
+      "stars": 17,
       "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
     },
     {
