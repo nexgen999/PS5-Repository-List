@@ -13,6 +13,8 @@
  */
 
 const TITLE_ID = /^[A-Z]{4}\d{5}$/;
+// Raised when classify() decides differently: cached "payloads" results of an older version are read again.
+const CLASSIFY_VERSION = 2;
 const SIG_END = 0x06054b50; // end of central directory
 const SIG_ENTRY = 0x02014b50; // central directory entry
 const TAIL = 66000; // the end record is at most 22 bytes + a 65535-byte comment from the end
@@ -26,7 +28,11 @@ function classify(entries) {
   const tops = [...new Set(files.map((e) => e.name.split('/')[0]))];
   const apps = tops.filter((top) => TITLE_ID.test(top) && names.has(`${top}/eboot.bin`) && names.has(`${top}/sce_sys/param.json`));
   if (apps.length === 1) return { kind: 'app', title_id: apps[0], installed_size, elfs };
-  if (apps.length === 0 && elfs.length && !files.some((e) => /(^|\/)eboot\.bin$/i.test(e.name))) return { kind: 'payloads', installed_size, elfs };
+  // A PC program that ships payloads to send (a macOS .app, a Windows or Linux build) is not a PS5 package.
+  const pc = files.some((e) => /\.app\/Contents\/|\.(exe|dll|dylib|so|appimage)$/i.test(e.name));
+  if (apps.length === 0 && elfs.length && !pc && !files.some((e) => /(^|\/)eboot\.bin$/i.test(e.name))) {
+    return { kind: 'payloads', installed_size, elfs, v: CLASSIFY_VERSION };
+  }
   return null;
 }
 
@@ -80,4 +86,4 @@ async function listZip(url, size) {
   return parseDirectory(dir, where.count);
 }
 
-module.exports = { classify, parseDirectory, findDirectory, listZip };
+module.exports = { classify, parseDirectory, findDirectory, listZip, CLASSIFY_VERSION };

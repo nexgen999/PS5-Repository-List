@@ -27,7 +27,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { classify, listZip } = require('./zip-packages');
+const { classify, listZip, CLASSIFY_VERSION } = require('./zip-packages');
 const crypto = require('crypto');
 
 const JSON_DIR = path.join(__dirname, '../json');
@@ -174,8 +174,10 @@ async function zipPackages(repos) {
   let looked = 0;
   const work = async (job) => {
     const url = job.asset.downloadUrl;
-    if (url in cache) {
-      next[url] = cache[url];
+    const known = cache[url];
+    // An app or "nothing" keeps its answer; "payloads" from an older classify() is read again.
+    if (url in cache && (!known || known.kind === 'app' || known.v === CLASSIFY_VERSION)) {
+      next[url] = known;
     } else {
       try {
         const entries = await listZip(url, job.asset.size);
@@ -297,6 +299,8 @@ async function main() {
   const packages = [];
   const found = await zipPackages(db.repos || []);
   for (const { repo, rel, asset, found: what } of found) {
+    // A build of a PC program by its name; its payloads are for sending, not for the PS5 catalog.
+    if (what.kind === 'payloads' && /(windows|macos|[-_.]mac[-_.]|linux)/i.test(asset.name)) continue;
     const many = found.filter((j) => j.repo.fullName === repo.fullName).length > 1;
     let id = many ? `${slug(repo.name)}-${slug(asset.name.replace(/\.zip$/i, ''))}` : slug(repo.name);
     if (packages.some((p) => p.id === id)) id = `${slug(repo.owner)}-${id}`;
