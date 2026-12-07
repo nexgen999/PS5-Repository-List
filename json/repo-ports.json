@@ -91,6 +91,13 @@
     "confidence": "high",
     "evidence": "Point a client at http://<console>:8081"
   },
+  "corgan2222/ps-export-bridge": {
+    "port": 9161,
+    "protocol": "http",
+    "purpose": "web page with live values and settings",
+    "confidence": "high",
+    "evidence": "`http://<console-ip>:9161` (README)"
+  },
   "coru182/ps5-control-hub": {
     "port": 8099,
     "protocol": "http",
