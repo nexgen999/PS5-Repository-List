@@ -3,6 +3,23 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "ps-export-bridge",
+      "name": "ps-export-bridge",
+      "filename": "ps5-export-bridge.elf",
+      "url": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.48.0/ps5-export-bridge.elf",
+      "source": "https://github.com/corgan2222/ps-export-bridge/releases",
+      "source_direct": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.48.0/ps5-export-bridge.elf",
+      "description": "PS5 payload that exports live values, games, trophies and captures to Home Assistant (MQTT or integration) and Prometheus",
+      "last_update": "2026-12-07",
+      "version": "v0.48.0",
+      "category": "Utilities & Tools",
+      "checksum": "6116f01156fd717958cd02ca686a61d15574379368daac0de136a5714ae2ae58",
+      "author": "corgan2222",
+      "port": 9161,
+      "stars": 1,
+      "icon_key": "8091abbd1d312a7cc1ec3d4e7244b58eedd6a5454f061e0fac6c181cf5353f95"
+    },
+    {
       "id": "hearbridge-ps5",
       "name": "HearBridge-PS5",
       "filename": "HearBridge-1.4.4.elf",
@@ -203,7 +220,7 @@
       "category": "Utilities & Tools",
       "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
       "author": "zerodayofficial",
-      "stars": 151,
+      "stars": 153,
       "fw_min": 600,
       "fw_max": 1360,
       "icon_key": "dfde01f3d9e5bcdd4588db68fe304252a73693b8839e95fb856580288e24ee46"
@@ -275,7 +292,7 @@
       "category": "Utilities & Tools",
       "checksum": "c16ddbdf5e84698281a5a18b48be4b1d3d9e153e704bcb6b8eaabe2c27fe95eb",
       "author": "ZiZc3",
-      "stars": 229,
+      "stars": 230,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -291,7 +308,7 @@
       "category": "Utilities & Tools",
       "checksum": "f67778c0130c56eaf6aed73f65c45282f719a4e8dfb890e4361b5c3b313299ab",
       "author": "ZiZc3",
-      "stars": 229,
+      "stars": 230,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -579,7 +596,7 @@
       "category": "Utilities & Tools",
       "checksum": "4a5f08d13cd7250e5af041bd1e35839ecaf95495d54ff10088ccab59352a06e3",
       "author": "BallerIsLeet",
-      "stars": 21,
+      "stars": 22,
       "icon_key": "7e98bf991e1a3a421bb30a9cee9049cea1964effb7a2003dfb1ee7a880ac57cc"
     },
     {
@@ -762,7 +779,7 @@
       "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
       "author": "eladharels",
       "port": 8060,
-      "stars": 156,
+      "stars": 157,
       "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
     },
     {

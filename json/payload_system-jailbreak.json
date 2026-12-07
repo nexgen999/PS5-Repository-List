@@ -3,6 +3,24 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "onionhen",
+      "name": "onionHEN",
+      "filename": "OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-07/OnionHEN.elf",
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-07/OnionHEN.elf",
+      "description": "Yet another HEN enabler for jailbroken PS5",
+      "last_update": "2026-12-06",
+      "version": "nightly-2026-12-07",
+      "category": "System & Jailbreak",
+      "checksum": "b0899f5979ee4dc3c59d84cd04c2bf5d71b7ef2f341963ad3451a41b850630d4",
+      "author": "aydencharles",
+      "port": 12800,
+      "stars": 699,
+      "fw_max": 1360,
+      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+    },
+    {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
       "filename": "PS5_Cooling_System_Center_v2.6.0.elf",
@@ -34,7 +52,7 @@
       "category": "System & Jailbreak",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 971,
+      "stars": 972,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -50,26 +68,8 @@
       "category": "System & Jailbreak",
       "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
       "author": "EchoStretch",
-      "stars": 1212,
+      "stars": 1214,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
-    },
-    {
-      "id": "onionhen",
-      "name": "onionHEN",
-      "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf",
-      "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf",
-      "description": "Yet another HEN enabler for jailbroken PS5",
-      "last_update": "2026-12-04",
-      "version": "nightly-2026-12-05",
-      "category": "System & Jailbreak",
-      "checksum": "ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b",
-      "author": "aydencharles",
-      "port": 12800,
-      "stars": 699,
-      "fw_max": 1360,
-      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
       "id": "autokstuff",
@@ -205,7 +205,7 @@
       "checksum": "7f6720795036c51025ddaef5692f62cda3988c67c7c338e3b617b9c98d36cff3",
       "author": "MiladRTX",
       "port": 2878,
-      "stars": 57,
+      "stars": 58,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
