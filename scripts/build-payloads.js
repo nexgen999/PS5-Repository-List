@@ -196,6 +196,36 @@ async function zipPackages(repos) {
   return jobs.filter((j) => j.found);
 }
 
+/* A package does not offer again what the payload catalog or another package already offers:
+ *  - several ZIPs of one app (full build, update, test build): the largest is the full app;
+ *  - ZIPs with payloads from a repository that releases its payloads directly, or that ships an app (then the
+ *    ELFs are the app's helpers), and ZIPs of debug symbols, sources or data;
+ *  - ELFs inside a ZIP that another repository releases itself (a bundled ftpsrv or klogsrv). */
+function withoutDoubles(packages, payloads) {
+  const repoOf = (p) => repoKey(p.source);
+  const base = (file) => file.split('/').pop().toLowerCase();
+  const payloadRepos = new Set(payloads.map(repoOf));
+  const appRepos = new Set(packages.filter((p) => p.kind === 'app').map(repoOf));
+  const elfOwners = new Map();
+  for (const p of payloads) elfOwners.set(base(p.filename), (elfOwners.get(base(p.filename)) || new Set()).add(repoOf(p)));
+  const biggest = new Map();
+  for (const p of packages) {
+    const key = `${repoOf(p)} ${p.title_id}`;
+    if (p.kind === 'app' && (!biggest.has(key) || p.installed_size > biggest.get(key).installed_size)) biggest.set(key, p);
+  }
+  const kept = [];
+  for (const p of packages) {
+    if (p.kind === 'app') {
+      if (biggest.get(`${repoOf(p)} ${p.title_id}`) === p) kept.push(p);
+      continue;
+    }
+    if (payloadRepos.has(repoOf(p)) || appRepos.has(repoOf(p)) || /(symbols|source|debug|data)\.zip$/i.test(p.filename)) continue;
+    const elfs = p.elfs.filter((e) => ![...(elfOwners.get(base(e)) || [])].some((r) => r !== repoOf(p)));
+    if (elfs.length) kept.push({ ...p, elfs });
+  }
+  return kept;
+}
+
 async function main() {
   const db = JSON.parse(fs.readFileSync(DB_PATH, 'utf8'));
   const previous = {};
@@ -333,6 +363,7 @@ async function main() {
     p.icon_key = await p.icon_key;
     if (!p.icon_key) delete p.icon_key;
   }
+  packages.splice(0, packages.length, ...withoutDoubles(packages, payloads));
   packages.sort((a, b) => b.last_update.localeCompare(a.last_update) || a.id.localeCompare(b.id));
   payloads.sort((a, b) => b.last_update.localeCompare(a.last_update) || a.id.localeCompare(b.id));
 
