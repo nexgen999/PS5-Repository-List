@@ -223,7 +223,10 @@ function withoutDoubles(packages, payloads) {
     const elfs = p.elfs.filter((e) => ![...(elfOwners.get(base(e)) || [])].some((r) => r !== repoOf(p)));
     if (elfs.length) kept.push({ ...p, elfs });
   }
-  return kept;
+  // The ZIP's name only tells apart packages of one repository; a single one left keeps the plain name.
+  const perRepo = new Map();
+  for (const p of kept) perRepo.set(repoOf(p), (perRepo.get(repoOf(p)) || 0) + 1);
+  return kept.map((p) => (perRepo.get(repoOf(p)) === 1 ? { ...p, name: p.name.replace(/ \([^()]*\.zip\)$/i, '') } : p));
 }
 
 async function main() {
