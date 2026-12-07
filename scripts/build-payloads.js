@@ -11,8 +11,8 @@
  *  - payload_<category>.json     one file per mirror category (e.g. payload_networking-servers.json)
  *  - payload_icons.json          icon catalog referenced via icons_url / icon_key
  *
- * Icons: original icon from itsPLK/ps5-payloads-mirror when the repo is listed there,
- * otherwise the GitHub avatar of the repo owner (as data URI).
+ * Icons: the repo's own icon from assets/ when OWN_ICONS names one, else the original icon from
+ * itsPLK/ps5-payloads-mirror when the repo is listed there, otherwise the GitHub avatar of the repo owner (as data URI).
  * Category: mirror category when listed there, otherwise mapped from repos-config category.
  * Checksum: GitHub asset digest (sha256); else downloaded + hashed, cached via previous payload_all.json.
  * Port: main port the payload listens on, from json/repo-ports.json (curated from the READMEs).
@@ -72,6 +72,11 @@ const GAME_CATEGORIES = { 'cat-PPSA38500': 'PPSA38500' };
 const categoryFor = (repo, mirrorEntry) => GAME_CATEGORIES[repo.categoryId] ||
   (mirrorEntry ? mirrorEntry.category : (CATEGORY_MAP[repo.categoryId] || DEFAULT_CATEGORY));
 const SELF_REPO = 'corgan2222/ps5-payload-manager';
+// Repositories that show their own icon (a PNG in assets/, at most 96x96) instead of the owner's avatar.
+const OWN_ICONS = {
+  'corgan2222/ps5-payload-manager': 'payload-manager-ng.png',
+  'corgan2222/ps-export-bridge': 'ps-export-bridge.png'
+};
 const repoKey = (url) => String(url || '').toLowerCase().split('/').slice(3, 5).join('/');
 const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
 
@@ -130,12 +135,16 @@ async function main() {
   const mirror = await loadMirror();
   const icons = {};
   const avatarKeys = new Map(); // avatar url -> Promise<icon key|null>
-  // Payload Manager NG shows its app icon, not the owner's avatar.
-  const selfIcon = `data:image/png;base64,${fs.readFileSync(path.join(__dirname, '../assets/payload-manager-ng.png')).toString('base64')}`;
+  const ownIcons = {};
+  for (const [key, file] of Object.entries(OWN_ICONS)) {
+    ownIcons[key] = `data:image/png;base64,${fs.readFileSync(path.join(__dirname, '../assets', file)).toString('base64')}`;
+    if (ownIcons[key].length > MAX_ICON_CHARS) throw new Error(`assets/${file} is too large for an icon`);
+  }
   const iconKeyFor = (repo, mirrorEntry) => {
-    if (repoKey(repo.htmlUrl) === SELF_REPO) {
-      icons[sha256(selfIcon)] = selfIcon;
-      return Promise.resolve(sha256(selfIcon));
+    const own = ownIcons[repoKey(repo.htmlUrl)];
+    if (own) {
+      icons[sha256(own)] = own;
+      return Promise.resolve(sha256(own));
     }
     if (mirrorEntry && mirror.icons[mirrorEntry.icon_key]) {
       icons[mirrorEntry.icon_key] = mirror.icons[mirrorEntry.icon_key];
