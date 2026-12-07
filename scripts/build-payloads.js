@@ -9,11 +9,16 @@
  * Output (json/):
  *  - payload_all.json            all payloads
  *  - payload_<category>.json     one file per mirror category (e.g. payload_networking-servers.json)
+ *  - package_all.json            zip assets that hold a homebrew app (a title ID folder with eboot.bin and
+ *                                sce_sys/param.json, for /data/homebrew) or .elf payloads; a catalog of its
+ *                                own, so a Payload Manager that only knows .elf payloads is never handed a zip
+ *  - package-cache.json          what each zip asset was found to be, so a zip is looked into only once
  *  - payload_icons.json          icon catalog referenced via icons_url / icon_key
  *
  * Icons: the repo's own icon from assets/ when OWN_ICONS names one, else the original icon from
  * itsPLK/ps5-payloads-mirror when the repo is listed there, otherwise the GitHub avatar of the repo owner (as data URI).
  * Category: mirror category when listed there, otherwise mapped from repos-config category.
+ * Group: readable name of the repository's list category in repos-config.json (e.g. "Fan & cooling"), on payloads and packages.
  * Checksum: GitHub asset digest (sha256); else downloaded + hashed, cached via previous payload_all.json.
  * Port: main port the payload listens on, from json/repo-ports.json (curated from the READMEs).
  * Stars: GitHub stars of the repository (from repos-database.json), for sorting.
@@ -22,6 +27,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { classify, listZip, CLASSIFY_VERSION } = require('./zip-packages');
 const crypto = require('crypto');
 
 const JSON_DIR = path.join(__dirname, '../json');
@@ -30,6 +36,10 @@ const ALL_PATH = path.join(JSON_DIR, 'payload_all.json');
 const ICONS_FILE = 'payload_icons.json';
 const PORTS_PATH = path.join(JSON_DIR, 'repo-ports.json'); // { "owner/repo": { port, protocol, ... } }
 const FIRMWARE_PATH = path.join(JSON_DIR, 'payload-firmware.json'); // { "<id>": { fw_min: "4.03", fw_max: "10.40", evidence, url } }
+const PACKAGES_FILE = 'package_all.json';
+const PACKAGE_ICONS_FILE = 'package_icons.json';
+const PACKAGE_CACHE_PATH = path.join(JSON_DIR, 'package-cache.json'); // { "<asset url>": { kind, ... } | null }
+const ZIP_CONCURRENCY = 8;
 const MIRROR = 'https://itsplk.github.io/ps5-payloads-mirror';
 const MAX_ICON_CHARS = 12288; // Payload Manager limit per data URI
 
@@ -71,6 +81,19 @@ const slug = (s) => String(s).toLowerCase().replace(/\.elf$/, '').replace(/[^a-z
 const GAME_CATEGORIES = { 'cat-PPSA38500': 'PPSA38500' };
 const categoryFor = (repo, mirrorEntry) => GAME_CATEGORIES[repo.categoryId] ||
   (mirrorEntry ? mirrorEntry.category : (CATEGORY_MAP[repo.categoryId] || DEFAULT_CATEGORY));
+// Readable name of a repos-config list category, for the `group` field of every catalog entry.
+const GROUPS = {
+  'cat-PS5_Cheat': 'Cheats', 'cat-PS5_Overlay': 'Overlays', 'cat-PS5_Remote': 'Remote control',
+  'cat-ps5-webkit-autoloader': 'WebKit autoloaders', 'cat-ps5_audio_utility': 'Audio', 'cat-ps5_dns': 'DNS',
+  'cat-ps5_emulator': 'Emulators', 'cat-ps5_fan': 'Fan & cooling', 'cat-ps5_file_explorer': 'File managers',
+  'cat-ps5_freeshop': 'Free shops', 'cat-ps5_game_dump': 'Game dumps', 'cat-ps5_hen_loader': 'HEN loaders',
+  'cat-ps5_kstuff': 'kstuff', 'cat-ps5_linux': 'Linux', 'cat-ps5_pad_utility': 'Controllers',
+  'cat-ps5_pkg_tool': 'PKG tools', 'cat-ps5_saves': 'Saves', 'cat-ps5_sdk_debug': 'SDK & debugging',
+  'cat-ps5_server': 'Servers', 'cat-ps5_themes-avatars': 'Themes & avatars', 'cat-ps5_utility': 'Utilities',
+  'cat-ps5_video_player': 'Video players', 'cat-ps5_cloud_gaming': 'Cloud gaming', 'cat-pc-ps5-dev': 'PC dev tools',
+  'cat-pc_apps': 'PC apps', 'cat-PS5_NSW2_Tool': 'Switch 2 tools', 'cat-Recomp': 'Recomp ports', 'cat-ps5_ia': 'AI',
+  'cat-PPSA38500': 'GTA VI'
+};
 const SELF_REPO = 'corgan2222/ps5-payload-manager';
 // Repositories that show their own icon (a PNG in assets/, at most 96x96) instead of the owner's avatar.
 const OWN_ICONS = {
@@ -78,6 +101,14 @@ const OWN_ICONS = {
   'corgan2222/ps-export-bridge': 'ps-export-bridge.png'
 };
 const repoKey = (url) => String(url || '').toLowerCase().split('/').slice(3, 5).join('/');
+// repos-config: "owner/repo" (lower case) -> group name; a repository missing there has no group.
+const groupByRepo = new Map();
+try {
+  for (const r of JSON.parse(fs.readFileSync(path.join(JSON_DIR, 'repos-config.json'), 'utf8')).repos) {
+    if (GROUPS[r.categoryId]) groupByRepo.set(repoKey(r.url), GROUPS[r.categoryId]);
+  }
+} catch { /* no config: no groups */ }
+const groupField = (repo) => (groupByRepo.has(repoKey(repo.htmlUrl)) ? { group: groupByRepo.get(repoKey(repo.htmlUrl)) } : {});
 const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
 
 async function get(url) {
@@ -125,6 +156,79 @@ function writeJson(file, data) {
   fs.renameSync(`${full}.tmp`, full);
 }
 
+/** Zip assets of every repository's latest release, classified (zip-packages.js); known ones from the cache. */
+async function zipPackages(repos) {
+  let cache = {};
+  try {
+    cache = JSON.parse(fs.readFileSync(PACKAGE_CACHE_PATH, 'utf8'));
+  } catch { /* first run */ }
+  const jobs = [];
+  const seen = new Set();
+  for (const repo of repos) {
+    const rel = repo.latestRelease;
+    if (!rel || seen.has(repo.fullName)) continue;
+    seen.add(repo.fullName);
+    for (const asset of rel.assets || []) if (/\.zip$/i.test(asset.name)) jobs.push({ repo, rel, asset });
+  }
+  const next = {};
+  let looked = 0;
+  const work = async (job) => {
+    const url = job.asset.downloadUrl;
+    const known = cache[url];
+    // An app or "nothing" keeps its answer; "payloads" from an older classify() is read again.
+    if (url in cache && (!known || known.kind === 'app' || known.v === CLASSIFY_VERSION)) {
+      next[url] = known;
+    } else {
+      try {
+        const entries = await listZip(url, job.asset.size);
+        next[url] = entries ? classify(entries) : null;
+        looked++;
+      } catch (e) {
+        console.warn(`zip not read (tried again next run): ${e.message}`);
+        return;
+      }
+    }
+    job.found = next[url];
+  };
+  for (let i = 0; i < jobs.length; i += ZIP_CONCURRENCY) await Promise.all(jobs.slice(i, i + ZIP_CONCURRENCY).map(work));
+  fs.writeFileSync(PACKAGE_CACHE_PATH, JSON.stringify(Object.fromEntries(Object.entries(next).sort()), null, 1) + '\n', 'utf8');
+  console.log(`${jobs.length} zip assets, ${looked} looked into, ${jobs.filter((j) => j.found).length} packages`);
+  return jobs.filter((j) => j.found);
+}
+
+/* A package does not offer again what the payload catalog or another package already offers:
+ *  - several ZIPs of one app (full build, update, test build): the largest is the full app;
+ *  - ZIPs with payloads from a repository that releases its payloads directly, or that ships an app (then the
+ *    ELFs are the app's helpers), and ZIPs of debug symbols, sources or data;
+ *  - ELFs inside a ZIP that another repository releases itself (a bundled ftpsrv or klogsrv). */
+function withoutDoubles(packages, payloads) {
+  const repoOf = (p) => repoKey(p.source);
+  const base = (file) => file.split('/').pop().toLowerCase();
+  const payloadRepos = new Set(payloads.map(repoOf));
+  const appRepos = new Set(packages.filter((p) => p.kind === 'app').map(repoOf));
+  const elfOwners = new Map();
+  for (const p of payloads) elfOwners.set(base(p.filename), (elfOwners.get(base(p.filename)) || new Set()).add(repoOf(p)));
+  const biggest = new Map();
+  for (const p of packages) {
+    const key = `${repoOf(p)} ${p.title_id}`;
+    if (p.kind === 'app' && (!biggest.has(key) || p.installed_size > biggest.get(key).installed_size)) biggest.set(key, p);
+  }
+  const kept = [];
+  for (const p of packages) {
+    if (p.kind === 'app') {
+      if (biggest.get(`${repoOf(p)} ${p.title_id}`) === p) kept.push(p);
+      continue;
+    }
+    if (payloadRepos.has(repoOf(p)) || appRepos.has(repoOf(p)) || /(symbols|source|debug|data)\.zip$/i.test(p.filename)) continue;
+    const elfs = p.elfs.filter((e) => ![...(elfOwners.get(base(e)) || [])].some((r) => r !== repoOf(p)));
+    if (elfs.length) kept.push({ ...p, elfs });
+  }
+  // The ZIP's name only tells apart packages of one repository; a single one left keeps the plain name.
+  const perRepo = new Map();
+  for (const p of kept) perRepo.set(repoOf(p), (perRepo.get(repoOf(p)) || 0) + 1);
+  return kept.map((p) => (perRepo.get(repoOf(p)) === 1 ? { ...p, name: p.name.replace(/ \([^()]*\.zip\)$/i, '') } : p));
+}
+
 async function main() {
   const db = JSON.parse(fs.readFileSync(DB_PATH, 'utf8'));
   const previous = {};
@@ -133,14 +237,15 @@ async function main() {
   } catch { /* first run */ }
 
   const mirror = await loadMirror();
-  const icons = {};
+  const payloadIcons = {};
   const avatarKeys = new Map(); // avatar url -> Promise<icon key|null>
+  const packageIcons = {}; // the packages' icons, in a file of their own: the payloads' file stays as small as it was
   const ownIcons = {};
   for (const [key, file] of Object.entries(OWN_ICONS)) {
     ownIcons[key] = `data:image/png;base64,${fs.readFileSync(path.join(__dirname, '../assets', file)).toString('base64')}`;
     if (ownIcons[key].length > MAX_ICON_CHARS) throw new Error(`assets/${file} is too large for an icon`);
   }
-  const iconKeyFor = (repo, mirrorEntry) => {
+  const iconKeyFor = (repo, mirrorEntry, icons = payloadIcons) => {
     const own = ownIcons[repoKey(repo.htmlUrl)];
     if (own) {
       icons[sha256(own)] = own;
@@ -150,15 +255,16 @@ async function main() {
       icons[mirrorEntry.icon_key] = mirror.icons[mirrorEntry.icon_key];
       return Promise.resolve(mirrorEntry.icon_key);
     }
-    if (!avatarKeys.has(repo.ownerAvatar)) {
-      avatarKeys.set(repo.ownerAvatar, avatarDataUri(repo.ownerAvatar).then((uri) => {
+    const cacheKey = (icons === payloadIcons ? 'p:' : 'k:') + repo.ownerAvatar;
+    if (!avatarKeys.has(cacheKey)) {
+      avatarKeys.set(cacheKey, avatarDataUri(repo.ownerAvatar).then((uri) => {
         if (!uri) return null;
         const key = sha256(uri);
         icons[key] = uri;
         return key;
       }));
     }
-    return avatarKeys.get(repo.ownerAvatar);
+    return avatarKeys.get(cacheKey);
   };
 
   const seen = new Set();
@@ -210,6 +316,7 @@ async function main() {
         last_update: (rel.publishedAt || asset.updatedAt || '').slice(0, 10),
         version: rel.tagName,
         category: categoryFor(repo, mirrorEntry),
+        ...groupField(repo),
         checksum,
         author: repo.owner,
         ...(ports[repoKey(repo.htmlUrl)] ? { port: ports[repoKey(repo.htmlUrl)].port } : {}),
@@ -221,14 +328,52 @@ async function main() {
     }
   }
 
-  for (const p of payloads) {
+  // Zip packages, with the same category, icon and port rules as the payloads.
+  const packages = [];
+  const found = await zipPackages(db.repos || []);
+  for (const { repo, rel, asset, found: what } of found) {
+    // A build of a PC program by its name; its payloads are for sending, not for the PS5 catalog.
+    if (what.kind === 'payloads' && /(windows|macos|[-_.]mac[-_.]|linux)/i.test(asset.name)) continue;
+    const many = found.filter((j) => j.repo.fullName === repo.fullName).length > 1;
+    let id = many ? `${slug(repo.name)}-${slug(asset.name.replace(/\.zip$/i, ''))}` : slug(repo.name);
+    if (packages.some((p) => p.id === id)) id = `${slug(repo.owner)}-${id}`;
+    const mirrorEntry = mirror.byRepo.get(repoKey(repo.htmlUrl));
+    packages.push({
+      id,
+      name: many ? `${repo.name} (${asset.name})` : repo.name,
+      kind: what.kind, // "app": copy the title ID folder to /data/homebrew; "payloads": .elf files inside
+      ...(what.title_id ? { title_id: what.title_id } : {}),
+      filename: asset.name,
+      url: asset.downloadUrl,
+      size: asset.size,
+      installed_size: what.installed_size,
+      ...(what.elfs.length ? { elfs: what.elfs } : {}),
+      source: `${repo.htmlUrl}/releases`,
+      description: repo.description || '',
+      last_update: (rel.publishedAt || asset.updatedAt || '').slice(0, 10),
+      version: rel.tagName,
+      category: categoryFor(repo, mirrorEntry),
+      ...groupField(repo),
+      sha256: (asset.digest || '').replace(/^sha256:/, '') || null, // not hashed here: packages are large
+      author: repo.owner,
+      ...(ports[repoKey(repo.htmlUrl)] ? { port: ports[repoKey(repo.htmlUrl)].port } : {}),
+      ...(Number.isInteger(repo.stars) ? { stars: repo.stars } : {}),
+      icon_key: iconKeyFor(repo, mirrorEntry, packageIcons)
+    });
+  }
+
+  for (const p of payloads.concat(packages)) {
     p.icon_key = await p.icon_key;
     if (!p.icon_key) delete p.icon_key;
   }
+  packages.splice(0, packages.length, ...withoutDoubles(packages, payloads));
+  packages.sort((a, b) => b.last_update.localeCompare(a.last_update) || a.id.localeCompare(b.id));
   payloads.sort((a, b) => b.last_update.localeCompare(a.last_update) || a.id.localeCompare(b.id));
 
-  writeJson(ICONS_FILE, { icons });
+  writeJson(ICONS_FILE, { icons: payloadIcons });
+  writeJson(PACKAGE_ICONS_FILE, { icons: packageIcons });
   writeJson('payload_all.json', { name: 'PS5 Payloads', icons_url: ICONS_FILE, payloads });
+  writeJson(PACKAGES_FILE, { name: 'PS5 Packages', icons_url: PACKAGE_ICONS_FILE, packages });
 
   const categories = [...new Set(payloads.map((p) => p.category))].sort();
   for (const old of fs.readdirSync(JSON_DIR)) {
@@ -240,7 +385,7 @@ async function main() {
     console.log(`  payload_${slug(cat)}.json: ${list.length}`);
   }
 
-  console.log(`${payloads.length} payloads, ${Object.keys(icons).length} icons, ${categories.length} categories`);
+  console.log(`${payloads.length} payloads, ${packages.length} packages, ${Object.keys(payloadIcons).length} icons, ${categories.length} categories`);
 }
 
 main().catch((e) => {

@@ -1,0 +1,2216 @@
+{
+ "https://github.com/02dnot/Jelly5/releases/download/v0.9.1/Jelly5-00.009.001.zip": {
+  "kind": "app",
+  "title_id": "PPSA99505",
+  "installed_size": 98153281,
+  "elfs": []
+ },
+ "https://github.com/0iy/opengoal-ps5/releases/download/v0.3.4/OpenGOAL-PS5-gui.zip": {
+  "kind": "payloads",
+  "installed_size": 453554,
+  "elfs": [
+   "payloads/ogagent.elf",
+   "payloads/scan.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/0iy/opengoal-ps5/releases/download/v0.3.4/OpenGOAL-PS5.zip": null,
+ "https://github.com/1010b3rika/GWEN-RePLAY-PS5/releases/download/v0.9.2/GWEN_RePLAY_v0.9.2_PS5_MultiFirmware.zip": null,
+ "https://github.com/1010b3rika/GWEN-RePLAY-PS5/releases/download/v0.9.2/Source.zip": null,
+ "https://github.com/7tg/futbol13/releases/download/01.000.002/PPSA99405.zip": {
+  "kind": "app",
+  "title_id": "PPSA99405",
+  "installed_size": 675332538,
+  "elfs": [
+   "PPSA99405/lapy.elf",
+   "PPSA99405/store-worker.elf"
+  ]
+ },
+ "https://github.com/7tg/sahin/releases/download/01.008.000/PPSA99404.zip": {
+  "kind": "app",
+  "title_id": "PPSA99404",
+  "installed_size": 676970515,
+  "elfs": [
+   "PPSA99404/lapy.elf",
+   "PPSA99404/store-worker.elf"
+  ]
+ },
+ "https://github.com/AldySan/SM-Toolbox/releases/download/v0.0.9/sm-toolbox-linux-x64-0.0.9.zip": null,
+ "https://github.com/AldySan/SM-Toolbox/releases/download/v0.0.9/sm-toolbox-win32-x64-0.0.9.zip": null,
+ "https://github.com/Anime0t4ku/Prospero-Hi-Fi/releases/download/v2.2.0/prospero-hifi.zip": {
+  "kind": "app",
+  "title_id": "PPSA99287",
+  "installed_size": 32565592,
+  "elfs": [
+   "PPSA99287/assets/access-helper.elf"
+  ]
+ },
+ "https://github.com/BRGZ3/PS5-Log-Collector/releases/download/v.0.7.0/PS5LogCollector-0.7.0-mac-arm64.zip": null,
+ "https://github.com/BaZZtian/PS5-ApricotGS/releases/download/v00.040.007/ApricotGS-v00.040.007-PS5.zip": {
+  "kind": "app",
+  "title_id": "PPSA99429",
+  "installed_size": 110867366,
+  "elfs": []
+ },
+ "https://github.com/BaZZtian/PS5-FoxHollow/releases/download/v00.001.005/FoxHollow-v00.001.005-PPSA99573.zip": {
+  "kind": "app",
+  "title_id": "PPSA99573",
+  "installed_size": 76701946,
+  "elfs": []
+ },
+ "https://github.com/BaZZtian/PhazonPrime/releases/download/v00.001.040/PhazonPrime-v00.001.040-PS5.zip": {
+  "kind": "app",
+  "title_id": "PPSA99731",
+  "installed_size": 73719729,
+  "elfs": []
+ },
+ "https://github.com/BaZZtian/PhazonPrime/releases/download/v00.001.040/PhazonPrime-v00.001.040-source.zip": null,
+ "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.250/PPSA99002.zip": {
+  "kind": "app",
+  "title_id": "PPSA99002",
+  "installed_size": 111705977,
+  "elfs": [
+   "PPSA99002/lapy.elf",
+   "PPSA99002/self-updater.elf"
+  ]
+ },
+ "https://github.com/BrinooTk/PS5X360/releases/download/v1.0.2/PPSA50011.zip": {
+  "kind": "app",
+  "title_id": "PPSA50011",
+  "installed_size": 152149990,
+  "elfs": [
+   "PPSA50011/tools/kinect-tracker.elf"
+  ]
+ },
+ "https://github.com/BrinooTk/PS5X360/releases/download/v1.0.2/PS5X360-source-1.0.2-changes.zip": null,
+ "https://github.com/BrinooTk/castation/releases/download/v0.4.0/castation-0.4.0.zip": {
+  "kind": "payloads",
+  "installed_size": 15921063,
+  "elfs": [
+   "Castation/eboot.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/Bruce303lee/sudokuzen/releases/download/01.000.010/PPSA50001.zip": {
+  "kind": "app",
+  "title_id": "PPSA50001",
+  "installed_size": 64414877,
+  "elfs": []
+ },
+ "https://github.com/CHI-GETSU/GETSU-RAIDER-PS5-Homebrew/releases/download/v0.1.0-beta/GETSU-RAIDER-PPSA99606-source.zip": {
+  "kind": "payloads",
+  "installed_size": 9968650,
+  "elfs": [
+   "GETSU-RAIDER-PPSA99606-DEVELOPMENT-SOURCE/source/third_party/lapy/lapy_jb_daemon.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/CHI-GETSU/GETSU-RAIDER-PS5-Homebrew/releases/download/v0.1.0-beta/GETSU-RAIDER-PPSA99606.zip": {
+  "kind": "app",
+  "title_id": "PPSA99606",
+  "installed_size": 1004633514,
+  "elfs": [
+   "PPSA99606/lapy.elf"
+  ]
+ },
+ "https://github.com/CHI-GETSU/GETSU-SOTF-PS5-Homebrew/releases/download/v0.1.0-beta/GETSU-SOTF-PPSA99605-source.zip": null,
+ "https://github.com/CHI-GETSU/GETSU-SOTF-PS5-Homebrew/releases/download/v0.1.0-beta/GETSU-SOTF-PPSA99605.zip": {
+  "kind": "app",
+  "title_id": "PPSA99605",
+  "installed_size": 1004606162,
+  "elfs": [
+   "PPSA99605/lapy.elf"
+  ]
+ },
+ "https://github.com/CHI-GETSU/GTA-SA-PS5-Homebrew/releases/download/v0.1.0-beta/GTA-SA-PS5-PPSA99604-TEST.zip": {
+  "kind": "app",
+  "title_id": "PPSA99604",
+  "installed_size": 701582445,
+  "elfs": [
+   "PPSA99604/lapy.elf",
+   "PPSA99604/self-updater.elf",
+   "PPSA99604/store-worker.elf"
+  ]
+ },
+ "https://github.com/CHI-GETSU/GTA-SA-PS5-Homebrew/releases/download/v0.1.0-beta/THIRD_PARTY_NOTICES-PPSA99604.zip": null,
+ "https://github.com/ChaDea1/Bedlam2-PS5/releases/download/01.000.000-rc.4/PPSA94003.zip": {
+  "kind": "app",
+  "title_id": "PPSA94003",
+  "installed_size": 4857687,
+  "elfs": []
+ },
+ "https://github.com/ChaDea1/RaptorPS5/releases/download/v1.0.0-rc.2/raptor-ps5-v1.0.0-rc.2.zip": {
+  "kind": "app",
+  "title_id": "PPSA94002",
+  "installed_size": 3624563,
+  "elfs": []
+ },
+ "https://github.com/ChaosTheory1075/mgr-ps5/releases/download/v1.2.0/Metal-Gear-Rising-Revengeance-RePlatinum-1.2.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA48080",
+  "installed_size": 224650903,
+  "elfs": [
+   "PPSA48080/payloads/mgr-ps5-installer.elf",
+   "PPSA48080/payloads/mgr-ps5-logs.elf"
+  ]
+ },
+ "https://github.com/ChaosTheory1075/mp3-ps5/releases/download/1.0.5/MaxPayne3-RePrescribed-1.0.5.zip": {
+  "kind": "app",
+  "title_id": "PPSA95454",
+  "installed_size": 179894820,
+  "elfs": [
+   "PPSA95454/payloads/mp3-ps5-installer.elf",
+   "PPSA95454/payloads/mp3-ps5-logs.elf"
+  ]
+ },
+ "https://github.com/ChillQuant/direct-stream-ps5/releases/download/v2.9.1/DIRECT-STREAM-FOR-PLAYSTATION-5-PurePython.zip": {
+  "kind": "payloads",
+  "installed_size": 2485841,
+  "elfs": [
+   "DIRECT-STREAM-FOR-PLAYSTATION-5-PurePython/bin/unrar_ps5.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ChillQuant/direct-stream-ps5/releases/download/v2.9.1/DIRECT-STREAM-FOR-PLAYSTATION-5-Windows.zip": {
+  "kind": "payloads",
+  "installed_size": 2482467,
+  "elfs": [
+   "DIRECT-STREAM-FOR-PLAYSTATION-5-Windows/bin/unrar_ps5.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ChillQuant/direct-stream-ps5/releases/download/v2.9.1/DIRECT-STREAM-FOR-PLAYSTATION-5-macOS.zip": null,
+ "https://github.com/D3ATHLY/blackbox/releases/download/2.1.3/PPSA11453.zip": {
+  "kind": "app",
+  "title_id": "PPSA11453",
+  "installed_size": 143892164,
+  "elfs": [
+   "PPSA11453/browser-capture.elf",
+   "PPSA11453/lapy.elf",
+   "PPSA11453/link-receiver.elf",
+   "PPSA11453/pkg-installer.elf",
+   "PPSA11453/rar-extract.elf",
+   "PPSA11453/relauncher.elf"
+  ]
+ },
+ "https://github.com/D3ATHLY/blackbox/releases/download/2.1.3/update.zip": null,
+ "https://github.com/DV-list/Folder-updater-for-itsplk-PS5-Payloads-Mirror/releases/download/v1.9.14/Folder.updater.for.itsplk.PS5.Payloads.Mirror.v1.9.14-Linux.zip": null,
+ "https://github.com/DV-list/Folder-updater-for-itsplk-PS5-Payloads-Mirror/releases/download/v1.9.14/Folder.updater.for.itsplk.PS5.Payloads.Mirror.v1.9.14-macOS.zip": null,
+ "https://github.com/Darkatek7/PS5SD/releases/download/v1.12.1/PPSA99576.zip": {
+  "kind": "app",
+  "title_id": "PPSA99576",
+  "installed_size": 156126963,
+  "elfs": [
+   "PPSA99576/ftpsrv/ps5sd-ftpsrv.elf",
+   "PPSA99576/payloads/ps5-exporter.elf",
+   "PPSA99576/payloads/ps5sd-fan.elf"
+  ]
+ },
+ "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.1/PPSA47989-debug.zip": {
+  "kind": "app",
+  "title_id": "PPSA47989",
+  "installed_size": 61624467,
+  "elfs": [
+   "PPSA47989/payloads/prospero_sunshine.elf"
+  ]
+ },
+ "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.1/PPSA47989.zip": {
+  "kind": "app",
+  "title_id": "PPSA47989",
+  "installed_size": 61717075,
+  "elfs": [
+   "PPSA47989/payloads/prospero_sunshine.elf"
+  ]
+ },
+ "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.043/PPSA90210.zip": {
+  "kind": "app",
+  "title_id": "PPSA90210",
+  "installed_size": 17983630,
+  "elfs": [
+   "PPSA90210/sce_sys/prospero-themes/ThemeHelper.elf"
+  ]
+ },
+ "https://github.com/DevvNirvana/afterglow/releases/download/01.000.006/PPSA47770.zip": {
+  "kind": "app",
+  "title_id": "PPSA47770",
+  "installed_size": 76620003,
+  "elfs": []
+ },
+ "https://github.com/EchoStretch/dump_installer/releases/download/1.07/dump_installer.zip": {
+  "kind": "payloads",
+  "installed_size": 2762045,
+  "elfs": [
+   "dump_installer.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/EchoStretch/dump_runner/releases/download/v1.02/dump_runner.zip": {
+  "kind": "payloads",
+  "installed_size": 222295,
+  "elfs": [
+   "dump_runner.elf",
+   "dump_runner_toggle_kstuff.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/EchoStretch/kstuff-toggle/releases/download/0.6/kstuff-toggle.zip": {
+  "kind": "payloads",
+  "installed_size": 328344,
+  "elfs": [
+   "kstuff-toggle-1.elf",
+   "kstuff-toggle-2.elf",
+   "kstuff-toggle-3.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/Euphoric-Dev/HomeHider/releases/download/RELEASE-V2.1/HomeHider.v2.1.source.zip": {
+  "kind": "payloads",
+  "installed_size": 17798229,
+  "elfs": [
+   "HomeHider v2.1 source/third_party/liveshell/liveshell.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/Euphoric-Dev/HomeHider/releases/download/RELEASE-V2.1/Video.%2B.Icons.zip": null,
+ "https://github.com/GUMMIBRI/parasite-eve-ps5/releases/download/v1.3.0b/PE1-v1.3.0b-source-review.zip": null,
+ "https://github.com/GUMMIBRI/parasite-eve-ps5/releases/download/v1.3.0b/Parasite-Eve-PS5-v1.3.0b.zip": {
+  "kind": "app",
+  "title_id": "PPSA77022",
+  "installed_size": 43288894,
+  "elfs": []
+ },
+ "https://github.com/GordonProsperoMan/xash3d-ps5/releases/download/v1.3/PPSA19111.zip": {
+  "kind": "app",
+  "title_id": "PPSA19111",
+  "installed_size": 71789980,
+  "elfs": []
+ },
+ "https://github.com/GronedWaffel/TacHen/releases/download/v0.1.0-beta.3/TacHen-compatibility-source.zip": null,
+ "https://github.com/GronedWaffel/TacHen/releases/download/v0.1.0-beta.3/TacHen-source.zip": null,
+ "https://github.com/Guernica4u/PKG-Master/releases/download/v1.4.0/PKG-Master-v1.4.0-windows-x64.zip": null,
+ "https://github.com/Guernica4u/PKG-Master/releases/download/v1.4.0/ROM-Master-v1.4.0-windows-x64.zip": null,
+ "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases/download/v1.0.1.4-native-experimental/PPSA99288.zip": {
+  "kind": "app",
+  "title_id": "PPSA99288",
+  "installed_size": 117331577,
+  "elfs": [
+   "PPSA99288/nuvio-updater.elf",
+   "PPSA99288/nuvio-usb-cache.elf",
+   "PPSA99288/nuvio-usb-reader.elf"
+  ]
+ },
+ "https://github.com/HandshakeHackin/youtube-maxd/releases/download/v1.6.0/PPSA99991.zip": {
+  "kind": "app",
+  "title_id": "PPSA99991",
+  "installed_size": 153906021,
+  "elfs": [
+   "PPSA99991/lapy.elf",
+   "PPSA99991/self-updater.elf"
+  ]
+ },
+ "https://github.com/HandshakeHackin/youtube-maxd/releases/download/v1.6.0/YouTube-Maxd-source.zip": null,
+ "https://github.com/HaydenGriffin/afterglow-ps5/releases/download/v1.7.0/PPSA99481.zip": {
+  "kind": "app",
+  "title_id": "PPSA99481",
+  "installed_size": 50652308,
+  "elfs": []
+ },
+ "https://github.com/Herbrax/Chiral-FTP/releases/download/v1.2/chiral-ftp-ps5-1.2.zip": {
+  "kind": "app",
+  "title_id": "PPSA96024",
+  "installed_size": 29152750,
+  "elfs": [
+   "PPSA96024/lapy.elf",
+   "PPSA96024/self-updater.elf"
+  ]
+ },
+ "https://github.com/Iswebro/console-shelf-ps5/releases/download/v0.1.1/PPSA99541.zip": {
+  "kind": "app",
+  "title_id": "PPSA99541",
+  "installed_size": 153678564,
+  "elfs": []
+ },
+ "https://github.com/Iswebro/console-shelf-ps5/releases/download/v0.1.1/isShelf-v0.1.1-Source-and-Relink.zip": null,
+ "https://github.com/ItsBlurf/BFpilot/releases/download/v0.4.9/BFpilot-0.5.0-source.zip": null,
+ "https://github.com/ItsBlurf/BFplayer/releases/download/v0.1.0-alpha.44/BFplayer-standalone.zip": {
+  "kind": "payloads",
+  "installed_size": 17984632,
+  "elfs": [
+   "BFplayer-standalone\\bfplayer-standalone.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ItsBlurf/BFplayer/releases/download/v0.1.0-alpha.44/BFplayer-websrv.zip": {
+  "kind": "payloads",
+  "installed_size": 38965564,
+  "elfs": [
+   "BFplayer\\eboot.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4-v0.2.0-source.zip": null,
+ "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4-v0.2.0.zip": {
+  "kind": "payloads",
+  "installed_size": 573848,
+  "elfs": [
+   "PoorDS4-v0.2.0/PoorDS4-status.elf",
+   "PoorDS4-v0.2.0/PoorDS4-stop.elf",
+   "PoorDS4-v0.2.0/PoorDS4.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/JVK3R/JobeesLair/releases/download/v0.5.7/update.zip": {
+  "kind": "app",
+  "title_id": "PPSA99471",
+  "installed_size": 90472912,
+  "elfs": [
+   "PPSA99471/browser-capture.elf",
+   "PPSA99471/companion-daemon.elf",
+   "PPSA99471/lapy.elf",
+   "PPSA99471/pkg-installer.elf",
+   "PPSA99471/rar-extract.elf",
+   "PPSA99471/relauncher.elf",
+   "PPSA99471/sandbox-sweeper.elf",
+   "PPSA99471/updater.elf"
+  ]
+ },
+ "https://github.com/KINGDKAK/PS5-FFPFSC-PRO/releases/download/v1.3.0/PS5_FFPFSC_PRO_Linux_v1.3.0.zip": null,
+ "https://github.com/KINGDKAK/PS5-FFPFSC-PRO/releases/download/v1.3.0/PS5_FFPFSC_PRO_Windows_v1.3.0.zip": null,
+ "https://github.com/KINGDKAK/PS5-FFPFSC-PRO/releases/download/v1.3.0/PS5_FFPFSC_PRO_macOS_v1.3.0.zip": null,
+ "https://github.com/KernelForgeLabs/ProsperoEden-Switch-UI/releases/download/v6.000.000/ProsperoEden-v6.000.000.zip": {
+  "kind": "app",
+  "title_id": "PPSA99186",
+  "installed_size": 129858777,
+  "elfs": [
+   "PPSA99186/lapy.elf",
+   "PPSA99186/self-updater.elf"
+  ]
+ },
+ "https://github.com/KongaTime/Spider-Man-Edge-Of-Time-PS5/releases/download/V.1.1.1/Spider.Man.Edge.Of.Time.V.1.1.1.zip": {
+  "kind": "app",
+  "title_id": "PPSA99300",
+  "installed_size": 231889307,
+  "elfs": []
+ },
+ "https://github.com/LaRazaDelSol/wings-app/releases/download/v0.1.3/PPSA99178-Alternative.zip": {
+  "kind": "app",
+  "title_id": "PPSA99178",
+  "installed_size": 49701099,
+  "elfs": [
+   "PPSA99178/assets/helper/wings-helper.elf"
+  ]
+ },
+ "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.4/LPZ-Lossless-Builder.zip": null,
+ "https://github.com/LoZazaMastro/CD-Player/releases/download/v1.1.2/PPSA98427.zip": {
+  "kind": "app",
+  "title_id": "PPSA98427",
+  "installed_size": 61405191,
+  "elfs": [
+   "PPSA98427/lapy.elf"
+  ]
+ },
+ "https://github.com/LoZazaMastro/Pixel-Museum/releases/download/v0.1.8/PPSA70421.zip": {
+  "kind": "app",
+  "title_id": "PPSA70421",
+  "installed_size": 741543504,
+  "elfs": []
+ },
+ "https://github.com/LoZazaMastro/Stremio-Plus/releases/download/0.6.00/PPSA74126.zip": {
+  "kind": "app",
+  "title_id": "PPSA74126",
+  "installed_size": 106942012,
+  "elfs": [
+   "PPSA74126/download-writer.elf",
+   "PPSA74126/sandbox-elevator.elf"
+  ]
+ },
+ "https://github.com/LoZazaMastro/Stremio-Plus/releases/download/0.6.00/Stremio-Plus-0.6.00-source.zip": null,
+ "https://github.com/LoZazaMastro/Stremio-Plus/releases/download/0.6.00/Stremio-Plus-0.6.00-symbols.zip": {
+  "kind": "payloads",
+  "installed_size": 118770042,
+  "elfs": [
+   "pie.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/LoZazaMastro/TheSimpsonsGame-PS5-Builder/releases/download/v3.10.6/TheSimpsonsGame-PS5-Builder-v3.10.6-Source.zip": null,
+ "https://github.com/Loopayeh/pkg-sender/releases/download/v1.2.9/PkgSender-1.2.9-portable-win-x64.zip": null,
+ "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.5/PKGViewer-Portable-1.20.5.zip": null,
+ "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.5/PKGViewer-macOS-arm64-v1.20.5.zip": null,
+ "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.5/PKGViewer-macOS-x86_64-v1.20.5.zip": null,
+ "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.110/Mediathek-PPSA66120-01.000.110.zip": {
+  "kind": "app",
+  "title_id": "PPSA66120",
+  "installed_size": 85796443,
+  "elfs": [
+   "PPSA66120/assets/helper/mt-scan.elf"
+  ]
+ },
+ "https://github.com/Marice/OliSePlayer/releases/download/02.001.000/OliSePlayer-presets.zip": null,
+ "https://github.com/Marice/OliSePlayer/releases/download/02.001.000/PPSA01153.zip": {
+  "kind": "app",
+  "title_id": "PPSA01153",
+  "installed_size": 36930022,
+  "elfs": [
+   "PPSA01153/lapy.elf"
+  ]
+ },
+ "https://github.com/Marice/a2-racer-2-ps5/releases/download/v00.001.000/A2Racer2-PS5-00.001.000.zip": {
+  "kind": "app",
+  "title_id": "PPSA69428",
+  "installed_size": 43857881,
+  "elfs": []
+ },
+ "https://github.com/Marice/jsrf-ps5/releases/download/v00.002.000/JSRFUnleashed-PS5-00.002.000.zip": {
+  "kind": "app",
+  "title_id": "PPSA69431",
+  "installed_size": 84914878,
+  "elfs": []
+ },
+ "https://github.com/Marice/ps5-payloader/releases/download/v00.001.004/PPSA67670.zip": {
+  "kind": "app",
+  "title_id": "PPSA67670",
+  "installed_size": 51414637,
+  "elfs": [
+   "PPSA67670/assets/payload/pldmgr.elf"
+  ]
+ },
+ "https://github.com/Marice/rush2-ps5/releases/download/v00.003.000/Rush2Recompiled-PS5-00.003.000.zip": {
+  "kind": "app",
+  "title_id": "PPSA69423",
+  "installed_size": 67658164,
+  "elfs": []
+ },
+ "https://github.com/Marice/stk-ps5/releases/download/00.001.000/PPSA69421.zip": {
+  "kind": "app",
+  "title_id": "PPSA69421",
+  "installed_size": 867244007,
+  "elfs": []
+ },
+ "https://github.com/Marice/wave-race-64-ps5/releases/download/v00.001.000/WaveRace64Recompiled-PS5-00.001.000.zip": {
+  "kind": "app",
+  "title_id": "PPSA69424",
+  "installed_size": 61479785,
+  "elfs": []
+ },
+ "https://github.com/MasterPS0/Linux-desktop-wallpapers-for-PS5/releases/download/1.0/Linux.desktop.wallpapers.for.PS5.zip": null,
+ "https://github.com/MasterPS0/PS5download0TOOL/releases/download/1.0/PS5_download0_Windows_Tool.zip": null,
+ "https://github.com/MasterPS0/PdbReaderGUI/releases/download/3.00/PdbReaderGUI_PRO_3.00_net8.0-windows.zip": null,
+ "https://github.com/MeoWDev-MOD/Control-PS-5/releases/download/v1.1.0/Control-PS-5.zip": null,
+ "https://github.com/Michele-M-Media/HYPERHEN/releases/download/HYPERHEN_V0_9_5/HyperHEN-v0.9.5-build-inputs.zip": {
+  "kind": "payloads",
+  "installed_size": 259754774,
+  "elfs": [
+   "release-components/automount.elf",
+   "release-components/chukei.elf",
+   "release-components/daemon.elf",
+   "release-components/debug_elfldr.elf",
+   "release-components/ftpsrv.elf",
+   "release-components/garlic.elf",
+   "release-components/hyper_assistant_r52.elf",
+   "release-components/hypercore.elf",
+   "release-components/hypercore_1270.elf",
+   "release-components/hypercore_13xx_v092.elf",
+   "release-components/hypercore_940.elf",
+   "release-components/hyperdeck-pkg-helper.elf",
+   "release-components/hyperdeck-websrv.elf",
+   "release-components/hyperdpi.elf",
+   "release-components/hyperhen_elfldr.elf",
+   "release-components/hyperhen_elfldr_inner.elf",
+   "release-components/hyperlinux.elf",
+   "release-components/hyperlinux_1360.elf",
+   "release-components/hypervisor.elf",
+   "release-components/hypervisor_1270.elf",
+   "release-components/hypervisor_5xx.elf",
+   "release-components/hypervisor_940.elf",
+   "release-components/klogsrv.elf",
+   "release-components/legacy_hen.elf",
+   "release-components/lite_automount.elf",
+   "release-components/lite_core.elf",
+   "release-components/liveshell.elf",
+   "release-components/nanodns.elf",
+   "release-components/np-fake-signin-ps5.elf",
+   "release-components/ps5-fw-spoof.elf",
+   "release-components/shellui.elf",
+   "release-components/util.elf",
+   "release-components/zftpd.elf",
+   "release-inputs/hyperdeck-engines/cheatrunner.elf",
+   "release-inputs/hyperdeck-engines/game-compressor.elf",
+   "release-inputs/hyperdeck-engines/ps5upload.elf",
+   "release-inputs/hyperdeck-engines/web-file-manager.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/Michele-M-Media/HYPERHEN/releases/download/HYPERHEN_V0_9_5/HyperHEN-v0.9.5-source.zip": null,
+ "https://github.com/MiladRTX/Breeze/releases/download/v1.9.1/PPSA92878.zip": {
+  "kind": "app",
+  "title_id": "PPSA92878",
+  "installed_size": 20767080,
+  "elfs": [
+   "PPSA92878/assets/breeze.elf"
+  ]
+ },
+ "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.1/MediaPlayerClassicPS5-v1.7.1-PPSA99015.zip": {
+  "kind": "app",
+  "title_id": "PPSA99015",
+  "installed_size": 73295063,
+  "elfs": []
+ },
+ "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.1/mpc-ps5-v1.7.1-src.zip": null,
+ "https://github.com/MisterTemaki/beetlepcePS5/releases/download/v1.1.1/BeetlePCEPS5-v1.1.1-PPSA99925.zip": {
+  "kind": "app",
+  "title_id": "PPSA99925",
+  "installed_size": 27881569,
+  "elfs": []
+ },
+ "https://github.com/MisterTemaki/beetlepcePS5/releases/download/v1.1.1/pce-ps5-v1.1.1-src.zip": null,
+ "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.4/FBNeoPS5-v2.4-PPSA99924.zip": {
+  "kind": "app",
+  "title_id": "PPSA99924",
+  "installed_size": 91940052,
+  "elfs": []
+ },
+ "https://github.com/MisterTemaki/fceummPS5/releases/download/v1.2/NESFCEUmmPS5-v1.2-PPSA99013.zip": {
+  "kind": "app",
+  "title_id": "PPSA99013",
+  "installed_size": 28648814,
+  "elfs": []
+ },
+ "https://github.com/MisterTemaki/fceummPS5/releases/download/v1.2/fceumm-ps5-v1.2-src.zip": null,
+ "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/GenesisPlusGXPS5-v2.4.0-PPSA99921.zip": {
+  "kind": "app",
+  "title_id": "PPSA99921",
+  "installed_size": 80402620,
+  "elfs": []
+ },
+ "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/genplus-ps5-v2.4.0-src.zip": null,
+ "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12-PPSA99922.zip": {
+  "kind": "app",
+  "title_id": "PPSA99922",
+  "installed_size": 26643050,
+  "elfs": []
+ },
+ "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/snes9x-ps5-v2.12-src.zip": null,
+ "https://github.com/MisterTemaki/stellaPS5/releases/download/v1.0.2/StellaPS5-v1.0.2-PPSA99927.zip": {
+  "kind": "app",
+  "title_id": "PPSA99927",
+  "installed_size": 31013485,
+  "elfs": []
+ },
+ "https://github.com/MisterTemaki/stellaPS5/releases/download/v1.0.2/stella-ps5-v1.0.2-src.zip": null,
+ "https://github.com/MostimaJK/ControllerHub/releases/download/v1.0.0/ControllerHub-v1.0.0-source.zip": null,
+ "https://github.com/MostimaJK/ControllerHub/releases/download/v1.0.0/ControllerHub-v1.0.0-win-x64.zip": null,
+ "https://github.com/Oliv3rmoon/Datura/releases/download/01.001.002/PPSA99002.zip": {
+  "kind": "app",
+  "title_id": "PPSA99002",
+  "installed_size": 111657559,
+  "elfs": [
+   "PPSA99002/lapy.elf",
+   "PPSA99002/self-updater.elf"
+  ]
+ },
+ "https://github.com/Oliv3rmoon/Mandrake/releases/download/1.8.1/PPSA98510.zip": {
+  "kind": "app",
+  "title_id": "PPSA98510",
+  "installed_size": 83379157,
+  "elfs": [
+   "PPSA98510/lapy.elf"
+  ]
+ },
+ "https://github.com/Oliv3rmoon/Solanum/releases/download/1.0.0/NightMount-2.0.0.zip": {
+  "kind": "payloads",
+  "installed_size": 4624562,
+  "elfs": [
+   "shadowmountplus.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/Oliv3rmoon/Solanum/releases/download/1.0.0/PPSA76526.zip": {
+  "kind": "app",
+  "title_id": "PPSA76526",
+  "installed_size": 58413203,
+  "elfs": [
+   "PPSA76526/app-launch.elf",
+   "PPSA76526/lapy.elf",
+   "PPSA76526/self-updater.elf"
+  ]
+ },
+ "https://github.com/Papyszoo/photo-splat-vr/releases/download/v0.7.0/photo-splat-vr-v0.7.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA99770",
+  "installed_size": 109960709,
+  "elfs": [
+   "PPSA99770/helper/splat-helper.elf"
+  ]
+ },
+ "https://github.com/PastaLaPate/NUPPacker/releases/download/v0.1.0-build.11/nuppacker-windows-portable.zip": null,
+ "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases/download/v0.3.0/PLKR00001.zip": {
+  "kind": "app",
+  "title_id": "PLKR00001",
+  "installed_size": 43416866,
+  "elfs": []
+ },
+ "https://github.com/Portablelle/Codex-PS5/releases/download/v0.0.5/codex-ps5-0.0.5-Folder.zip": {
+  "kind": "app",
+  "title_id": "PPSA99105",
+  "installed_size": 195651738,
+  "elfs": []
+ },
+ "https://github.com/Portablelle/Codex-PS5/releases/download/v0.0.5/licenses.zip": null,
+ "https://github.com/Portablelle/OpenNOW-PS5/releases/download/0.1/OpenNOW-PS5-0.1.zip": {
+  "kind": "app",
+  "title_id": "PPSA99082",
+  "installed_size": 70083624,
+  "elfs": []
+ },
+ "https://github.com/Press5elect/Crux2/releases/download/v1.0.26/Crux2-recomp-kit-v1.0.26.zip": null,
+ "https://github.com/Press5elect/Crux2/releases/download/v1.0.26/Crux2-v1.0.26.zip": {
+  "kind": "app",
+  "title_id": "PPSA99249",
+  "installed_size": 112282675,
+  "elfs": [
+   "PPSA99249/notify-relay.elf",
+   "PPSA99249/sandbox-elevator.elf",
+   "PPSA99249/write-broker.elf"
+  ]
+ },
+ "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.3/PSFlyCast-v1.4.3.zip": {
+  "kind": "app",
+  "title_id": "PPSA99247",
+  "installed_size": 79011156,
+  "elfs": [
+   "PPSA99247/sandbox-elevator.elf"
+  ]
+ },
+ "https://github.com/Press5elect/PSSwanStation/releases/download/build29/PSSwanStation-PS5-PPSA99248-build29.zip": {
+  "kind": "app",
+  "title_id": "PPSA99248",
+  "installed_size": 93114777,
+  "elfs": [
+   "PPSA99248/sandbox-elevator.elf"
+  ]
+ },
+ "https://github.com/RafaelNGP/pico8-ps5/releases/download/v0.1.2/PPSA99808.zip": {
+  "kind": "app",
+  "title_id": "PPSA99808",
+  "installed_size": 4861740,
+  "elfs": [
+   "PPSA99808/sandbox-elevator.elf"
+  ]
+ },
+ "https://github.com/RafaelNGP/xbox-cloud-gaming-ps5/releases/download/v1.6.9/PPSA99810.zip": {
+  "kind": "app",
+  "title_id": "PPSA99810",
+  "installed_size": 63403491,
+  "elfs": [
+   "PPSA99810/assets/PSBox_Trophies.elf"
+  ]
+ },
+ "https://github.com/RobbedColek/PKGMerge/releases/download/v0.1.0/PKGMerge-v0.1.0-win-x64.zip": null,
+ "https://github.com/RobbedColek/PKGMerge/releases/download/v0.1.0/PKGMergeCli-v0.1.0-win-x64.zip": null,
+ "https://github.com/S-Mohammad-A/Sani-PS5/releases/download/v44.2/Sani.Remote.zip": null,
+ "https://github.com/STL1te/MedievalTennis/releases/download/01.000.000/PPSA28319.zip": {
+  "kind": "app",
+  "title_id": "PPSA28319",
+  "installed_size": 177531759,
+  "elfs": []
+ },
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-macos-universal.zip": null,
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-ps5-PPSA99020.zip": {
+  "kind": "app",
+  "title_id": "PPSA99020",
+  "installed_size": 258969441,
+  "elfs": [
+   "PPSA99020/disc-helper.elf"
+  ]
+ },
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-tool-windows-x86_64.zip": null,
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-windows-x86_64.zip": null,
+ "https://github.com/Shabbypenguin/PokeMMO-Prospero/releases/download/v1.0.7/PPSA98001.zip": {
+  "kind": "app",
+  "title_id": "PPSA98001",
+  "installed_size": 44309778,
+  "elfs": []
+ },
+ "https://github.com/SkaRift/JewelCase/releases/download/v1.1.1/PPSA75837.zip": {
+  "kind": "app",
+  "title_id": "PPSA75837",
+  "installed_size": 49193648,
+  "elfs": [
+   "PPSA75837/jc-art.elf",
+   "PPSA75837/jc-launch.elf",
+   "PPSA75837/jc-scan.elf"
+  ]
+ },
+ "https://github.com/StonedModder/PShare/releases/download/1.0/PPSA99773.zip": {
+  "kind": "app",
+  "title_id": "PPSA99773",
+  "installed_size": 87327622,
+  "elfs": [
+   "PPSA99773/lapy.elf",
+   "PPSA99773/pshared.elf"
+  ]
+ },
+ "https://github.com/StonedModder/VITA5/releases/download/v1.0.0/PPSA17035.zip": {
+  "kind": "app",
+  "title_id": "PPSA17035",
+  "installed_size": 48976219,
+  "elfs": []
+ },
+ "https://github.com/SvenGDK/Prospero-Explorer/releases/download/v1.0/ProsperoExplorer-v1.zip": null,
+ "https://github.com/SvenGDK/Prospero-Multi-Tools/releases/download/v1/EmulatorPack.zip": null,
+ "https://github.com/SvenGDK/Prospero-Multi-Tools/releases/download/v1/ProsperoMultiTools.zip": {
+  "kind": "app",
+  "title_id": "PPSA99110",
+  "installed_size": 13278706,
+  "elfs": []
+ },
+ "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SX2-vk-285-355.zip": null,
+ "https://github.com/SynoPiia/PSXS5/releases/download/v2.2.0/PSXS5-v2.2.0.zip": null,
+ "https://github.com/ThatGuyKalvin/ProsperoTV/releases/download/01.000.120/PPSA99003.zip": {
+  "kind": "app",
+  "title_id": "PPSA99003",
+  "installed_size": 133861028,
+  "elfs": [
+   "PPSA99003/lapy.elf",
+   "PPSA99003/self-updater.elf"
+  ]
+ },
+ "https://github.com/The7mirrors/5S2CD/releases/download/v1.2/5S2CD-v1.2.zip": {
+  "kind": "app",
+  "title_id": "PPSA99213",
+  "installed_size": 50696113,
+  "elfs": [
+   "discwatch.elf",
+   "relaunch.elf"
+  ]
+ },
+ "https://github.com/The7mirrors/msx-ps5/releases/download/v1.2/MSXPS5-v1.2.zip": {
+  "kind": "payloads",
+  "installed_size": 27995392,
+  "elfs": [
+   "MSXPS5.elf",
+   "floppywatch.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/The7mirrors/ps5-captures/releases/download/v1.3/CapturesPS5-v1.3.zip": {
+  "kind": "payloads",
+  "installed_size": 34098592,
+  "elfs": [
+   "CapturesPS5.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/TheCriicom/omega-dashboard/releases/download/v2026.10.16.1/omega-2026.10.16.1.zip": {
+  "kind": "payloads",
+  "installed_size": 37534715,
+  "elfs": [
+   "data/homebrew/OmegaUI/OmegaUI.elf",
+   "data/homebrew/OmegaUI/payloads/OMGA00001.elf",
+   "data/homebrew/OmegaUI/payloads/omega_redirect.elf",
+   "data/homebrew/OmegaUI/payloads/patchdl.elf",
+   "omega-installer.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/TheRealRetro/mupen64plus-ps5/releases/download/0.7.5/Mupen64PlusPS5.zip": {
+  "kind": "app",
+  "title_id": "PPSA99064",
+  "installed_size": 58349725,
+  "elfs": []
+ },
+ "https://github.com/TheWizWikii/Convertidor-Pro/releases/download/1.0/TheWiz.Convertidor.Pro.1.0.zip": null,
+ "https://github.com/TsvetomirGT/SymphonyStation5/releases/download/v0.1.0/SymphonyStation5-v0.1.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA17641",
+  "installed_size": 39048911,
+  "elfs": []
+ },
+ "https://github.com/VenezuelanBiggie24/Machete-PS5SD-IMG-and-VID/releases/download/v1.2.4/PPSA99699.zip": {
+  "kind": "app",
+  "title_id": "PPSA99699",
+  "installed_size": 152740205,
+  "elfs": [
+   "PPSA99699/ftpsrv/ps5sd-ftpsrv.elf",
+   "PPSA99699/payloads/ps5-exporter.elf",
+   "PPSA99699/payloads/ps5sd-fan.elf"
+  ]
+ },
+ "https://github.com/VenezuelanBiggie24/MacheteSVG-PS5-Save-Manager/releases/download/v1.3.17/MacheteSaveGameManager_v1.3.17_PS5.zip": {
+  "kind": "app",
+  "title_id": "PPSA99700",
+  "installed_size": 76415450,
+  "elfs": [
+   "PPSA99700/daemon/lapy_jb_daemon.elf",
+   "PPSA99700/daemon/machete_pfs_helper.elf"
+  ]
+ },
+ "https://github.com/VenezuelanBiggie24/MacheteSVG-PS5-Save-Manager/releases/download/v1.3.17/PPSA99700.zip": {
+  "kind": "app",
+  "title_id": "PPSA99700",
+  "installed_size": 76415450,
+  "elfs": [
+   "PPSA99700/daemon/lapy_jb_daemon.elf",
+   "PPSA99700/daemon/machete_pfs_helper.elf"
+  ]
+ },
+ "https://github.com/VivaLaVent/PS5MC/releases/download/1.2/PS5MC-1.2-kodi21-PPSA99421.zip": {
+  "kind": "app",
+  "title_id": "PPSA99421",
+  "installed_size": 162231067,
+  "elfs": []
+ },
+ "https://github.com/VivaLaVent/PS5MC/releases/download/1.2/PS5MC-1.2-kodi22-PPSA99420.zip": {
+  "kind": "app",
+  "title_id": "PPSA99420",
+  "installed_size": 169986112,
+  "elfs": []
+ },
+ "https://github.com/Warhead500metalmonster/ps-stream/releases/download/v1.3.17/PS-Stream-v1.3.17-windows-x64.zip": null,
+ "https://github.com/XXD3V3L0P3RXX/BlackwireSMB/releases/download/v0.3.0-beta.3/Blackwire-v0.3.0-beta.3-source.zip": null,
+ "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.201.000/PPSA99062.zip": {
+  "kind": "app",
+  "title_id": "PPSA99062",
+  "installed_size": 85751105,
+  "elfs": [
+   "PPSA99062/assets/payloads/orion-autostart.elf",
+   "PPSA99062/assets/payloads/orion-launcher.elf",
+   "PPSA99062/assets/payloads/orion-pkginstall.elf",
+   "PPSA99062/assets/payloads/orion-playtime.elf",
+   "PPSA99062/assets/payloads/orion-resume.elf",
+   "PPSA99062/assets/payloads/orion-smbshare.elf"
+  ]
+ },
+ "https://github.com/Yahballon/PS5CLEAN/releases/download/v1.0.0.6/PPSA99338.zip": {
+  "kind": "app",
+  "title_id": "PPSA99338",
+  "installed_size": 28508200,
+  "elfs": [
+   "PPSA99338/fan-service.elf"
+  ]
+ },
+ "https://github.com/Yahballon/PS5GBAX/releases/download/v2.3.0/PPSA99209.zip": {
+  "kind": "app",
+  "title_id": "PPSA99209",
+  "installed_size": 38739471,
+  "elfs": [
+   "PPSA99209/lapy.elf"
+  ]
+ },
+ "https://github.com/Yahballon/PS5GBCX/releases/download/v2.0.0/PPSA99210.zip": {
+  "kind": "app",
+  "title_id": "PPSA99210",
+  "installed_size": 37840576,
+  "elfs": [
+   "PPSA99210/lapy.elf"
+  ]
+ },
+ "https://github.com/Yahballon/PS5N64X/releases/download/v1.0.9/PPSA99206.zip": {
+  "kind": "app",
+  "title_id": "PPSA99206",
+  "installed_size": 37152148,
+  "elfs": [
+   "PPSA99206/lapy.elf"
+  ]
+ },
+ "https://github.com/Yahballon/PS5NESX/releases/download/ps5nesx-v1.0.28/PPSA99204.zip": {
+  "kind": "app",
+  "title_id": "PPSA99204",
+  "installed_size": 42775693,
+  "elfs": [
+   "PPSA99204/lapy.elf"
+  ]
+ },
+ "https://github.com/Yahballon/PS5SNESX/releases/download/snesxy-v1.0.9/PPSA99205.zip": {
+  "kind": "app",
+  "title_id": "PPSA99205",
+  "installed_size": 37332300,
+  "elfs": [
+   "PPSA99205/lapy.elf"
+  ]
+ },
+ "https://github.com/Yahballon/PS5_Audiobook_Reader/releases/download/v0.2.5/PPSA99784.zip": {
+  "kind": "app",
+  "title_id": "PPSA99784",
+  "installed_size": 56289822,
+  "elfs": [
+   "PPSA99784/abookscan.elf"
+  ]
+ },
+ "https://github.com/Yahballon/PS5_Ebook_Reader/releases/download/ebook-reader-v0.2.6/PPSA99741.zip": {
+  "kind": "app",
+  "title_id": "PPSA99741",
+  "installed_size": 26520916,
+  "elfs": [
+   "PPSA99741/bookscan.elf"
+  ]
+ },
+ "https://github.com/Yahballon/PS5_StandbyClock/releases/download/v0.1.2/PPSA99876.zip": {
+  "kind": "app",
+  "title_id": "PPSA99876",
+  "installed_size": 32898935,
+  "elfs": []
+ },
+ "https://github.com/ZiZc3/Hydroid/releases/download/1.0.1/PPSA26371.-.Geometry.Dash.Lite.zip": {
+  "kind": "app",
+  "title_id": "PPSA26371",
+  "installed_size": 129137342,
+  "elfs": []
+ },
+ "https://github.com/ZiZc3/Infinity-Blade-PS5/releases/download/1.0.0/PPSA26381.-.Infinity.Blade.III.zip": {
+  "kind": "app",
+  "title_id": "PPSA26381",
+  "installed_size": 131031176,
+  "elfs": []
+ },
+ "https://github.com/ZiZc3/Infinity-Blade-PS5/releases/download/1.0.0/PPSA26382.-.Infinity.Blade.II.zip": {
+  "kind": "app",
+  "title_id": "PPSA26382",
+  "installed_size": 131039602,
+  "elfs": []
+ },
+ "https://github.com/ZiZc3/Infinity-Blade-PS5/releases/download/1.0.0/PPSA26383.-.Infinity.Blade.zip": {
+  "kind": "app",
+  "title_id": "PPSA26383",
+  "installed_size": 131092271,
+  "elfs": []
+ },
+ "https://github.com/ZiZc3/LiveShell/releases/download/v1.7.0/LiveShell-Converter.zip": null,
+ "https://github.com/ZiZc3/LiveShell/releases/download/v1.7.0/LiveShell-Tile-Showcase.zip": null,
+ "https://github.com/ZiZc3/Ruffle-Flash-PS5/releases/download/v1.3.0/PPSA68091.zip": {
+  "kind": "app",
+  "title_id": "PPSA68091",
+  "installed_size": 58535437,
+  "elfs": []
+ },
+ "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/PPSA38500-XML.zip": null,
+ "https://github.com/ZiZc3/VLC/releases/download/v0.6.1/PPSA85300.zip": {
+  "kind": "app",
+  "title_id": "PPSA85300",
+  "installed_size": 102417728,
+  "elfs": []
+ },
+ "https://github.com/ZiZc3/XPSemu/releases/download/v3.6/PPSA97358-EvoX.zip": {
+  "kind": "app",
+  "title_id": "PPSA97358",
+  "installed_size": 56319762,
+  "elfs": [
+   "PPSA97358/wbwriter.elf"
+  ]
+ },
+ "https://github.com/ZiZc3/XPSemu/releases/download/v3.6/PPSA97358.zip": {
+  "kind": "app",
+  "title_id": "PPSA97358",
+  "installed_size": 56311794,
+  "elfs": [
+   "PPSA97358/wbwriter.elf"
+  ]
+ },
+ "https://github.com/abasow/onix-hub/releases/download/v18/PPSA01959.zip": {
+  "kind": "app",
+  "title_id": "PPSA01959",
+  "installed_size": 70435229,
+  "elfs": [
+   "PPSA01959/browser-capture.elf",
+   "PPSA01959/lapy.elf",
+   "PPSA01959/onix-hub.elf",
+   "PPSA01959/pkg-installer.elf",
+   "PPSA01959/rar-extract.elf",
+   "PPSA01959/relauncher.elf",
+   "PPSA01959/updater.elf"
+  ]
+ },
+ "https://github.com/abcde6543/PS5-NTFS-BROWSER/releases/download/v1.4.0/ntfs-browser-v1.4.0.zip": {
+  "kind": "payloads",
+  "installed_size": 410288,
+  "elfs": [
+   "ntfs-browser-v1.4.0/ntfs-browser.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/abhi245y/PS5LM-Plus/releases/download/v0.8.4/ps5lm-plus-v0.8.4.zip": {
+  "kind": "app",
+  "title_id": "PPSA99581",
+  "installed_size": 130048154,
+  "elfs": [
+   "PPSA99581/payloads/ps5-exporter.elf"
+  ]
+ },
+ "https://github.com/abhi245y/dcord/releases/download/v0.8.2-alpha.1/dcord-app-v0.8.2-alpha.1.zip": {
+  "kind": "app",
+  "title_id": "PPSA99072",
+  "installed_size": 90028284,
+  "elfs": [
+   "PPSA99072/assets/controller-audio.elf",
+   "PPSA99072/assets/dcord-capture.elf",
+   "PPSA99072/assets/dcord-overlay-restart.elf",
+   "PPSA99072/assets/dcord-overlay.elf",
+   "PPSA99072/assets/dcord.elf",
+   "PPSA99072/assets/ps5-discord.elf"
+  ]
+ },
+ "https://github.com/abhi245y/spot5/releases/download/v1.1.0/PPSA99061.zip": {
+  "kind": "app",
+  "title_id": "PPSA99061",
+  "installed_size": 36083589,
+  "elfs": [
+   "PPSA99061/assets/mdns-helper.elf"
+  ]
+ },
+ "https://github.com/ansidium/nanoDNS-Desktop/releases/download/v0.2.1/nanoDNS-Desktop-0.2.1-source.zip": null,
+ "https://github.com/ansidium/nanoDNS-Desktop/releases/download/v0.2.1/nanoDNS-Desktop-0.2.1-windows-x64.zip": null,
+ "https://github.com/axotk1k1/hdrezka-ps5/releases/download/v1.0.7/PPSA99380-v1.0.7.zip": {
+  "kind": "app",
+  "title_id": "PPSA99380",
+  "installed_size": 110264903,
+  "elfs": []
+ },
+ "https://github.com/barisyild/airpsx/releases/download/0.19/airpsx.zip": {
+  "kind": "payloads",
+  "installed_size": 15695516,
+  "elfs": [
+   "airpsx/airpsx.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/bilawalriaz/nuvio-ps5-homebrew/releases/download/v0.1.0-alpha.7/PPSA99997.zip": {
+  "kind": "app",
+  "title_id": "PPSA99997",
+  "installed_size": 62879600,
+  "elfs": []
+ },
+ "https://github.com/bilawalriaz/nuvio-ps5-homebrew/releases/download/v0.1.0-alpha.7/nuvio-ps5-0.1.0-alpha.7.zip": null,
+ "https://github.com/bizkut/SavageWindRecomp/releases/download/ps5-v0.2.1/SavageWind-PS5-ps5-v0.2.1.zip": {
+  "kind": "app",
+  "title_id": "PPSA90212",
+  "installed_size": 183701011,
+  "elfs": [
+   "PPSA90212/storagebroker.elf",
+   "storagebroker.elf"
+  ]
+ },
+ "https://github.com/bizkut/ps5-forever/releases/download/01.000.024/PPSA99030.zip": {
+  "kind": "app",
+  "title_id": "PPSA99030",
+  "installed_size": 1211983298,
+  "elfs": [
+   "PPSA99030/wine-title/addon-worker.elf",
+   "PPSA99030/wine-title/writebroker.elf"
+  ]
+ },
+ "https://github.com/boazvdwansem/ps5-debugger/releases/download/1.0.2/android-apk.zip": null,
+ "https://github.com/boazvdwansem/ps5-debugger/releases/download/1.0.2/desktop-linux.zip": null,
+ "https://github.com/boazvdwansem/ps5-debugger/releases/download/1.0.2/desktop-macos.zip": null,
+ "https://github.com/boazvdwansem/ps5-debugger/releases/download/1.0.2/desktop-windows.zip": null,
+ "https://github.com/bornaradusin/Emby5/releases/download/1.3.6/Emby5-1.3.6.zip": {
+  "kind": "app",
+  "title_id": "PPSA99515",
+  "installed_size": 68224181,
+  "elfs": []
+ },
+ "https://github.com/bornaradusin/Home5/releases/download/1.1.0-shortcuts-test4/Home5-1.1.0-shortcuts-test4-source.zip": null,
+ "https://github.com/bornaradusin/Home5/releases/download/1.1.0-shortcuts-test4/PPSA11019-test.zip": {
+  "kind": "app",
+  "title_id": "PPSA11019",
+  "installed_size": 21243631,
+  "elfs": []
+ },
+ "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test5/PPSA11018-test.zip": {
+  "kind": "app",
+  "title_id": "PPSA11018",
+  "installed_size": 940945346,
+  "elfs": [
+   "PPSA11018/lapy.elf",
+   "PPSA11018/pc5child.elf"
+  ]
+ },
+ "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test5/PPSA11018-update.zip": {
+  "kind": "app",
+  "title_id": "PPSA11018",
+  "installed_size": 40318196,
+  "elfs": []
+ },
+ "https://github.com/bornaradusin/ProsperoRadio/releases/download/01.000.010/PPSA99001.zip": {
+  "kind": "app",
+  "title_id": "PPSA99001",
+  "installed_size": 54348633,
+  "elfs": [
+   "PPSA99001/lapy.elf",
+   "PPSA99001/self-updater.elf"
+  ]
+ },
+ "https://github.com/bps2414/lineup/releases/download/v2.0.1/Lineup-2.0.1.zip": {
+  "kind": "app",
+  "title_id": "PPSA99077",
+  "installed_size": 45315213,
+  "elfs": [
+   "PPSA99077/browser-capture.elf",
+   "PPSA99077/lapy.elf",
+   "PPSA99077/lineupd.elf",
+   "PPSA99077/pkg-installer.elf",
+   "PPSA99077/rar-extract.elf",
+   "PPSA99077/relauncher.elf"
+  ]
+ },
+ "https://github.com/brinza666/movian_ps5/releases/download/playback-test-v64/PPSA99456-v64.zip": {
+  "kind": "app",
+  "title_id": "PPSA99456",
+  "installed_size": 15248381,
+  "elfs": [
+   "PPSA99456/lapy.elf"
+  ]
+ },
+ "https://github.com/bucanero/save-decrypters/releases/download/e9f81c1f/build-e9f81c1f-macos.zip": null,
+ "https://github.com/bucanero/save-decrypters/releases/download/e9f81c1f/build-e9f81c1f-ubuntu.zip": null,
+ "https://github.com/bucanero/save-decrypters/releases/download/e9f81c1f/build-e9f81c1f-win32.zip": null,
+ "https://github.com/bucanero/save-decrypters/releases/download/e9f81c1f/build-e9f81c1f-win64.zip": null,
+ "https://github.com/bystritskiy/rePOP-ps5/releases/download/01.005.000/PPSA99023-01.005.000.zip": {
+  "kind": "app",
+  "title_id": "PPSA99023",
+  "installed_size": 56005930,
+  "elfs": []
+ },
+ "https://github.com/bystritskiy/reUndr-ps5/releases/download/01.003.000/PPSA99025-01.003.000.zip": {
+  "kind": "app",
+  "title_id": "PPSA99025",
+  "installed_size": 156094921,
+  "elfs": []
+ },
+ "https://github.com/bystritskiy/speedbreaker-ps5/releases/download/01.000.004/PPSA90505.zip": {
+  "kind": "app",
+  "title_id": "PPSA90505",
+  "installed_size": 142383125,
+  "elfs": []
+ },
+ "https://github.com/bystritskiy/xerenge-ps5/releases/download/01.001.000/Xerenge-PS5-01.001.000.zip": {
+  "kind": "app",
+  "title_id": "PPSA92006",
+  "installed_size": 63044249,
+  "elfs": []
+ },
+ "https://github.com/cobanov/PS5LM/releases/download/v0.11.0/ps5lm-app-v0.11.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA99575",
+  "installed_size": 130903970,
+  "elfs": [
+   "PPSA99575/payloads/ps5-exporter.elf",
+   "PPSA99575/payloads/ps5lm-ftpsrv.elf"
+  ]
+ },
+ "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.19/PS5-KBM-Bridge-v0.19.zip": null,
+ "https://github.com/cpypwn/elf2jb/releases/download/v0.1.6/elf2jb-v0.1.6.zip": {
+  "kind": "payloads",
+  "installed_size": 24511296,
+  "elfs": [
+   "elf2jb-host.elf",
+   "elf2jb-open-browser.elf",
+   "pages/elf2jb-host.elf",
+   "payload-manager/elf2jb-host.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.22/ezremote-client.zip": {
+  "kind": "payloads",
+  "installed_size": 162028395,
+  "elfs": [
+   "ezremote-client/ezremote-dpi.elf",
+   "ezremote-client/ezremote-loader.elf",
+   "ezremote-client/ezremote-server.elf",
+   "ezremote-client/ezremote_client.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/damiantw/PS5_Shipwright/releases/download/01.000.001/PPSA99320.zip": {
+  "kind": "app",
+  "title_id": "PPSA99320",
+  "installed_size": 104957936,
+  "elfs": []
+ },
+ "https://github.com/damiantw/sfiii-ps5/releases/download/v1.0.0/PPSA93303.zip": {
+  "kind": "app",
+  "title_id": "PPSA93303",
+  "installed_size": 44468869,
+  "elfs": []
+ },
+ "https://github.com/dantaipan/PS64/releases/download/01.000.007/PPSA06464.zip": {
+  "kind": "app",
+  "title_id": "PPSA06464",
+  "installed_size": 35850031,
+  "elfs": []
+ },
+ "https://github.com/darkxex/Apotris-PS5/releases/download/v1.0.0/PPSA98513.zip": {
+  "kind": "app",
+  "title_id": "PPSA98513",
+  "installed_size": 48990010,
+  "elfs": [
+   "PPSA98513/lapy.elf"
+  ]
+ },
+ "https://github.com/darkxex/DevilutionXPS5/releases/download/ps5-v1.0.0/DevilutionX-PS5-1.0.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA98514",
+  "installed_size": 50806545,
+  "elfs": [
+   "PPSA98514/lapy.elf"
+  ]
+ },
+ "https://github.com/darkxex/DevilutionXPS5/releases/download/ps5-v1.0.0/FAKE00001.zip": {
+  "kind": "app",
+  "title_id": "FAKE00001",
+  "installed_size": 50806545,
+  "elfs": [
+   "FAKE00001/lapy.elf"
+  ]
+ },
+ "https://github.com/darkxex/FFTARecomp-PS5/releases/download/ps5-v1.0.0/PPSA98512.zip": {
+  "kind": "app",
+  "title_id": "PPSA98512",
+  "installed_size": 47771075,
+  "elfs": [
+   "PPSA98512/lapy.elf"
+  ]
+ },
+ "https://github.com/darkxex/PS5_Celeste/releases/download/1.00/PPSA59322.zip": {
+  "kind": "app",
+  "title_id": "PPSA59322",
+  "installed_size": 56255103,
+  "elfs": []
+ },
+ "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.122/PPSA99000.zip": {
+  "kind": "app",
+  "title_id": "PPSA99000",
+  "installed_size": 85751903,
+  "elfs": [
+   "PPSA99000/lapy.elf",
+   "PPSA99000/self-updater.elf",
+   "PPSA99000/store-worker.elf"
+  ]
+ },
+ "https://github.com/darkxex/ReKHCom-PS5/releases/download/ps5-v1.0.6/PPSA98511.zip": {
+  "kind": "app",
+  "title_id": "PPSA98511",
+  "installed_size": 61914949,
+  "elfs": [
+   "PPSA98511/lapy.elf"
+  ]
+ },
+ "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.6/PPSA98510.zip": {
+  "kind": "app",
+  "title_id": "PPSA98510",
+  "installed_size": 74126660,
+  "elfs": [
+   "PPSA98510/lapy.elf"
+  ]
+ },
+ "https://github.com/desstannsoftware/ps5-pkg-folderizer/releases/download/01.101.000/PPSA99180.zip": {
+  "kind": "app",
+  "title_id": "PPSA99180",
+  "installed_size": 111889575,
+  "elfs": [
+   "PPSA99180/payload/folderizer-broadcast.elf",
+   "PPSA99180/payload/folderizer-engine.elf",
+   "PPSA99180/payload/folderizer-ftpsrv.elf",
+   "PPSA99180/payload/folderizer-helper.elf",
+   "PPSA99180/payload/folderizer-livejpeg.elf",
+   "PPSA99180/payload/folderizer-runtime.elf"
+  ]
+ },
+ "https://github.com/desstannsoftware/pscord/releases/download/v01.000.010/PPSA99190.zip": {
+  "kind": "app",
+  "title_id": "PPSA99190",
+  "installed_size": 71096021,
+  "elfs": [
+   "PPSA99190/payload/folderizer-helper.elf"
+  ]
+ },
+ "https://github.com/dmzebro/PS5_RPCS3/releases/download/release/PPSA42674.zip": {
+  "kind": "app",
+  "title_id": "PPSA42674",
+  "installed_size": 596459438,
+  "elfs": []
+ },
+ "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v1.002.064/LostOdyssey-PS5-ShaderCacheBuilder.zip": null,
+ "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v1.002.064/LostOdyssey-PS5.zip": {
+  "kind": "app",
+  "title_id": "PPSA99212",
+  "installed_size": 129510069,
+  "elfs": []
+ },
+ "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/ShadowMountPlus_1.7beta12.zip": {
+  "kind": "payloads",
+  "installed_size": 4560143,
+  "elfs": [
+   "shadowmountplus.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/drakmor/ampr_emu/releases/download/0.4.2.1/ampr-emu-0.4.2.1-fix.zip": null,
+ "https://github.com/drakmor/dlc_emu/releases/download/0.3/dlc_emu_0.3.zip": null,
+ "https://github.com/drakmor/fan_target/releases/download/0.1/fan-target.zip": {
+  "kind": "payloads",
+  "installed_size": 580185,
+  "elfs": [
+   "fan_target_65c.elf",
+   "fan_target_70c.elf",
+   "fan_target_75c.elf",
+   "fan_target_80c.elf",
+   "fan_target_85c.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/eladharels/PS5-NetDis/releases/download/v1.0.0/NetDis-v1.0.0.zip": {
+  "kind": "payloads",
+  "installed_size": 390331,
+  "elfs": [
+   "NetDis.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/eladharels/ps5-60FPS/releases/download/v1.0.0/fps60-v1.0.0.zip": {
+  "kind": "payloads",
+  "installed_size": 466509,
+  "elfs": [
+   "fps60.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Porpoise-5.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA99764",
+  "installed_size": 88401226,
+  "elfs": [
+   "PPSA99764/assets/forwarder/home-launcher.elf"
+  ]
+ },
+ "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Source-Code-Porpoise-5.0.zip": null,
+ "https://github.com/exFAT2AMPR/exfat2ampr/releases/download/v1.104/PPSA99272-folder.zip": {
+  "kind": "app",
+  "title_id": "PPSA99272",
+  "installed_size": 13501228,
+  "elfs": [
+   "PPSA99272/assets/exfat2ampr.elf"
+  ]
+ },
+ "https://github.com/exFAT2AMPR/exfat2ampr/releases/download/v1.104/exfat2ampr_v1.104.zip": {
+  "kind": "payloads",
+  "installed_size": 1739136,
+  "elfs": [
+   "exfat2ampr.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/felipemelchior/driftcheck5/releases/download/01.000.000/PPSA98766.zip": {
+  "kind": "app",
+  "title_id": "PPSA98766",
+  "installed_size": 1375214,
+  "elfs": []
+ },
+ "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-app-v0.8.2.zip": {
+  "kind": "app",
+  "title_id": "PPSA99594",
+  "installed_size": 106027466,
+  "elfs": [
+   "PPSA99594/assets/alembic.elf"
+  ]
+ },
+ "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-v0.8.2-windows-x64.zip": null,
+ "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-v0.8.2.zip": null,
+ "https://github.com/futurepr0n/PSteroid5/releases/download/01.004.002/PPSA77305.zip": {
+  "kind": "app",
+  "title_id": "PPSA77305",
+  "installed_size": 35809640,
+  "elfs": []
+ },
+ "https://github.com/futurepr0n/PSteroid5/releases/download/01.004.002/PSteroid5-source.zip": null,
+ "https://github.com/gmorb/source-port-ps5/releases/download/v0.1.4-alpha/PPSA20040.zip": {
+  "kind": "app",
+  "title_id": "PPSA20040",
+  "installed_size": 114620862,
+  "elfs": []
+ },
+ "https://github.com/griches/JamesPond2RobocodRecomp/releases/download/v1.0.4/JamesPond2-Windows-1.0.4.zip": null,
+ "https://github.com/griches/PS5_ArtSwap/releases/download/v1.4.0/PS5_ArtSwap-v1.4.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA99318",
+  "installed_size": 73949780,
+  "elfs": [
+   "PPSA99318/artswapd.elf"
+  ]
+ },
+ "https://github.com/griches/PS5_Burnout3/releases/download/v0.2.2/Burnout3-PS5-0.2.2.zip": {
+  "kind": "app",
+  "title_id": "PPSA99316",
+  "installed_size": 93837457,
+  "elfs": []
+ },
+ "https://github.com/griches/PS5_DevilutionX/releases/download/v0.1.0/DevilutionX-PS5-v0.1.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA99308",
+  "installed_size": 62356890,
+  "elfs": []
+ },
+ "https://github.com/griches/PS5_Doom3/releases/download/v1.0/Doom3BFG-PS5-v1.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA99313",
+  "installed_size": 78694508,
+  "elfs": []
+ },
+ "https://github.com/griches/PS5_Dusklight/releases/download/v1.0.0/Dusklight-PS5-v1.0.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA99305",
+  "installed_size": 87572915,
+  "elfs": []
+ },
+ "https://github.com/griches/PS5_EternalDarkness/releases/download/v0.9.5/EternalDarkness-PS5-0.9.5.zip": {
+  "kind": "app",
+  "title_id": "PPSA99314",
+  "installed_size": 116998386,
+  "elfs": []
+ },
+ "https://github.com/griches/PS5_GeometryWars2/releases/download/v1.0.0/GeometryWars2-PS5-1.0.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA99322",
+  "installed_size": 47968973,
+  "elfs": []
+ },
+ "https://github.com/griches/PS5_Ghostship/releases/download/v1.0.1/Mario64-PS5-v1.0.1.zip": {
+  "kind": "app",
+  "title_id": "PPSA99310",
+  "installed_size": 67160883,
+  "elfs": []
+ },
+ "https://github.com/griches/PS5_Quake3e/releases/download/v1.4.0/Quake3-PS5-v1.4.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA99319",
+  "installed_size": 44343245,
+  "elfs": []
+ },
+ "https://github.com/griches/PS5_Sunshine/releases/download/v0.10.0/Sunshine-PS5-v0.10.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA99312",
+  "installed_size": 49841329,
+  "elfs": []
+ },
+ "https://github.com/griches/PS5_SwitchWaker/releases/download/v1.0.3/WindWaker-PS5-v1.0.3.zip": {
+  "kind": "app",
+  "title_id": "PPSA99309",
+  "installed_size": 105543136,
+  "elfs": []
+ },
+ "https://github.com/hexreaper711/HixFlix/releases/download/v1.0.5/HixFlix-v1.0.5.zip": {
+  "kind": "app",
+  "title_id": "PPSA71420",
+  "installed_size": 102927350,
+  "elfs": []
+ },
+ "https://github.com/heydemoura/EglantinePS5/releases/download/v1.000.004/EglantinePS5-v1.000.004.zip": {
+  "kind": "app",
+  "title_id": "PPSA98515",
+  "installed_size": 119977376,
+  "elfs": [
+   "PPSA98515/lapy.elf",
+   "PPSA98515/self-updater.elf"
+  ]
+ },
+ "https://github.com/heydemoura/ProsperoEden/releases/download/v1.000.111/ProsperoEden-v1.000.111.zip": {
+  "kind": "app",
+  "title_id": "PPSA99016",
+  "installed_size": 110781905,
+  "elfs": [
+   "PPSA99016/lapy.elf",
+   "PPSA99016/self-updater.elf"
+  ]
+ },
+ "https://github.com/heydemoura/ps5-forwarder-manager/releases/download/00.001.006/PPSA99930.zip": {
+  "kind": "app",
+  "title_id": "PPSA99930",
+  "installed_size": 58805057,
+  "elfs": [
+   "PPSA99930/assets/launcher/fwd-launcher.elf",
+   "PPSA99930/lapy.elf"
+  ]
+ },
+ "https://github.com/jmelovich/Steam-Link-PS5/releases/download/v1.2.0/PPSA99350.zip": {
+  "kind": "app",
+  "title_id": "PPSA99350",
+  "installed_size": 2873069,
+  "elfs": []
+ },
+ "https://github.com/jstrdev/ps5directo/releases/download/v3.0.1/PS5Directo-3.0.1-Windows.zip": null,
+ "https://github.com/kaizerfcm/iwbtg-remastered-tribute-edition/releases/download/v1.6.6.6-tribute-ps5/IWBTGR-TributeEdition-PS5-PPSA99616.zip": {
+  "kind": "app",
+  "title_id": "PPSA99616",
+  "installed_size": 113311521,
+  "elfs": []
+ },
+ "https://github.com/kasobos67/SwitchPS5/releases/download/1.005.000/SwitchPS5-1.005.000.zip": {
+  "kind": "app",
+  "title_id": "PPSA99009",
+  "installed_size": 160945445,
+  "elfs": [
+   "PPSA99009/lapy.elf"
+  ]
+ },
+ "https://github.com/kauansilvalopes/estante/releases/download/v0.5.8/Estante-v0.5.8-PPSA99841.zip": {
+  "kind": "app",
+  "title_id": "PPSA99841",
+  "installed_size": 45170282,
+  "elfs": []
+ },
+ "https://github.com/kauansilvalopes/trophy/releases/download/v0.1.1/Trophy-Manager-v0.1.1-PPSA99842.zip": {
+  "kind": "app",
+  "title_id": "PPSA99842",
+  "installed_size": 28559881,
+  "elfs": []
+ },
+ "https://github.com/kerrdec97/Game-Catalogue/releases/download/v0.0.4/Game-Catalogue-v0.0.4-Windows-x64.zip": null,
+ "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.5-test11/PS5BackportGUI-0.3.5-test11-macos-arm64.zip": null,
+ "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.5-test11/PS5BackportGUI-0.3.5-test11-macos-x86_64.zip": null,
+ "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.5-test11/licenses.zip": null,
+ "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.3.1/exFAT-Image-Builder-5.3.1-win64-folder.zip": null,
+ "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.3.1/exFAT-Image-Builder-macos-arm64.zip": null,
+ "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.3.1/exFAT-Image-Builder-macos-x86_64.zip": null,
+ "https://github.com/khalifa007/CapyMobile/releases/download/v0.5.0/CapyMobile-00.005.000.zip": {
+  "kind": "app",
+  "title_id": "PPSA92280",
+  "installed_size": 3478656,
+  "elfs": []
+ },
+ "https://github.com/kiikeep/KIK-Trophy/releases/download/v1.3.2/KIK-Trophy-v1.3.2-Source.zip": null,
+ "https://github.com/kiikeep/KIK-Trophy/releases/download/v1.3.2/KIK-Trophy-v1.3.2-Windows-x64.zip": null,
+ "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.13/PatchDL_v0.3.13.zip": {
+  "kind": "payloads",
+  "installed_size": 10521075,
+  "elfs": [
+   "patchdl-ps5.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/kvaps/ProsperoWeb/releases/download/v0.3.1/PRWB00001.zip": {
+  "kind": "app",
+  "title_id": "PRWB00001",
+  "installed_size": 407173297,
+  "elfs": [
+   "PRWB00001/prosperoweb-broker.elf",
+   "PRWB00001/prosperoweb.elf"
+  ]
+ },
+ "https://github.com/kvaps/ProsperoWeb/releases/download/v0.3.1/ProsperoWeb-v0.3.1-data.zip": {
+  "kind": "payloads",
+  "installed_size": 255870779,
+  "elfs": [
+   "prosperoweb/prosperoweb.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/kvaps/syobon-action-ps5/releases/download/01.001.000/PPSA47402.zip": {
+  "kind": "app",
+  "title_id": "PPSA47402",
+  "installed_size": 32002638,
+  "elfs": []
+ },
+ "https://github.com/lavavex/nfs-blackbox-ps5/releases/download/01.000.010/PPSA99403.zip": {
+  "kind": "app",
+  "title_id": "PPSA99403",
+  "installed_size": 697599048,
+  "elfs": [
+   "PPSA99403/lapy.elf",
+   "PPSA99403/store-worker.elf"
+  ]
+ },
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/playden-kit-0.42.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/playden-ps5-0.13.0.zip": {
+  "kind": "app",
+  "title_id": "FAKE77031",
+  "installed_size": 140015680,
+  "elfs": [
+   "FAKE77031/lapy.elf",
+   "FAKE77031/self-update-relaunch.elf",
+   "FAKE77031/title-remover.elf"
+  ]
+ },
+ "https://github.com/lowbit/ps5-doom/releases/download/v1.1.1/PPSA99666.zip": {
+  "kind": "app",
+  "title_id": "PPSA99666",
+  "installed_size": 6450025,
+  "elfs": []
+ },
+ "https://github.com/lowbit/ps5-openrct2/releases/download/v1.0.0/PPSA99728.zip": {
+  "kind": "app",
+  "title_id": "PPSA99728",
+  "installed_size": 102364229,
+  "elfs": []
+ },
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.1.1/PS5Suite-Linux-ARM32.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.1.1/PS5Suite-Linux-ARM64.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.1.1/PS5Suite-Linux-x64.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.1.1/PS5Suite-Windows-ARM64.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.1.1/PS5Suite-macOS-ARM64.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.1.1/PS5Suite-macOS-x64.zip": null,
+ "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.313/PPSA99874.zip": {
+  "kind": "app",
+  "title_id": "PPSA99874",
+  "installed_size": 252449907,
+  "elfs": []
+ },
+ "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.313/client313-openal-source-relink.zip": null,
+ "https://github.com/menfis911/FGG-PlayPods-GUI/releases/download/v0.1.5/FGG-PlayPods-GUI-homebrew-v0.1.5.zip": {
+  "kind": "payloads",
+  "installed_size": 339930,
+  "elfs": [
+   "FGG-PlayPods-GUI/eboot.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/meta/zstd/releases/download/v1.6.0/zstd-v1.6.0-win-arm64.zip": null,
+ "https://github.com/meta/zstd/releases/download/v1.6.0/zstd-v1.6.0-win32.zip": null,
+ "https://github.com/meta/zstd/releases/download/v1.6.0/zstd-v1.6.0-win64.zip": null,
+ "https://github.com/mgoodings/ProsperoWake/releases/download/build-76/ProsperoWake-build-76.zip": {
+  "kind": "app",
+  "title_id": "PPSA99309",
+  "installed_size": 129391440,
+  "elfs": []
+ },
+ "https://github.com/mihawk-99/PS5_MihawkOS/releases/download/v10.0.0-alpha-10/PS5_MihawkOS-v10.0.0-alpha-10.zip": {
+  "kind": "app",
+  "title_id": "PPSA99170",
+  "installed_size": 604497692,
+  "elfs": [
+   "PPSA99170/forwarder/launch.elf",
+   "PPSA99170/forwarder/worker.elf",
+   "PPSA99170/lapy-root-daemon.elf",
+   "PPSA99170/proton-payload-child.elf"
+  ]
+ },
+ "https://github.com/mihawk-99/PS5_RetroArch/releases/download/v4.7.0-beta-4/PS5_RetroArch-v4.7.0-beta-4.zip": {
+  "kind": "app",
+  "title_id": "PPSA99169",
+  "installed_size": 2457339957,
+  "elfs": [
+   "PPSA99169/forwarder/launch.elf",
+   "PPSA99169/lapy-root-daemon.elf",
+   "PPSA99169/webui/ps5-retroarch-webui.elf"
+  ]
+ },
+ "https://github.com/mihawk-99/PS5_vkQuake/releases/download/1.0/PPSA99010.zip": {
+  "kind": "app",
+  "title_id": "PPSA99010",
+  "installed_size": 27770196,
+  "elfs": []
+ },
+ "https://github.com/mortaljinx/Seedee5/releases/download/v1.24/Seedee5-1.24.zip": {
+  "kind": "app",
+  "title_id": "PPSA99142",
+  "installed_size": 65872530,
+  "elfs": []
+ },
+ "https://github.com/mortaljinx/mortalfin/releases/download/1.0.0-beta.5/Mortalfin-1.0.0-beta.5.zip": {
+  "kind": "app",
+  "title_id": "PPSA99141",
+  "installed_size": 88356415,
+  "elfs": []
+ },
+ "https://github.com/mpereiraesaa/prospero-win/releases/download/v0.3.0/prospero-win-v0.3.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA99995",
+  "installed_size": 508274462,
+  "elfs": [
+   "PPSA99995/lapy.elf"
+  ]
+ },
+ "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/PPSA99660.zip": {
+  "kind": "app",
+  "title_id": "PPSA99660",
+  "installed_size": 56351060,
+  "elfs": []
+ },
+ "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/PS5-Install-Helper-v1.0.0.zip": null,
+ "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/PS5-Install-Helper-v1.1.0.zip": null,
+ "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/PS5-Install-Helper-v1.2.0.zip": null,
+ "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/animal-crossing-ps5-2160p60-v1.0.0-linux.zip": null,
+ "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/animal-crossing-ps5-2160p60-v1.0.0-windows.zip": null,
+ "https://github.com/mshivam019/dusklight-ps5/releases/download/ps5-v0.1.0/PPSA99640.zip": {
+  "kind": "app",
+  "title_id": "PPSA99640",
+  "installed_size": 67474426,
+  "elfs": []
+ },
+ "https://github.com/mshivam019/dusklight-ps5/releases/download/ps5-v0.1.0/PS5-Install-Helper-v1.0.0.zip": null,
+ "https://github.com/mshivam019/dusklight-ps5/releases/download/ps5-v0.1.0/PS5-Install-Helper-v1.1.0.zip": null,
+ "https://github.com/mshivam019/dusklight-ps5/releases/download/ps5-v0.1.0/PS5-Install-Helper-v1.2.0.zip": null,
+ "https://github.com/mshivam019/dusklight-ps5/releases/download/ps5-v0.1.0/dusklight-ps5-v0.1.0-linux.zip": null,
+ "https://github.com/mshivam019/dusklight-ps5/releases/download/ps5-v0.1.0/dusklight-ps5-v0.1.0-windows.zip": null,
+ "https://github.com/mshivam019/fh-ps5/releases/download/v0.1.0/Forza-PS5-v0.1.0-setup-linux.zip": null,
+ "https://github.com/mshivam019/fh-ps5/releases/download/v0.1.0/Forza-PS5-v0.1.0-setup-v1.2.0-linux.zip": null,
+ "https://github.com/mshivam019/fh-ps5/releases/download/v0.1.0/Forza-PS5-v0.1.0-setup-v1.3.0.zip": null,
+ "https://github.com/mshivam019/fh-ps5/releases/download/v0.1.0/PPSA99690.zip": {
+  "kind": "app",
+  "title_id": "PPSA99690",
+  "installed_size": 42341475,
+  "elfs": []
+ },
+ "https://github.com/mshivam019/la-ps5/releases/download/v0.1.0/Links-Awakening-PS5-v0.1.0-setup-linux.zip": null,
+ "https://github.com/mshivam019/la-ps5/releases/download/v0.1.0/PPSA99670.zip": {
+  "kind": "app",
+  "title_id": "PPSA99670",
+  "installed_size": 54352100,
+  "elfs": []
+ },
+ "https://github.com/mshivam019/la-ps5/releases/download/v0.1.0/PS5-Install-Helper-v1.0.0.zip": null,
+ "https://github.com/mshivam019/la-ps5/releases/download/v0.1.0/PS5-Install-Helper-v1.1.0.zip": null,
+ "https://github.com/mshivam019/la-ps5/releases/download/v0.1.0/PS5-Install-Helper-v1.2.0.zip": null,
+ "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.1/PPSA99630.zip": {
+  "kind": "app",
+  "title_id": "PPSA99630",
+  "installed_size": 131344206,
+  "elfs": []
+ },
+ "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.1/PS5-Install-Helper-v1.0.0.zip": null,
+ "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.1/PS5-Install-Helper-v1.1.0.zip": null,
+ "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.1/PS5-Install-Helper-v1.2.0.zip": null,
+ "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.1/morrowind-ps5-1080p-v1.0.1-linux.zip": null,
+ "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.1/morrowind-ps5-1080p-v1.0.1-windows.zip": null,
+ "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.0/Naruto-PS5-v0.1.0-setup-linux.zip": null,
+ "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.0/Naruto-PS5-v0.1.0-setup-v1.2.0-linux.zip": null,
+ "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.0/Naruto-PS5-v0.1.0-setup-v1.3.0.zip": null,
+ "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.0/PPSA99680.zip": {
+  "kind": "app",
+  "title_id": "PPSA99680",
+  "installed_size": 34859408,
+  "elfs": []
+ },
+ "https://github.com/mshivam019/oot64-ps5/releases/download/v1.2.0/PPSA99620.zip": {
+  "kind": "app",
+  "title_id": "PPSA99620",
+  "installed_size": 81486773,
+  "elfs": []
+ },
+ "https://github.com/mshivam019/oot64-ps5/releases/download/v1.2.0/PS5-Install-Helper-v1.0.0.zip": null,
+ "https://github.com/mshivam019/oot64-ps5/releases/download/v1.2.0/PS5-Install-Helper-v1.1.0.zip": null,
+ "https://github.com/mshivam019/oot64-ps5/releases/download/v1.2.0/PS5-Install-Helper-v1.2.0.zip": null,
+ "https://github.com/mshivam019/oot64-ps5/releases/download/v1.2.0/soh-ps5-2160p120-camera-controls-v1.2.0-linux.zip": null,
+ "https://github.com/mshivam019/oot64-ps5/releases/download/v1.2.0/soh-ps5-2160p120-camera-controls-v1.2.0-windows.zip": null,
+ "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.0/PPSA99621.zip": {
+  "kind": "app",
+  "title_id": "PPSA99621",
+  "installed_size": 71757013,
+  "elfs": []
+ },
+ "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.0/PS5-Install-Helper-v1.0.0.zip": null,
+ "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.0/PS5-Install-Helper-v1.1.0.zip": null,
+ "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.0/PS5-Install-Helper-v1.2.0.zip": null,
+ "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.0/tmm-ps5-2160p120-v1.1.0-camera-controls-linux.zip": null,
+ "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.0/tmm-ps5-2160p120-v1.1.0-camera-controls-windows.zip": null,
+ "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.2/PPSA99641.zip": {
+  "kind": "app",
+  "title_id": "PPSA99641",
+  "installed_size": 28139743,
+  "elfs": []
+ },
+ "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.2/PS5-Install-Helper-v1.0.0.zip": null,
+ "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.2/PS5-Install-Helper-v1.1.0.zip": null,
+ "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.2/PS5-Install-Helper-v1.2.0.zip": null,
+ "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.2/Wind-Waker-HD-PS5-v0.1.2-setup.zip": null,
+ "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.2/Wind-Waker-HD-PS5-v0.1.2-source-setup.zip": null,
+ "https://github.com/mucahidkambur/EglantinePS5/releases/download/v1.000.000/EglantinePS5-v1.000.000.zip": {
+  "kind": "app",
+  "title_id": "PPSA98515",
+  "installed_size": 113558981,
+  "elfs": [
+   "PPSA98515/lapy.elf",
+   "PPSA98515/self-updater.elf"
+  ]
+ },
+ "https://github.com/n0llptr/Playstation-5-Save-Mounter/releases/download/v2.0.1/save-mounter.zip": null,
+ "https://github.com/niakw/ProsperoEden-Encore/releases/download/test-ns1-fix-0.1/Eden-Encore-PS5-FTP-PPSA99008.zip": {
+  "kind": "app",
+  "title_id": "PPSA99008",
+  "installed_size": 240741126,
+  "elfs": [
+   "PPSA99008/sandbox-elevator.elf",
+   "PPSA99008/self-updater.elf"
+  ]
+ },
+ "https://github.com/nikay99/PS5MG/releases/download/v0.2.4/PPSA99577.zip": {
+  "kind": "app",
+  "title_id": "PPSA99577",
+  "installed_size": 113975333,
+  "elfs": []
+ },
+ "https://github.com/nileshchakraborty/AstraPlay/releases/download/v2.12.37/AstraPlay-Linux-aarch64.zip": null,
+ "https://github.com/nileshchakraborty/AstraPlay/releases/download/v2.12.37/AstraPlay-Linux-x86_64.zip": null,
+ "https://github.com/nileshchakraborty/AstraPlay/releases/download/v2.12.37/AstraPlay-macOS-arm64.zip": null,
+ "https://github.com/nileshchakraborty/AstraPlay/releases/download/v2.12.37/AstraPlay-macOS-x86_64.zip": null,
+ "https://github.com/nileshchakraborty/AstraPlay/releases/download/v2.12.37/AstraPlay-macOS.zip": null,
+ "https://github.com/nileshchakraborty/AstraPlay/releases/download/v2.12.37/astraplay-windows-arm64.zip": null,
+ "https://github.com/nileshchakraborty/AstraPlay/releases/download/v2.12.37/astraplay-windows-x64.zip": null,
+ "https://github.com/overdriveps5/overdrive-releases/releases/download/v0.2.5/Overdrive-PPSA99058.exfat.zip": null,
+ "https://github.com/overdriveps5/overdrive-releases/releases/download/v0.2.5/Overdrive-PPSA99058.zip": {
+  "kind": "app",
+  "title_id": "PPSA99058",
+  "installed_size": 53690850,
+  "elfs": [
+   "PPSA99058/browser-capture.elf",
+   "PPSA99058/lapy.elf",
+   "PPSA99058/pkg-installer.elf",
+   "PPSA99058/rar-extract.elf",
+   "PPSA99058/relauncher.elf"
+  ]
+ },
+ "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
+ "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/PS5Upload-13.1.11-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/PS5Upload-13.1.11-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/PS5Upload-13.1.11-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/PS5Upload-13.1.11-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/PS5Upload-Play-FAKE99261-13.1.11.zip": {
+  "kind": "app",
+  "title_id": "FAKE99261",
+  "installed_size": 50915490,
+  "elfs": []
+ },
+ "https://github.com/premohq/PlayTendoh/releases/download/es-de-1/ES-DE-PS5.zip": null,
+ "https://github.com/ps5-payload-dev/sdk/releases/download/v0.50/ps5-payload-sdk.zip": null,
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/CrispyDoom.zip": {
+  "kind": "payloads",
+  "installed_size": 73037598,
+  "elfs": [
+   "CrispyDoom/crispy-doom-setup.elf",
+   "CrispyDoom/crispy-doom.elf",
+   "CrispyDoom/crispy-heretic-setup.elf",
+   "CrispyDoom/crispy-heretic.elf",
+   "CrispyDoom/crispy-hexen-setup.elf",
+   "CrispyDoom/crispy-hexen.elf",
+   "CrispyDoom/crispy-strife-setup.elf",
+   "CrispyDoom/crispy-strife.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/DevilutionX.zip": {
+  "kind": "payloads",
+  "installed_size": 35614661,
+  "elfs": [
+   "DevilutionX/devilutionx.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/EDuke32.zip": null,
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/FBNeo.zip": {
+  "kind": "payloads",
+  "installed_size": 65435186,
+  "elfs": [
+   "FBNeo/fbneo.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/FFplay.zip": {
+  "kind": "payloads",
+  "installed_size": 41922934,
+  "elfs": [
+   "FFplay/ffplay.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/LakeSnes.zip": {
+  "kind": "payloads",
+  "installed_size": 4933627,
+  "elfs": [
+   "LakeSnes/lakesnes.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/LinkDev.zip": {
+  "kind": "payloads",
+  "installed_size": 6526359,
+  "elfs": [
+   "LinkDev/LinkDev.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/Mari0.zip": null,
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/Mednafen.zip": {
+  "kind": "payloads",
+  "installed_size": 100103869,
+  "elfs": [
+   "Mednafen/mednafen.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/OffAct.zip": {
+  "kind": "payloads",
+  "installed_size": 6531258,
+  "elfs": [
+   "OffAct/OffAct.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/Omnispeak.zip": null,
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/OpenJazz.zip": {
+  "kind": "payloads",
+  "installed_size": 7860072,
+  "elfs": [
+   "OpenJazz/openjazz.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/PKGInstall.zip": {
+  "kind": "payloads",
+  "installed_size": 184120,
+  "elfs": [
+   "PKGInstall/pkg_install.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/SVTplay.zip": {
+  "kind": "payloads",
+  "installed_size": 41868303,
+  "elfs": [
+   "SVTplay/ffplay.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/ScummVM.zip": null,
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/SverigesRadio.zip": {
+  "kind": "payloads",
+  "installed_size": 41863079,
+  "elfs": [
+   "SverigesRadio/ffplay.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/VVVVVV.zip": {
+  "kind": "payloads",
+  "installed_size": 75590666,
+  "elfs": [
+   "VVVVVV/VVVVVV.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/Wolf4SDL.zip": {
+  "kind": "payloads",
+  "installed_size": 10652934,
+  "elfs": [
+   "Wolf4SDL/wolf3d-shareware.elf",
+   "Wolf4SDL/wolf3d.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/YQuake2.zip": null,
+ "https://github.com/quatrixone/ProsperoAI/releases/download/01.007.000/PPSA99004.zip": {
+  "kind": "app",
+  "title_id": "PPSA99004",
+  "installed_size": 191211822,
+  "elfs": [
+   "PPSA99004/lapy.elf",
+   "PPSA99004/self-updater.elf"
+  ]
+ },
+ "https://github.com/ramalhoboss/PlayBridge/releases/download/v1.9.0/PlayBridge-Complete-v1.9.0.zip": null,
+ "https://github.com/ramalhoboss/PlayBridge/releases/download/v1.9.0/PlayBridge-Payload-v1.9.0.zip": {
+  "kind": "payloads",
+  "installed_size": 614315,
+  "elfs": [
+   "PlayBridge-Controller.elf",
+   "PlayBridge.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ramalhoboss/PlayBridge/releases/download/v1.9.0/PlayBridge-Source-v1.9.0.zip": {
+  "kind": "payloads",
+  "installed_size": 7432355,
+  "elfs": [
+   "PlayBridge-1.9.0/PlayBridge-Controller.elf",
+   "PlayBridge-1.9.0/PlayBridge.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ramalhoboss/PlayBridge/releases/download/v1.9.0/PlayBridge-Windows-v1.9.0.zip": null,
+ "https://github.com/ramalhoboss/PlayBridge/releases/download/v1.9.0/Third-party-licenses.zip": null,
+ "https://github.com/rodri0x/ps5-acestream/releases/download/v0.1/ace-stream-ps5-0.1.zip": {
+  "kind": "app",
+  "title_id": "PPSA96879",
+  "installed_size": 20985995,
+  "elfs": [
+   "PPSA96879/acestream.elf"
+  ]
+ },
+ "https://github.com/romanocry/EmuStore-PS5/releases/download/v0.4.0/EmuStore-PS5-v0.4.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA97631",
+  "installed_size": 26154139,
+  "elfs": []
+ },
+ "https://github.com/rpf16rj/flycast-ps5-libretro-core/releases/download/v2026.10.06-run14/flycast-ps5-2026.10.06.zip": null,
+ "https://github.com/s0liton/RommPS/releases/download/dev-build/PPSA76677-dev.zip": {
+  "kind": "app",
+  "title_id": "PPSA76677",
+  "installed_size": 88835315,
+  "elfs": [
+   "PPSA76677/assets/rommps/romm-sync.elf"
+  ]
+ },
+ "https://github.com/saawant12/orbit-play-ps5/releases/download/v0.8.1/OrbitPlay-0.8.1-windows-x64.zip": null,
+ "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/Orbit-Zero-1.9.7-mac-arm64.zip": null,
+ "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/Orbit-Zero-1.9.7-mac-x64.zip": null,
+ "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/Orbit-Zero-1.9.7-win-arm64.zip": null,
+ "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/Orbit-Zero-1.9.7-win-x64.zip": null,
+ "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/PPSA99177.zip": {
+  "kind": "app",
+  "title_id": "PPSA99177",
+  "installed_size": 167198391,
+  "elfs": [
+   "PPSA99177/orbit/orbit_store.elf"
+  ]
+ },
+ "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit-store-1.9.7-source-bundle.zip": null,
+ "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.13.7/EVOPlayer-v0.13.7-PPSA99039.zip": {
+  "kind": "app",
+  "title_id": "PPSA99039",
+  "installed_size": 65922835,
+  "elfs": []
+ },
+ "https://github.com/sainsaji/PS5-Audio-Passthrough-Research/releases/download/01.000.003/PPSA99051.zip": {
+  "kind": "app",
+  "title_id": "PPSA99051",
+  "installed_size": 75093386,
+  "elfs": []
+ },
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/nightly/cyberworld-endless-nightly-portmaster.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/nightly/cyberworld-endless-nightly-web.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/nightly/cyberworld-endless-nightly-windows-x64.zip": null,
+ "https://github.com/seregonwar/MemDBG/releases/download/nightly-20261112-g6e31144/MemDBG-frontend-macos.app.zip": null,
+ "https://github.com/seregonwar/MemDBG/releases/download/nightly-20261112-g6e31144/MemDBG-frontend-macos.zip": null,
+ "https://github.com/seregonwar/MemDBG/releases/download/nightly-20261112-g6e31144/MemDBG-frontend-windows.zip": null,
+ "https://github.com/seregonwar/MemDBG/releases/download/nightly-20261112-g6e31144/MemDBG-ida-gdb-bridge-windows.zip": null,
+ "https://github.com/seregonwar/MemDBG/releases/download/nightly-20261112-g6e31144/MemDBG-x64dbg-plugin.zip": null,
+ "https://github.com/seregonwar/MirrorPSX/releases/download/nightly-20261106-g212f3469f7f7/MirrorPSX-PS5-v10.00.zip": {
+  "kind": "app",
+  "title_id": "PPSA99221",
+  "installed_size": 44468938,
+  "elfs": []
+ },
+ "https://github.com/seregonwar/MirrorPSX/releases/download/nightly-20261106-g212f3469f7f7/MirrorPSX-Windows-preview.zip": null,
+ "https://github.com/seregonwar/PSXTERM/releases/download/nightly-20261124-g75643a5-r45331343568/psxterm-nightly-20261124-g75643a5-r45331343568-windows-x86_64.zip": null,
+ "https://github.com/seregonwar/PkgToolBox/releases/download/v1.5.0/PkgToolBox-macos.zip": null,
+ "https://github.com/shwan-ps5/pulse/releases/download/01.000.001/Pulse-01.000.001.zip": {
+  "kind": "app",
+  "title_id": "PPSA99993",
+  "installed_size": 44450372,
+  "elfs": []
+ },
+ "https://github.com/sinjunyoung/SwitchForge/releases/download/v2.1.0/SwitchForge.zip": null,
+ "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-Windows-x64.zip": null,
+ "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-source.zip": null,
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.6.0/FAKE86921.zip": {
+  "kind": "app",
+  "title_id": "FAKE86921",
+  "installed_size": 83714234,
+  "elfs": []
+ },
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.6.0/FAKE86922.zip": {
+  "kind": "app",
+  "title_id": "FAKE86922",
+  "installed_size": 45653323,
+  "elfs": []
+ },
+ "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.76/PPSA86920.zip": {
+  "kind": "app",
+  "title_id": "PPSA86920",
+  "installed_size": 10483431,
+  "elfs": []
+ },
+ "https://github.com/sweenyxsky-oss/ps5-library-browser/releases/download/v0.5.1/ps5-library-browser_v0.5.1.zip": null,
+ "https://github.com/tertiumndatur/ps5-cloud-play/releases/download/v1.0.1/CloudPlay-PS5.zip": {
+  "kind": "app",
+  "title_id": "PPSA99600",
+  "installed_size": 37142109,
+  "elfs": []
+ },
+ "https://github.com/thelinkin3000/SlipstreamCE/releases/download/build-144/halo-android-debug.zip": null,
+ "https://github.com/thelinkin3000/SlipstreamCE/releases/download/build-144/halo-android-release.zip": null,
+ "https://github.com/thelinkin3000/SlipstreamCE/releases/download/build-144/halo-ps5-debug.zip": {
+  "kind": "app",
+  "title_id": "PPSA99500",
+  "installed_size": 60958775,
+  "elfs": [
+   "PPSA99500/halo_guest.elf"
+  ]
+ },
+ "https://github.com/thelinkin3000/SlipstreamCE/releases/download/build-144/halo-ps5-release.zip": {
+  "kind": "app",
+  "title_id": "PPSA99500",
+  "installed_size": 61009087,
+  "elfs": [
+   "PPSA99500/halo_guest.elf"
+  ]
+ },
+ "https://github.com/thelinkin3000/SlipstreamCE/releases/download/build-144/halo-switch-debug.zip": {
+  "kind": "payloads",
+  "installed_size": 37682945,
+  "elfs": [
+   "halo_guest.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/thelinkin3000/SlipstreamCE/releases/download/build-144/halo-switch-release.zip": {
+  "kind": "payloads",
+  "installed_size": 37654985,
+  "elfs": [
+   "halo_guest.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/thelinkin3000/SlipstreamCE/releases/download/build-144/slipstreamce-android-debug.zip": null,
+ "https://github.com/thelinkin3000/SlipstreamCE/releases/download/build-144/slipstreamce-android-release.zip": null,
+ "https://github.com/thesmokesession-bit/perfect-eye/releases/download/v1.4.1/PerfectEye-1.4.1.zip": null,
+ "https://github.com/tsuramatsu1/Vita3K-PS5/releases/download/alpha/PPSA99300.zip": {
+  "kind": "app",
+  "title_id": "PPSA99300",
+  "installed_size": 76643943,
+  "elfs": []
+ },
+ "https://github.com/tsuramatsu1/psp5/releases/download/v1.000.100/PPSA99131.zip": {
+  "kind": "app",
+  "title_id": "PPSA99131",
+  "installed_size": 126723013,
+  "elfs": []
+ },
+ "https://github.com/viejunerd/Eglantine-PS5-/releases/download/v1.219.029/EglantinePS5-v1.219.029.zip": {
+  "kind": "app",
+  "title_id": "PPSA98515",
+  "installed_size": 116856550,
+  "elfs": [
+   "PPSA98515/lapy.elf",
+   "PPSA98515/self-updater.elf"
+  ]
+ },
+ "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/PS5-Cleanup-1.5.zip": {
+  "kind": "payloads",
+  "installed_size": 32394582,
+  "elfs": [
+   "PS5-Cleanup-1.5/ps5cleanup_v1.5.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/PS5Cleanup_App_1.5.zip": {
+  "kind": "app",
+  "title_id": "PSCL00001",
+  "installed_size": 57067682,
+  "elfs": [
+   "PSCL00001/ps5cleanup.elf"
+  ]
+ },
+ "https://github.com/youss17x/Forgotten-Warrior-PS5/releases/download/v1.3.0/FWRG00001-v1.3.0.zip": {
+  "kind": "app",
+  "title_id": "FWRG00001",
+  "installed_size": 5376626,
+  "elfs": []
+ },
+ "https://github.com/zomavich-netizen/Arcade-PS5/releases/download/v0.2.1/Arcade-v0.2.1-PS5.zip": {
+  "kind": "app",
+  "title_id": "PPSA99984",
+  "installed_size": 353020594,
+  "elfs": []
+ }
+}
