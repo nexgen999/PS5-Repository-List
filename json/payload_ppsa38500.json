@@ -3,6 +3,23 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "lpz-framegen",
+      "name": "LPZ-Framegen",
+      "filename": "lpz_framegen.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.4/lpz_framegen.elf",
+      "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
+      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.4/lpz_framegen.elf",
+      "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
+      "last_update": "2026-12-07",
+      "version": "v1.3.4",
+      "category": "PPSA38500",
+      "checksum": "54c70f0a5ffacb02e5ee70db0d74e5b5532d6145d340924e58ab57699865c635",
+      "author": "Lilpez",
+      "port": 7979,
+      "stars": 581,
+      "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
+    },
+    {
       "id": "ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
       "filename": "ViceTuner_v2.1.0.elf",
@@ -16,7 +33,7 @@
       "checksum": "96fa56c7915721136f6270efa15aefb833fe765363f57b12b42246f78c16a505",
       "author": "HSgod",
       "port": 6160,
-      "stars": 766,
+      "stars": 772,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -32,7 +49,7 @@
       "category": "PPSA38500",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1244,
+      "stars": 1250,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -48,7 +65,7 @@
       "category": "PPSA38500",
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "author": "Swordpdf",
-      "stars": 621,
+      "stars": 634,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -64,7 +81,7 @@
       "category": "PPSA38500",
       "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
       "author": "Swordpdf",
-      "stars": 621,
+      "stars": 634,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -80,25 +97,8 @@
       "category": "PPSA38500",
       "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
       "author": "Swordpdf",
-      "stars": 621,
+      "stars": 634,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
-    },
-    {
-      "id": "lpz-framegen",
-      "name": "LPZ-Framegen",
-      "filename": "lpz_framegen.elf",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.3/lpz_framegen.elf",
-      "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
-      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.3/lpz_framegen.elf",
-      "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
-      "last_update": "2026-12-03",
-      "version": "v1.3.3",
-      "category": "PPSA38500",
-      "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
-      "author": "Lilpez",
-      "port": 7979,
-      "stars": 578,
-      "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
       "id": "vice-mod-menu-ps5",

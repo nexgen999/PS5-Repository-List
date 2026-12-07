@@ -47,6 +47,7 @@ The project is built around several key components:
 │   ├── repos-config.json      # Source file containing the list of URLs and categories
 │   ├── repos-database.json    # Final database, generated and updated automatically
 │   ├── payload_all.json       # all .elf payloads (Payload Manager catalog)
+│   ├── package_all.json       # zip packages: homebrew apps and zipped payloads (+ package_icons.json)
 │   ├── payload_<category>.json # one catalog per category, e.g. payload_networking-servers.json
 │   └── payload_icons.json     # icon catalog referenced by the payload catalogs
 ├── scripts/
@@ -74,7 +75,8 @@ The web interface is the showcase of the project. It dynamically loads `repos-da
 * **`repos-config.json`**: This is the source file you edit. It defines the **categories** (with their id, name and display color) and the list of **repositories** (GitHub URL and associated category).
 * **`repos-database.json`**: Generated automatically, it contains the enriched information (statistics, latest commits, releases) ready to be displayed by the website.
 * **`payload_all.json`**: Generated automatically from `repos-database.json`. One entry per `.elf` file found in a repository's latest release (name, version, download URL, description, release date, category, SHA-256 checksum, author, icon). Format: [Custom Payload Repositories](https://github.com/itsPLK/ps5-payload-manager/blob/main/CUSTOM_REPOSITORIES.md).
-* **`package_all.json`**: Generated with it. One entry per zip file in a repository's latest release that holds a homebrew app (`kind: "app"`: one folder named by its title ID with `eboot.bin` and `sce_sys/param.json`, to copy to `/data/homebrew`, with `title_id`) or `.elf` payloads (`kind: "payloads"`, with their paths in `elfs`). Each entry carries the zip's `size`, its `installed_size` and, where GitHub gives one, its `checksum`. The zips are not downloaded: only their table of contents is read, and `package-cache.json` remembers what each one was. A catalog of its own, with its icons in `package_icons.json`, so a Payload Manager that only knows `.elf` payloads is never handed a zip.
+* **`package_all.json`**: Generated with it. One entry per zip file in a repository's latest release that holds a homebrew app (`kind: "app"`: one folder named by its title ID with `eboot.bin` and `sce_sys/param.json`, to copy to `/data/homebrew`, with `title_id`) or `.elf` payloads (`kind: "payloads"`, with their paths in `elfs`). Each entry carries the zip's `size`, its `installed_size` and, where GitHub gives one, its `sha256`. The zips are not downloaded: only their table of contents is read, and `package-cache.json` remembers what each one was. A catalog of its own, with its icons in `package_icons.json`, so a Payload Manager that only knows `.elf` payloads is never handed a zip.
+* **`group`**: Every payload and package entry of a repository listed in `repos-config.json` has a `group`, the readable name of its list category (`Fan & cooling`, `Emulators`, `AI`, …), for browsing by topic. `category` stays as it is.
 * **`payload_<category>.json`**: The same entries split into one file per category (`Files & Saves`, `Games`, `Loaders`, `Monitoring & Debugging`, `Networking & Servers`, `System & Jailbreak`, `Utilities & Tools`).
 * **`payload_icons.json`**: Icon catalog (`icons_url` / `icon_key`). Payloads also listed in [ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror) get their original icon, all others the GitHub avatar of the repository owner.
 

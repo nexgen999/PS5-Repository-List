@@ -15,9 +15,10 @@
  *  - package-cache.json          what each zip asset was found to be, so a zip is looked into only once
  *  - payload_icons.json          icon catalog referenced via icons_url / icon_key
  *
- * Icons: original icon from itsPLK/ps5-payloads-mirror when the repo is listed there,
- * otherwise the GitHub avatar of the repo owner (as data URI).
+ * Icons: the repo's own icon from assets/ when OWN_ICONS names one, else the original icon from
+ * itsPLK/ps5-payloads-mirror when the repo is listed there, otherwise the GitHub avatar of the repo owner (as data URI).
  * Category: mirror category when listed there, otherwise mapped from repos-config category.
+ * Group: readable name of the repository's list category in repos-config.json (e.g. "Fan & cooling"), on payloads and packages.
  * Checksum: GitHub asset digest (sha256); else downloaded + hashed, cached via previous payload_all.json.
  * Port: main port the payload listens on, from json/repo-ports.json (curated from the READMEs).
  * Stars: GitHub stars of the repository (from repos-database.json), for sorting.
@@ -78,22 +79,36 @@ const DEFAULT_CATEGORY = 'Utilities & Tools';
 const slug = (s) => String(s).toLowerCase().replace(/\.elf$/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 // Game lists (title ID categories such as PPSA38500) always win over the mirror's category.
 const GAME_CATEGORIES = { 'cat-PPSA38500': 'PPSA38500' };
-// Single repositories with a category of their own choosing, whatever their list or the mirror says
-// (lower-case "owner/repo"). Payload Manager knows "AI" and "Dev & Debug" from 0.7.4.
-const REPO_CATEGORIES = {
-  'cobanov/ps5lm': 'AI',
-  'abhi245y/ps5lm-plus': 'AI',
-  'portablelle/codex-ps5': 'AI',
-  'darkatek7/ps5sd': 'AI',
-  'griches/ps5_devtools': 'Dev & Debug',
-  'seregonwar/memdbg': 'Dev & Debug',
-  'alfizari/ps5debug-studio': 'Dev & Debug',
-};
 const categoryFor = (repo, mirrorEntry) => GAME_CATEGORIES[repo.categoryId] ||
-  REPO_CATEGORIES[String(repo.fullName || '').toLowerCase()] ||
   (mirrorEntry ? mirrorEntry.category : (CATEGORY_MAP[repo.categoryId] || DEFAULT_CATEGORY));
+// Readable name of a repos-config list category, for the `group` field of every catalog entry.
+const GROUPS = {
+  'cat-PS5_Cheat': 'Cheats', 'cat-PS5_Overlay': 'Overlays', 'cat-PS5_Remote': 'Remote control',
+  'cat-ps5-webkit-autoloader': 'WebKit autoloaders', 'cat-ps5_audio_utility': 'Audio', 'cat-ps5_dns': 'DNS',
+  'cat-ps5_emulator': 'Emulators', 'cat-ps5_fan': 'Fan & cooling', 'cat-ps5_file_explorer': 'File managers',
+  'cat-ps5_freeshop': 'Free shops', 'cat-ps5_game_dump': 'Game dumps', 'cat-ps5_hen_loader': 'HEN loaders',
+  'cat-ps5_kstuff': 'kstuff', 'cat-ps5_linux': 'Linux', 'cat-ps5_pad_utility': 'Controllers',
+  'cat-ps5_pkg_tool': 'PKG tools', 'cat-ps5_saves': 'Saves', 'cat-ps5_sdk_debug': 'SDK & debugging',
+  'cat-ps5_server': 'Servers', 'cat-ps5_themes-avatars': 'Themes & avatars', 'cat-ps5_utility': 'Utilities',
+  'cat-ps5_video_player': 'Video players', 'cat-ps5_cloud_gaming': 'Cloud gaming', 'cat-pc-ps5-dev': 'PC dev tools',
+  'cat-pc_apps': 'PC apps', 'cat-PS5_NSW2_Tool': 'Switch 2 tools', 'cat-Recomp': 'Recomp ports', 'cat-ps5_ia': 'AI',
+  'cat-PPSA38500': 'GTA VI'
+};
 const SELF_REPO = 'corgan2222/ps5-payload-manager';
+// Repositories that show their own icon (a PNG in assets/, at most 96x96) instead of the owner's avatar.
+const OWN_ICONS = {
+  'corgan2222/ps5-payload-manager': 'payload-manager-ng.png',
+  'corgan2222/ps-export-bridge': 'ps-export-bridge.png'
+};
 const repoKey = (url) => String(url || '').toLowerCase().split('/').slice(3, 5).join('/');
+// repos-config: "owner/repo" (lower case) -> group name; a repository missing there has no group.
+const groupByRepo = new Map();
+try {
+  for (const r of JSON.parse(fs.readFileSync(path.join(JSON_DIR, 'repos-config.json'), 'utf8')).repos) {
+    if (GROUPS[r.categoryId]) groupByRepo.set(repoKey(r.url), GROUPS[r.categoryId]);
+  }
+} catch { /* no config: no groups */ }
+const groupField = (repo) => (groupByRepo.has(repoKey(repo.htmlUrl)) ? { group: groupByRepo.get(repoKey(repo.htmlUrl)) } : {});
 const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
 
 async function get(url) {
@@ -189,13 +204,17 @@ async function main() {
   const mirror = await loadMirror();
   const payloadIcons = {};
   const avatarKeys = new Map(); // avatar url -> Promise<icon key|null>
-  // Payload Manager NG shows its app icon, not the owner's avatar.
-  const selfIcon = `data:image/png;base64,${fs.readFileSync(path.join(__dirname, '../assets/payload-manager-ng.png')).toString('base64')}`;
   const packageIcons = {}; // the packages' icons, in a file of their own: the payloads' file stays as small as it was
+  const ownIcons = {};
+  for (const [key, file] of Object.entries(OWN_ICONS)) {
+    ownIcons[key] = `data:image/png;base64,${fs.readFileSync(path.join(__dirname, '../assets', file)).toString('base64')}`;
+    if (ownIcons[key].length > MAX_ICON_CHARS) throw new Error(`assets/${file} is too large for an icon`);
+  }
   const iconKeyFor = (repo, mirrorEntry, icons = payloadIcons) => {
-    if (repoKey(repo.htmlUrl) === SELF_REPO) {
-      icons[sha256(selfIcon)] = selfIcon;
-      return Promise.resolve(sha256(selfIcon));
+    const own = ownIcons[repoKey(repo.htmlUrl)];
+    if (own) {
+      icons[sha256(own)] = own;
+      return Promise.resolve(sha256(own));
     }
     if (mirrorEntry && mirror.icons[mirrorEntry.icon_key]) {
       icons[mirrorEntry.icon_key] = mirror.icons[mirrorEntry.icon_key];
@@ -262,6 +281,7 @@ async function main() {
         last_update: (rel.publishedAt || asset.updatedAt || '').slice(0, 10),
         version: rel.tagName,
         category: categoryFor(repo, mirrorEntry),
+        ...groupField(repo),
         checksum,
         author: repo.owner,
         ...(ports[repoKey(repo.htmlUrl)] ? { port: ports[repoKey(repo.htmlUrl)].port } : {}),
@@ -296,7 +316,8 @@ async function main() {
       last_update: (rel.publishedAt || asset.updatedAt || '').slice(0, 10),
       version: rel.tagName,
       category: categoryFor(repo, mirrorEntry),
-      checksum: (asset.digest || '').replace(/^sha256:/, '') || null, // not hashed here: packages are large
+      ...groupField(repo),
+      sha256: (asset.digest || '').replace(/^sha256:/, '') || null, // not hashed here: packages are large
       author: repo.owner,
       ...(ports[repoKey(repo.htmlUrl)] ? { port: ports[repoKey(repo.htmlUrl)].port } : {}),
       ...(Number.isInteger(repo.stars) ? { stars: repo.stars } : {}),
