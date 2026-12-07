@@ -3,6 +3,22 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "pldmgr",
+      "name": "Payload Manager NG",
+      "filename": "pldmgr-ng_v0.7.4.elf",
+      "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.4/pldmgr-ng_v0.7.4.elf",
+      "source": "https://github.com/corgan2222/ps5-payload-manager/releases",
+      "source_direct": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.4/pldmgr-ng_v0.7.4.elf",
+      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
+      "last_update": "2026-12-07",
+      "version": "v0.7.4",
+      "category": "Utilities & Tools",
+      "checksum": "230c16028586635d69daeb7aeaea65678d7ffa24caa5e780cdaa724184b9e41c",
+      "author": "corgan2222",
+      "stars": 1,
+      "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
+    },
+    {
       "id": "ps-export-bridge",
       "name": "ps-export-bridge",
       "filename": "ps5-export-bridge.elf",
@@ -17,7 +33,7 @@
       "author": "corgan2222",
       "port": 9161,
       "stars": 1,
-      "icon_key": "8091abbd1d312a7cc1ec3d4e7244b58eedd6a5454f061e0fac6c181cf5353f95"
+      "icon_key": "08cfbabe6aeb0b8d5c5d7644112466c03c5f8970c7d631d6bd1915531eb07334"
     },
     {
       "id": "hearbridge-ps5",
@@ -52,22 +68,6 @@
       "port": 1000,
       "stars": 25,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
-    },
-    {
-      "id": "pldmgr",
-      "name": "Payload Manager NG",
-      "filename": "pldmgr-ng_v0.7.3.elf",
-      "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.3/pldmgr-ng_v0.7.3.elf",
-      "source": "https://github.com/corgan2222/ps5-payload-manager/releases",
-      "source_direct": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.3/pldmgr-ng_v0.7.3.elf",
-      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
-      "last_update": "2026-12-05",
-      "version": "v0.7.3",
-      "category": "Utilities & Tools",
-      "checksum": "bec830c9baab2dd10531139332a66337a7b175d09d1a78978dd2efad4d403dae",
-      "author": "corgan2222",
-      "stars": 1,
-      "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
     },
     {
       "id": "ps5-cleanup",
