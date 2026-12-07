@@ -3,6 +3,22 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "genplusgxps5",
+      "name": "genplusgxPS5",
+      "filename": "GenesisPlusGXPS5-v2.4.0.elf",
+      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/GenesisPlusGXPS5-v2.4.0.elf",
+      "source": "https://github.com/MisterTemaki/genplusgxPS5/releases",
+      "source_direct": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/GenesisPlusGXPS5-v2.4.0.elf",
+      "description": "Genesis Plus GX for PS5: Mega Drive/Genesis, Sega CD, Master System, Game Gear and SG-1000 emulator with RetroAchievements, netplay, CRT shaders (GPU) and a 3D game shelf",
+      "last_update": "2026-12-06",
+      "version": "v2.4.0",
+      "category": "Games",
+      "checksum": "8185b699af0d5b09c73004f925f9372e8ab71d21b5c8e4b0dfe987018ff9c96d",
+      "author": "MisterTemaki",
+      "stars": 15,
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
+    },
+    {
       "id": "playden-ps5",
       "name": "playden-ps5",
       "filename": "kstuff-ng-e065672.elf",
@@ -32,7 +48,7 @@
       "checksum": "a31d566c92bbe8affedffb8b019f47ebf9c782e5d799077174ef85ca5f5c868c",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 89,
+      "stars": 90,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -97,24 +113,8 @@
       "category": "Games",
       "checksum": "a7d726767f8e275ae1dc55cf60c3df6b89549b76b70594fe3b62cf9f2da77768",
       "author": "abasow",
-      "stars": 23,
+      "stars": 24,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
-    },
-    {
-      "id": "genplusgxps5",
-      "name": "genplusgxPS5",
-      "filename": "GenesisPlusGXPS5-v2.2.2.elf",
-      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.2.2/GenesisPlusGXPS5-v2.2.2.elf",
-      "source": "https://github.com/MisterTemaki/genplusgxPS5/releases",
-      "source_direct": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.2.2/GenesisPlusGXPS5-v2.2.2.elf",
-      "description": "Port of Genesis-Plus-GX for PS5",
-      "last_update": "2026-11-29",
-      "version": "v2.2.2",
-      "category": "Games",
-      "checksum": "c1902688add945de0a029302cdef80b5328a6cc7f8d1d14e254329110cc907c7",
-      "author": "MisterTemaki",
-      "stars": 15,
-      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "ps5droid",
@@ -145,7 +145,7 @@
       "category": "Games",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1732,
+      "stars": 1733,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -161,7 +161,7 @@
       "category": "Games",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1732,
+      "stars": 1733,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -177,7 +177,7 @@
       "category": "Games",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1732,
+      "stars": 1733,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -210,7 +210,7 @@
       "checksum": "0be44a3d2f5f60550167844da991aafa859f733358077a1e45ee6cb77c1c064a",
       "author": "gasb07",
       "port": 8765,
-      "stars": 260,
+      "stars": 261,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
@@ -297,7 +297,7 @@
       "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
       "author": "gasb07",
       "port": 8770,
-      "stars": 254,
+      "stars": 257,
       "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
     },
     {
@@ -313,7 +313,7 @@
       "category": "Games",
       "checksum": "cc666b4a6282ad3c49182e28e7356934b444d661372d450a42521a34ce39a41e",
       "author": "MisterTemaki",
-      "stars": 18,
+      "stars": 19,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -330,7 +330,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1677,
+      "stars": 1680,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -365,7 +365,7 @@
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 340,
+      "stars": 341,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -531,7 +531,7 @@
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "author": "itsPLK",
       "port": 8844,
-      "stars": 305,
+      "stars": 306,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
@@ -668,7 +668,7 @@
       "category": "Games",
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
       "author": "BestPig",
-      "stars": 302,
+      "stars": 303,
       "fw_max": 1200,
       "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     }
