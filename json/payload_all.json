@@ -17,7 +17,7 @@
       "checksum": "54c70f0a5ffacb02e5ee70db0d74e5b5532d6145d340924e58ab57699865c635",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 595,
+      "stars": 597,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -42,16 +42,16 @@
     {
       "id": "pldmgr",
       "name": "Payload Manager NG",
-      "filename": "pldmgr-ng_v0.7.4.elf",
-      "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.4/pldmgr-ng_v0.7.4.elf",
+      "filename": "pldmgr-ng_v0.7.5.elf",
+      "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.5/pldmgr-ng_v0.7.5.elf",
       "source": "https://github.com/corgan2222/ps5-payload-manager/releases",
-      "source_direct": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.4/pldmgr-ng_v0.7.4.elf",
+      "source_direct": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.5/pldmgr-ng_v0.7.5.elf",
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "last_update": "2026-12-07",
-      "version": "v0.7.4",
+      "version": "v0.7.5",
       "category": "Utilities & Tools",
       "group": "Utilities",
-      "checksum": "230c16028586635d69daeb7aeaea65678d7ffa24caa5e780cdaa724184b9e41c",
+      "checksum": "8fe1cde70d2a15e8d740fbfc7044404531813f9b94949b7a1fac0d8100ea8fbf",
       "author": "corgan2222",
       "stars": 1,
       "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
@@ -88,7 +88,7 @@
       "group": "Linux",
       "checksum": "77f7a6c2c8ced3328694ab82f8fe6502f4115a527dd6007e4c858771b613a2d4",
       "author": "VivaLaVent",
-      "stars": 661,
+      "stars": 662,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -106,7 +106,7 @@
       "checksum": "8378200a9e42f173d530dd6a0f5ba1970518712f2a8f32e0c2dc1cb53661e639",
       "author": "HSgod",
       "port": 6160,
-      "stars": 778,
+      "stars": 777,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -160,7 +160,7 @@
       "checksum": "0f64c1cc9f638e5945f89d95092b0620a44d48cb97821db0fa3cb4acc2ff241d",
       "author": "phantomptr",
       "port": 9120,
-      "stars": 1701,
+      "stars": 1703,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
@@ -214,7 +214,7 @@
       "group": "Emulators",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1139,
+      "stars": 1140,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -337,7 +337,7 @@
       "checksum": "ae0a35f9dfc7097ea5d7f2de3bb70b06376895fd77de9aae9570508c556476bb",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 170,
+      "stars": 171,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -394,7 +394,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 971,
+      "stars": 972,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -498,7 +498,7 @@
       "group": "kstuff",
       "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
       "author": "EchoStretch",
-      "stars": 1235,
+      "stars": 1236,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -515,7 +515,7 @@
       "group": "GTA VI",
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "author": "Swordpdf",
-      "stars": 647,
+      "stars": 650,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -532,7 +532,7 @@
       "group": "GTA VI",
       "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
       "author": "Swordpdf",
-      "stars": 647,
+      "stars": 650,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -549,7 +549,7 @@
       "group": "GTA VI",
       "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
       "author": "Swordpdf",
-      "stars": 647,
+      "stars": 650,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -755,7 +755,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1732,
+      "stars": 1733,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -772,7 +772,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1732,
+      "stars": 1733,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -789,7 +789,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1732,
+      "stars": 1733,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -841,7 +841,7 @@
       "checksum": "92f379841cf00f1ab813e64a47885c5a3797b0774bec9b631a6577914bcfaa79",
       "author": "seregonwar",
       "port": 2121,
-      "stars": 146,
+      "stars": 147,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -859,7 +859,7 @@
       "checksum": "d7eddc1b4ca374d1b4a4ab2aeaad45e13202a1e32fe78722485cc11877388be9",
       "author": "seregonwar",
       "port": 2121,
-      "stars": 146,
+      "stars": 147,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -877,7 +877,7 @@
       "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1",
       "author": "seregonwar",
       "port": 2121,
-      "stars": 146,
+      "stars": 147,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -895,7 +895,7 @@
       "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf",
       "author": "seregonwar",
       "port": 2121,
-      "stars": 146,
+      "stars": 147,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -3384,7 +3384,7 @@
       "group": "Linux",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "author": "ps5-linux",
-      "stars": 656,
+      "stars": 655,
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
@@ -3626,7 +3626,7 @@
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
       "author": "drakmor",
       "port": 53,
-      "stars": 697,
+      "stars": 699,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -3646,7 +3646,7 @@
       "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180",
       "author": "drakmor",
       "port": 53,
-      "stars": 697,
+      "stars": 699,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -4126,7 +4126,7 @@
       "group": "Game dumps",
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
       "author": "BestPig",
-      "stars": 303,
+      "stars": 304,
       "fw_max": 1200,
       "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     },
