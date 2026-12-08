@@ -5,19 +5,19 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.13.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.13/ps5upload-13.1.13.elf",
+      "filename": "ps5upload-13.1.16.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.16/ps5upload-13.1.16.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.13/ps5upload-13.1.13.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.16/ps5upload-13.1.16.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-07",
-      "version": "v13.1.13",
+      "last_update": "2026-12-08",
+      "version": "v13.1.16",
       "category": "Networking & Servers",
       "group": "Servers",
-      "checksum": "03e8486fa9b3ad736d1553d0b5393f75dca20cdf9891d386fee8e773d7021e81",
+      "checksum": "209362502fe3dc85ba5c64d83be0e75310b3bbab1b2b3fdf97a9f859eb6b5454",
       "author": "phantomptr",
       "port": 9120,
-      "stars": 1706,
+      "stars": 1709,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
@@ -197,7 +197,7 @@
       "group": "Remote control",
       "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
       "author": "saawant12",
-      "stars": 66,
+      "stars": 67,
       "icon_key": "a034c5341fb8048dbf310ddf93e3bd0d43223c73594898807e30d44f043682f3"
     },
     {
@@ -215,7 +215,7 @@
       "checksum": "5e845b93dac8906f15f72dbe5b3ee07d3a4c47474a3afd4126d8ba4a280b106d",
       "author": "ps5-payload-dev",
       "port": 2121,
-      "stars": 255,
+      "stars": 257,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -233,7 +233,7 @@
       "checksum": "50a5d2bb188a825eedce13b4d3ca92f5c6c71852f591f1506860fd30d6f45363",
       "author": "ps5-payload-dev",
       "port": 2121,
-      "stars": 255,
+      "stars": 257,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -251,7 +251,7 @@
       "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
       "author": "ps5-payload-dev",
       "port": 2121,
-      "stars": 255,
+      "stars": 257,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -395,7 +395,7 @@
       "checksum": "25501b41887a42789792d1367edd2fc892454bfe6b0b1519bc36456a581f264c",
       "author": "ps5-payload-dev",
       "port": 8080,
-      "stars": 232,
+      "stars": 233,
       "icon_key": "071962d27a706dfa602cd64c2f5cffa9aed238574f55d35be4989e8e65ab8618"
     },
     {
@@ -447,7 +447,7 @@
       "checksum": "6f13d230916f5278d0a348f767531e1a7ad9a81b410bbb27160d294615bf4b14",
       "author": "drakmor",
       "port": 2121,
-      "stars": 182,
+      "stars": 181,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -465,7 +465,7 @@
       "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
       "author": "drakmor",
       "port": 2121,
-      "stars": 182,
+      "stars": 181,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -483,7 +483,7 @@
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
       "author": "drakmor",
       "port": 53,
-      "stars": 699,
+      "stars": 708,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -503,7 +503,7 @@
       "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180",
       "author": "drakmor",
       "port": 53,
-      "stars": 699,
+      "stars": 708,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"

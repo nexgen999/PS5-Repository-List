@@ -3,6 +3,26 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "ps5-cooling-system-center-pro",
+      "name": "ps5-cooling-system-center-pro",
+      "filename": "PS5_Cooling_System_Center_v2.7.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.7.0/PS5_Cooling_System_Center_v2.7.0.elf",
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.7.0/PS5_Cooling_System_Center_v2.7.0.elf",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-08",
+      "version": "v2.7.0",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "checksum": "24c45096ba378b3818cf96523098c06ac5f8a8f6830117e7ece245f3b77604b5",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 26,
+      "fw_min": 100,
+      "fw_max": 1422,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
       "id": "onionhen",
       "name": "onionHEN",
       "filename": "OnionHEN.elf",
@@ -17,29 +37,26 @@
       "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 706,
+      "stars": 713,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
-      "id": "ps5-cooling-system-center-pro",
-      "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.6.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.6.0/PS5_Cooling_System_Center_v2.6.0.elf",
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.6.0/PS5_Cooling_System_Center_v2.6.0.elf",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-05",
-      "version": "v2.6.0",
+      "id": "ps5-unified-autoloader",
+      "name": "ps5-unified-autoloader",
+      "filename": "ps5-unified-autoloader-v0.1.8-eb06156.elf",
+      "url": "https://github.com/itsPLK/ps5-unified-autoloader/releases/download/v0.1.8-eb06156/ps5-unified-autoloader-v0.1.8-eb06156.elf",
+      "source": "https://github.com/itsPLK/ps5-unified-autoloader/releases",
+      "source_direct": "https://github.com/itsPLK/ps5-unified-autoloader/releases/download/v0.1.8-eb06156/ps5-unified-autoloader-v0.1.8-eb06156.elf",
+      "description": "",
+      "last_update": "2026-12-07",
+      "version": "v0.1.8-eb06156",
       "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "checksum": "ff96e6417f29904b0d6b84486010180705a8a70f25d7e9452fffdbb513efa289",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 25,
-      "fw_min": 100,
-      "fw_max": 1422,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+      "group": "HEN loaders",
+      "checksum": "6396e3d4fd18c25dc2172b3550e6ff3dcd625f800b95295bf0b827a09c7069a1",
+      "author": "itsPLK",
+      "stars": 51,
+      "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
       "id": "ps5-payload-manager",
@@ -55,7 +72,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 975,
+      "stars": 987,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -72,7 +89,7 @@
       "group": "kstuff",
       "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
       "author": "EchoStretch",
-      "stars": 1241,
+      "stars": 1252,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -107,8 +124,25 @@
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
       "author": "notmaj0r",
       "port": 7070,
-      "stars": 411,
+      "stars": 413,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
+    },
+    {
+      "id": "aniketoshen",
+      "name": "AniketosHEN",
+      "filename": "AniketosHEN.elf",
+      "url": "https://github.com/xS3Cx/AniketosHEN/releases/download/v0.04s/AniketosHEN.elf",
+      "source": "https://github.com/xS3Cx/AniketosHEN/releases",
+      "source_direct": "https://github.com/xS3Cx/AniketosHEN/releases/download/v0.04s/AniketosHEN.elf",
+      "description": "",
+      "last_update": "2026-11-07",
+      "version": "v0.04s",
+      "category": "System & Jailbreak",
+      "group": "HEN loaders",
+      "checksum": "ea0a63b2b0fcec089c6af62498cfd7d9af718423fabf5fe4d06f230dcdfb12a3",
+      "author": "xS3Cx",
+      "stars": 13,
+      "icon_key": "0bd438b9e58f030653e1f3b64727182587ccc9466a2cf07a0880019dd26cbc74"
     },
     {
       "id": "hyperhen",
@@ -125,7 +159,7 @@
       "checksum": "dbdecc6187bd43a1f3e84c47874c50c8546673accc969918340c7522a3bb299e",
       "author": "Michele-M-Media",
       "port": 12800,
-      "stars": 261,
+      "stars": 262,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
@@ -148,23 +182,6 @@
       "fw_min": 1360,
       "fw_max": 1360,
       "icon_key": "786e8a51810e9d8f3415e437825ee7b2b070d6c7a648e4cab5289bce02277f6a"
-    },
-    {
-      "id": "ps5-unified-autoloader",
-      "name": "ps5-unified-autoloader",
-      "filename": "ps5-unified-autoloader-v0.1.7-abc3b82.elf",
-      "url": "https://github.com/itsPLK/ps5-unified-autoloader/releases/download/v0.1.7-abc3b82/ps5-unified-autoloader-v0.1.7-abc3b82.elf",
-      "source": "https://github.com/itsPLK/ps5-unified-autoloader/releases",
-      "source_direct": "https://github.com/itsPLK/ps5-unified-autoloader/releases/download/v0.1.7-abc3b82/ps5-unified-autoloader-v0.1.7-abc3b82.elf",
-      "description": "",
-      "last_update": "2026-10-29",
-      "version": "v0.1.7-abc3b82",
-      "category": "System & Jailbreak",
-      "group": "HEN loaders",
-      "checksum": "cc6a464ceaa23472cc35d557efe60a5fc3f8ebd46cf1a84790c04a2be9c5bee1",
-      "author": "itsPLK",
-      "stars": 51,
-      "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
       "id": "nayeplmtools-nayeplmtools-0-6-3-197-ga",
@@ -269,7 +286,7 @@
       "group": "kstuff",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1068,
+      "stars": 1069,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
@@ -322,7 +339,7 @@
       "group": "kstuff",
       "checksum": "2b699d411079a21dba7c39a02993fc0fb21e52f434103e884a0c892fafe56b75",
       "author": "drakmor",
-      "stars": 248,
+      "stars": 249,
       "fw_max": 1270,
       "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },

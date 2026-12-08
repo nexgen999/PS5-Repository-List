@@ -16,8 +16,27 @@
       "group": "Linux",
       "checksum": "77f7a6c2c8ced3328694ab82f8fe6502f4115a527dd6007e4c858771b613a2d4",
       "author": "VivaLaVent",
-      "stars": 663,
+      "stars": 665,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
+    },
+    {
+      "id": "ps5-webkit-autoloader",
+      "name": "ps5-webkit-autoloader",
+      "filename": "webkit-autoloader-installer_v0.9.0.elf",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
+      "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
+      "description": "An automated payload loader for exploited PS5 consoles",
+      "last_update": "2026-12-07",
+      "version": "v0.9.0",
+      "category": "Loaders",
+      "group": "WebKit autoloaders",
+      "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
+      "author": "itsPLK",
+      "stars": 1882,
+      "fw_min": 300,
+      "fw_max": 1360,
+      "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
     },
     {
       "id": "wk-store-wk-store-restore-v1-2-5",
@@ -32,7 +51,7 @@
       "category": "Loaders",
       "checksum": "bddbcf2c06581e447372890950e31d1405ad2bb2bd0ff9ae3f1aefc162887833",
       "author": "X-F1REBALL-X",
-      "stars": 50,
+      "stars": 51,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -48,7 +67,7 @@
       "category": "Loaders",
       "checksum": "03f22f5cdd24be0a4c915e46303d7fae6f732b7c57d130f09e8eaa7e94c561bd",
       "author": "X-F1REBALL-X",
-      "stars": 50,
+      "stars": 51,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -68,25 +87,6 @@
       "icon_key": "0d1104152e323fafacca123beb7bcc68eb4d3f667037a80c66b5e94837246ed4"
     },
     {
-      "id": "ps5-webkit-autoloader",
-      "name": "ps5-webkit-autoloader",
-      "filename": "webkit-autoloader-installer_v0.8.4.elf",
-      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
-      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
-      "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
-      "description": "An automated payload loader for exploited PS5 consoles",
-      "last_update": "2026-11-23",
-      "version": "v0.8.4",
-      "category": "Loaders",
-      "group": "WebKit autoloaders",
-      "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6",
-      "author": "itsPLK",
-      "stars": 1837,
-      "fw_min": 300,
-      "fw_max": 1360,
-      "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
-    },
-    {
       "id": "elfldr",
       "name": "elfldr",
       "filename": "elfldr-ps5.elf",
@@ -101,7 +101,7 @@
       "checksum": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458",
       "author": "ps5-payload-dev",
       "port": 9021,
-      "stars": 209,
+      "stars": 211,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
