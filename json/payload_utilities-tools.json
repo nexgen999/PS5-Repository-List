@@ -6,18 +6,18 @@
       "id": "ps5-usb-formatierer",
       "name": "ps5-usb-formatierer",
       "filename": "usb_format.elf",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.78/usb_format.elf",
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.80/usb_format.elf",
       "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.78/usb_format.elf",
+      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.80/usb_format.elf",
       "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
       "last_update": "2026-12-08",
-      "version": "v2.6.78",
+      "version": "v2.6.80",
       "category": "Utilities & Tools",
       "group": "Utilities",
-      "checksum": "92a0550d7b5ae1a55e63e3549726d709aa83cdafa39601240dda4ab146402892",
+      "checksum": "4cef23343247e2cca889bd8e84dbbad152d79ec6762a6e34cf251459393a5d70",
       "author": "strongt1me",
       "port": 8090,
-      "stars": 15,
+      "stars": 16,
       "fw_min": 100,
       "fw_max": 1422,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
@@ -72,7 +72,7 @@
       "checksum": "41e4bea53f211b99a5611d82a7c77ff356d89849a141833380307e2be1b36e81",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 173,
+      "stars": 174,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -161,7 +161,7 @@
       "checksum": "98f2fa914cf1b1cc65e15391a3b9df667c49fa405e1e852c2536b8e365d8a797",
       "author": "coru182",
       "port": 8099,
-      "stars": 43,
+      "stars": 46,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -178,7 +178,7 @@
       "checksum": "a1de4332d480c52935a1c3c01a8b35049a7134de0b76a656062ef2a18402e19a",
       "author": "coru182",
       "port": 8099,
-      "stars": 43,
+      "stars": 46,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -269,7 +269,7 @@
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "author": "xvvulcanvx",
       "port": 9095,
-      "stars": 116,
+      "stars": 117,
       "fw_min": 500,
       "fw_max": 1360,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
@@ -339,7 +339,7 @@
       "group": "Utilities",
       "checksum": "520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
       "author": "owendswang",
-      "stars": 29,
+      "stars": 30,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
@@ -358,7 +358,7 @@
       "group": "Utilities",
       "checksum": "337035a591c05ee8ffc41a5c94acec1cc9d6dfba266e78af89e503f1e18936a3",
       "author": "owendswang",
-      "stars": 29,
+      "stars": 30,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
@@ -484,7 +484,7 @@
       "group": "Utilities",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
-      "stars": 31,
+      "stars": 34,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {
@@ -627,7 +627,7 @@
       "group": "Controllers",
       "checksum": "4a5f08d13cd7250e5af041bd1e35839ecaf95495d54ff10088ccab59352a06e3",
       "author": "BallerIsLeet",
-      "stars": 21,
+      "stars": 22,
       "icon_key": "7e98bf991e1a3a421bb30a9cee9049cea1964effb7a2003dfb1ee7a880ac57cc"
     },
     {
@@ -696,7 +696,7 @@
       "group": "Controllers",
       "checksum": "c5f257ca2bf2f95949d09f95dd6feb3353b2ad37e24c972d09fccc3beb11301c",
       "author": "ItsBlurf",
-      "stars": 159,
+      "stars": 160,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -713,7 +713,7 @@
       "group": "Controllers",
       "checksum": "100a21631a86a1fed456d822bb923012252575adf9cb0ca8e5346ccdacb38da5",
       "author": "ItsBlurf",
-      "stars": 159,
+      "stars": 160,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -730,7 +730,7 @@
       "group": "Controllers",
       "checksum": "fab1ad04daf8346e5952c115f3a08621598d29e222ff80e328a14e73a0f968c8",
       "author": "ItsBlurf",
-      "stars": 159,
+      "stars": 160,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -1001,7 +1001,7 @@
       "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
       "author": "diegobarbosaa",
       "port": 8095,
-      "stars": 91,
+      "stars": 93,
       "fw_min": 700,
       "fw_max": 1360,
       "icon_key": "75c489a700e293a345d48d7f28e6efa4d2feac5438d153a8a2677a97abad94d1"

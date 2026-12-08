@@ -3,6 +3,49 @@
   "icons_url": "package_icons.json",
   "packages": [
     {
+      "id": "mega-man-battle-network-cyberworld-endless",
+      "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
+      "kind": "app",
+      "title_id": "CWEN00001",
+      "filename": "cyberworld-endless-ps5.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-endless-ps5.zip",
+      "size": 6388145,
+      "installed_size": 15886104,
+      "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases",
+      "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
+      "last_update": "2026-12-08",
+      "version": "v0.26.0",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "b2e8c305af85af4a3ef7f2342b9291870f38b098f49407d30516b67511732ae6",
+      "author": "saschb2b",
+      "stars": 58,
+      "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
+    },
+    {
+      "id": "prosperolight",
+      "name": "ProsperoLight",
+      "kind": "app",
+      "title_id": "PPSA99002",
+      "filename": "PPSA99002.zip",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.280/PPSA99002.zip",
+      "size": 39145228,
+      "installed_size": 112201746,
+      "elfs": [
+        "PPSA99002/lapy.elf",
+        "PPSA99002/self-updater.elf"
+      ],
+      "source": "https://github.com/BlackBearRevived/ProsperoLight/releases",
+      "description": "An unofficial Moonlight port (game streaming) for PS5",
+      "last_update": "2026-12-08",
+      "version": "1.000.280",
+      "category": "Networking & Servers",
+      "sha256": "df3a664730215d12059eadbc197ca6efa9d2e040cbb53ad9992b5a926141926c",
+      "author": "LedyBacer",
+      "stars": 177,
+      "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
+    },
+    {
       "id": "ps5-cooling-system-center-pro-fake86921",
       "name": "ps5-cooling-system-center-pro (FAKE86921.zip)",
       "kind": "app",
@@ -50,19 +93,19 @@
       "kind": "app",
       "title_id": "PPSA86920",
       "filename": "PPSA86920.zip",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.78/PPSA86920.zip",
-      "size": 5733199,
-      "installed_size": 10500791,
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.80/PPSA86920.zip",
+      "size": 5741687,
+      "installed_size": 10534007,
       "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
       "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
       "last_update": "2026-12-08",
-      "version": "v2.6.78",
+      "version": "v2.6.80",
       "category": "Utilities & Tools",
       "group": "Utilities",
-      "sha256": "ee9e25e4769da61a9081ae894102b623729bdf31a6ddeca9a7afd57d65e34d24",
+      "sha256": "911970c890e987a24152eaa126fa172d572b82939ca5233cc67c94660c7b65dc",
       "author": "strongt1me",
       "port": 8090,
-      "stars": 15,
+      "stars": 16,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
@@ -70,20 +113,20 @@
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.16.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.16/PS5Upload-Play-FAKE99261-13.1.16.zip",
-      "size": 19796901,
+      "filename": "PS5Upload-Play-FAKE99261-13.1.18.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.18/PS5Upload-Play-FAKE99261-13.1.18.zip",
+      "size": 19796823,
       "installed_size": 51700303,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-08",
-      "version": "v13.1.16",
+      "version": "v13.1.18",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "3f623bc2a1f652f1c6653816acbdf76d9334187ab34fee0dc94d5e15dbb200e7",
+      "sha256": "056282a5e5252544629f5c1c46ccdca39406844f5884a315060b311e7629e09f",
       "author": "phantomptr",
       "port": 9120,
-      "stars": 1709,
+      "stars": 1718,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -108,7 +151,7 @@
       "sha256": "6771c08b0c7698235860b17377ef8aa0ba3bdc65801ab4207989fcaa05e37f51",
       "author": "Herbrax",
       "port": 2121,
-      "stars": 16,
+      "stars": 17,
       "icon_key": "a9410382e25577673d168480f82e4586f8c0cc72f2bb84e14290694ee255e663"
     },
     {
@@ -132,7 +175,7 @@
       "group": "Emulators",
       "sha256": "163ac16cc746002d9231f74dbee03ade10489b6bd93fa10d03e9368ebf7f5e5a",
       "author": "bornaradusin",
-      "stars": 193,
+      "stars": 195,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
@@ -157,7 +200,7 @@
       "group": "Emulators",
       "sha256": "3f0a1001917838271c31e6458b933004bae6334fac72b9354578c910c02111f5",
       "author": "leolobato",
-      "stars": 1140,
+      "stars": 1142,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -181,7 +224,7 @@
       "sha256": "f3bfe788cbe50135a1feb762b6a199e1ba4bbbf909624a84a27892c3ef5052c2",
       "author": "Darkatek7",
       "port": 47990,
-      "stars": 92,
+      "stars": 94,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -205,7 +248,7 @@
       "sha256": "6d3ccaa7f7a13ab3f53e8ea84c9bff9ae50d00645fd51fae46cac11f7d0ef4dc",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 173,
+      "stars": 174,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -232,7 +275,7 @@
       "category": "Utilities & Tools",
       "sha256": "618e796a6ec6c129f3a67d2c5865bd2504994b635d7c1b5255646baa19001288",
       "author": "abhi245y",
-      "stars": 39,
+      "stars": 41,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -303,29 +346,6 @@
       "author": "mateo-cogeanu",
       "stars": 64,
       "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
-    },
-    {
-      "id": "prosperolight",
-      "name": "ProsperoLight",
-      "kind": "app",
-      "title_id": "PPSA99002",
-      "filename": "PPSA99002.zip",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.250/PPSA99002.zip",
-      "size": 36771834,
-      "installed_size": 111705977,
-      "elfs": [
-        "PPSA99002/lapy.elf",
-        "PPSA99002/self-updater.elf"
-      ],
-      "source": "https://github.com/BlackBearRevived/ProsperoLight/releases",
-      "description": "An unofficial Moonlight port (game streaming) for PS5",
-      "last_update": "2026-12-06",
-      "version": "1.000.250",
-      "category": "Networking & Servers",
-      "sha256": "e9e083d6f1b92d96de53cc06af4b76238b1d16438f0e0f8ba5a110db90f46883",
-      "author": "LedyBacer",
-      "stars": 177,
-      "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
     },
     {
       "id": "prosperostore",
@@ -444,7 +464,7 @@
       "group": "Video players",
       "sha256": "965b0e0dd169a71eb508e3dde5cb3ddcbe44dfa327c0b30d336b11e0878a4c38",
       "author": "02dnot",
-      "stars": 61,
+      "stars": 63,
       "icon_key": "7f472363259fba2793d592b438287f5fbf63b057ab30df1dd69641d6aad60328"
     },
     {
@@ -555,7 +575,7 @@
       "group": "Recomp ports",
       "sha256": "a23072f726919a178142cb1924dc74afd61e26e4d8f1366f25fa934a9c6f845f",
       "author": "SecondCoat",
-      "stars": 37,
+      "stars": 38,
       "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
@@ -583,7 +603,7 @@
       "group": "Free shops",
       "sha256": "46094ac0813394f2328dbf0065e4638b915308a8da34b67365262d18bc78b533",
       "author": "D3ATHLY",
-      "stars": 932,
+      "stars": 933,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -612,7 +632,7 @@
       "group": "Game dumps",
       "sha256": "5aeb0794b714aaa91918d268b215e9611e9adbbe53e8c1cb2fd350d387a9d9d0",
       "author": "abasow",
-      "stars": 25,
+      "stars": 26,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -636,7 +656,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 154,
+      "stars": 155,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -754,7 +774,7 @@
       "category": "Games",
       "sha256": "852ee699c1989b7fcc728db76373192503ce492ff496128e11e099ade6d74cbf",
       "author": "thelinkin3000",
-      "stars": 100,
+      "stars": 101,
       "icon_key": "027200bd38ff3257014d4c74a84782902617d1bc7d0c85eb2a5f67195a7c575f"
     },
     {
@@ -824,7 +844,7 @@
       "sha256": "e5786b8e342d81e22b145f08078b3b12ed20646df4846fe28aea97baaee58d3f",
       "author": "mihawk-99",
       "port": 6767,
-      "stars": 421,
+      "stars": 423,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1084,7 +1104,7 @@
       "sha256": "733f075ba5a861b16c5ac1839bc78c106675fa3e01fc744559ce3538962d813c",
       "author": "saawant12",
       "port": 34177,
-      "stars": 1516,
+      "stars": 1518,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1133,7 +1153,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 468,
+      "stars": 469,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1239,7 +1259,7 @@
       "group": "Emulators",
       "sha256": "de4d05545858d6bdafb00574ae7598e468a243cc1eff6c20e46162c0514a8ecf",
       "author": "darkxex",
-      "stars": 124,
+      "stars": 125,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -1596,7 +1616,7 @@
       "group": "Free shops",
       "sha256": "ab83246c6cc810979b9573e9d7caab667e8c93564de6d8291bf8cddbc00b692e",
       "author": "JVK3R",
-      "stars": 336,
+      "stars": 337,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -1660,7 +1680,7 @@
       "group": "Recomp ports",
       "sha256": "1599e55076afe4cee55a364325df769ae304b3770f49d68e4c60df34a7fcc382",
       "author": "lavavex",
-      "stars": 7,
+      "stars": 8,
       "icon_key": "5da3f09ee2f02bb600f826d49764513a6bf412df50f0c737d5a062f47e250e47"
     },
     {
@@ -2500,7 +2520,7 @@
       "group": "Emulators",
       "sha256": "5177d7cfa47be6b207e28b1b68c94c7ef6b475168ebc8d23942da135eda8ebf2",
       "author": "heydemoura",
-      "stars": 75,
+      "stars": 76,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -2653,7 +2673,7 @@
       "sha256": "1feb0321a4b79c965b86e8ebd3b7b6a7294a19ef311df5ba831a642dd4dd527e",
       "author": "MiladRTX",
       "port": 2878,
-      "stars": 59,
+      "stars": 60,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -3896,7 +3916,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 838,
+      "stars": 840,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {
