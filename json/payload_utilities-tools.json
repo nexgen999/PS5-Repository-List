@@ -3,18 +3,72 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "ps5-cleanup",
+      "name": "PS5-Cleanup",
+      "filename": "ps5cleanup_v1.7.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/ps5cleanup_v1.7.elf",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/ps5cleanup_v1.7.elf",
+      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
+      "last_update": "2026-12-09",
+      "version": "v1.7",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "95805443e3a1bd5e4187dcdd4b30d6edab26e865b7d05590b9d98e1759cb0a3e",
+      "author": "xXBneutzerNameXx",
+      "port": 9100,
+      "stars": 174,
+      "fw_min": 403,
+      "fw_max": 1360,
+      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
+    },
+    {
+      "id": "ps5-control-hub-ps5-control-hub-diag-v021",
+      "name": "PS5-Control-Hub (ps5-control-hub-diag-v021.elf)",
+      "filename": "ps5-control-hub-diag-v021.elf",
+      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/ps5-control-hub-diag-v021.elf",
+      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
+      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/ps5-control-hub-diag-v021.elf",
+      "description": "Mouse and keyboard support for unsupported PS5 games",
+      "last_update": "2026-12-09",
+      "version": "v0.21",
+      "category": "Utilities & Tools",
+      "checksum": "8dc0bf9736135de0b8aa9365bfe82a97f75b34db89276b64cc6cdbc876fa6403",
+      "author": "coru182",
+      "port": 8099,
+      "stars": 46,
+      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
+    },
+    {
+      "id": "ps5-control-hub-ps5-control-hub-v021",
+      "name": "PS5-Control-Hub (ps5-control-hub-v021.elf)",
+      "filename": "ps5-control-hub-v021.elf",
+      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/ps5-control-hub-v021.elf",
+      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
+      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/ps5-control-hub-v021.elf",
+      "description": "Mouse and keyboard support for unsupported PS5 games",
+      "last_update": "2026-12-09",
+      "version": "v0.21",
+      "category": "Utilities & Tools",
+      "checksum": "4452070f4452f6fd5b8c7c91bf5132a2c5776515840915e35a0e5ea879ce55e2",
+      "author": "coru182",
+      "port": 8099,
+      "stars": 46,
+      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
+    },
+    {
       "id": "ps5-usb-formatierer",
       "name": "ps5-usb-formatierer",
       "filename": "usb_format.elf",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.80/usb_format.elf",
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.81/usb_format.elf",
       "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.80/usb_format.elf",
+      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.81/usb_format.elf",
       "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
       "last_update": "2026-12-08",
-      "version": "v2.6.80",
+      "version": "v2.6.81",
       "category": "Utilities & Tools",
       "group": "Utilities",
-      "checksum": "4cef23343247e2cca889bd8e84dbbad152d79ec6762a6e34cf251459393a5d70",
+      "checksum": "4a0b01c5aff0f04602c4cbf8777e4e9be809f79127a6cfdf61eee41d8e751fe9",
       "author": "strongt1me",
       "port": 8090,
       "stars": 16,
@@ -58,26 +112,6 @@
       "icon_key": "08cfbabe6aeb0b8d5c5d7644112466c03c5f8970c7d631d6bd1915531eb07334"
     },
     {
-      "id": "ps5-cleanup",
-      "name": "PS5-Cleanup",
-      "filename": "ps5cleanup_v1.6.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.6/ps5cleanup_v1.6.elf",
-      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
-      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.6/ps5cleanup_v1.6.elf",
-      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "last_update": "2026-12-07",
-      "version": "v1.6",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "41e4bea53f211b99a5611d82a7c77ff356d89849a141833380307e2be1b36e81",
-      "author": "xXBneutzerNameXx",
-      "port": 9100,
-      "stars": 174,
-      "fw_min": 403,
-      "fw_max": 1360,
-      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
-    },
-    {
       "id": "hearbridge-ps5",
       "name": "HearBridge-PS5",
       "filename": "HearBridge-1.4.4.elf",
@@ -92,7 +126,7 @@
       "checksum": "25ae2e73a2ec0627c4d45f61a5f7c420fe688cbb4a7de2cf4167764d95d0f3d8",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 249,
+      "stars": 250,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -146,40 +180,6 @@
       "port": 8090,
       "stars": 25,
       "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
-    },
-    {
-      "id": "ps5-control-hub-ps5-kbm-bridge-v019",
-      "name": "PS5-Control-Hub (ps5-kbm-bridge-v019.elf)",
-      "filename": "ps5-kbm-bridge-v019.elf",
-      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.19/ps5-kbm-bridge-v019.elf",
-      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
-      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.19/ps5-kbm-bridge-v019.elf",
-      "description": "Mouse and keyboard support for unsupported PS5 games",
-      "last_update": "2026-12-03",
-      "version": "v0.19",
-      "category": "Utilities & Tools",
-      "checksum": "98f2fa914cf1b1cc65e15391a3b9df667c49fa405e1e852c2536b8e365d8a797",
-      "author": "coru182",
-      "port": 8099,
-      "stars": 46,
-      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
-    },
-    {
-      "id": "ps5-control-hub-ps5-kbm-diag-v019",
-      "name": "PS5-Control-Hub (ps5-kbm-diag-v019.elf)",
-      "filename": "ps5-kbm-diag-v019.elf",
-      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.19/ps5-kbm-diag-v019.elf",
-      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
-      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.19/ps5-kbm-diag-v019.elf",
-      "description": "Mouse and keyboard support for unsupported PS5 games",
-      "last_update": "2026-12-03",
-      "version": "v0.19",
-      "category": "Utilities & Tools",
-      "checksum": "a1de4332d480c52935a1c3c01a8b35049a7134de0b76a656062ef2a18402e19a",
-      "author": "coru182",
-      "port": 8099,
-      "stars": 46,
-      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
       "id": "ps5-playkaraoke-player",
@@ -269,7 +269,7 @@
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "author": "xvvulcanvx",
       "port": 9095,
-      "stars": 117,
+      "stars": 119,
       "fw_min": 500,
       "fw_max": 1360,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
@@ -339,7 +339,7 @@
       "group": "Utilities",
       "checksum": "520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
       "author": "owendswang",
-      "stars": 30,
+      "stars": 31,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
@@ -358,7 +358,7 @@
       "group": "Utilities",
       "checksum": "337035a591c05ee8ffc41a5c94acec1cc9d6dfba266e78af89e503f1e18936a3",
       "author": "owendswang",
-      "stars": 30,
+      "stars": 31,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
@@ -378,7 +378,7 @@
       "checksum": "31c8a3479937e310f758d36d87c937c91ae942921fa4645473b3d228a7d88959",
       "author": "ZiZc3",
       "port": 8080,
-      "stars": 80,
+      "stars": 79,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -396,7 +396,7 @@
       "checksum": "16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8",
       "author": "0xZ3n0x",
       "port": 7733,
-      "stars": 60,
+      "stars": 61,
       "icon_key": "7a865b9f9db964c2e5c273d89d670b658204ae48f83c55e774dd1628bcac3488"
     },
     {
@@ -572,7 +572,7 @@
       "checksum": "e27473f0f5d3a9c544ed075f3f0a0e831377e0ab5e6316dce81ad732a99c04eb",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 44,
+      "stars": 45,
       "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
@@ -591,7 +591,7 @@
       "checksum": "90a1ee926eba4277e1ed2827191151872e4d113de0c566614db51d1b4506230c",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 44,
+      "stars": 45,
       "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
@@ -1001,7 +1001,7 @@
       "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
       "author": "diegobarbosaa",
       "port": 8095,
-      "stars": 93,
+      "stars": 94,
       "fw_min": 700,
       "fw_max": 1360,
       "icon_key": "75c489a700e293a345d48d7f28e6efa4d2feac5438d153a8a2677a97abad94d1"
@@ -1038,7 +1038,7 @@
       "group": "Utilities",
       "checksum": "c85a14c7305ab696fccc4e09ce8e8aca92d3f213bc8bebf9eadee16a70f37319",
       "author": "c0w-ar",
-      "stars": 46,
+      "stars": 47,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -1055,7 +1055,7 @@
       "group": "Utilities",
       "checksum": "9edce448b42906d6943650f6d223a714f1af3220e20a1b0aac28e2832b82db90",
       "author": "c0w-ar",
-      "stars": 46,
+      "stars": 47,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -1072,7 +1072,7 @@
       "group": "Utilities",
       "checksum": "3980798f45e03332cbf4db01964c183b459f7c836b65757b7a30eec1b642c1ea",
       "author": "c0w-ar",
-      "stars": 46,
+      "stars": 47,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -1089,7 +1089,7 @@
       "group": "Utilities",
       "checksum": "92047accc186e47af0c9d685d86ec3ec080c37a2cfccddf5e43c20ebd8c1e0bf",
       "author": "c0w-ar",
-      "stars": 46,
+      "stars": 47,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -1106,7 +1106,7 @@
       "group": "Audio",
       "checksum": "9ee1958ec24e4a927992fea9ee202f5a173756091bd3abc02ebf4d2d686211a4",
       "author": "FGGstore",
-      "stars": 17,
+      "stars": 19,
       "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
     },
     {
@@ -1381,7 +1381,7 @@
       "group": "Themes & avatars",
       "checksum": "b18a866bac9deff45b921b7d3ea6143d541117b56c666d817ecdc81961829139",
       "author": "hgr9519",
-      "stars": 8,
+      "stars": 9,
       "icon_key": "1c32efcec4cbd7b54773eed6f18b6083836c4fd9b88aea87e960cae34aa1bd08"
     },
     {

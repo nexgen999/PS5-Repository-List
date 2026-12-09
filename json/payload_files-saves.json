@@ -3,6 +3,40 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "garlic-worker-garlic-worker-ps4",
+      "name": "garlic-worker (garlic-worker-ps4.elf)",
+      "filename": "garlic-worker-ps4.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.6/garlic-worker-ps4.elf",
+      "source": "https://github.com/earthonion/garlic-worker/releases",
+      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.6/garlic-worker-ps4.elf",
+      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
+      "last_update": "2026-12-09",
+      "version": "v1.7.6",
+      "category": "Files & Saves",
+      "group": "Saves",
+      "checksum": "2ed884b46b4a341baa30266c19804cd7ecbdaebf4437c9237c7e4015c395eada",
+      "author": "earthonion",
+      "stars": 24,
+      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
+    },
+    {
+      "id": "garlic-worker-garlic-worker-ps5",
+      "name": "garlic-worker (garlic-worker-ps5.elf)",
+      "filename": "garlic-worker-ps5.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.6/garlic-worker-ps5.elf",
+      "source": "https://github.com/earthonion/garlic-worker/releases",
+      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.6/garlic-worker-ps5.elf",
+      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
+      "last_update": "2026-12-09",
+      "version": "v1.7.6",
+      "category": "Files & Saves",
+      "group": "Saves",
+      "checksum": "afbe50ad7fd4f234454ec4200a298199cdb6e59032fe651cc2d61a0de5188719",
+      "author": "earthonion",
+      "stars": 24,
+      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
+    },
+    {
       "id": "ps5-web-file-manager-web-file-mgr-v1-15b",
       "name": "ps5-web-file-manager (web-file-mgr-v1.15b.elf)",
       "filename": "web-file-mgr-v1.15b.elf",
@@ -17,7 +51,7 @@
       "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5",
       "author": "owendswang",
       "port": 8888,
-      "stars": 433,
+      "stars": 434,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -35,42 +69,8 @@
       "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
       "author": "owendswang",
       "port": 8888,
-      "stars": 433,
+      "stars": 434,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
-    },
-    {
-      "id": "garlic-worker-garlic-worker-ps4",
-      "name": "garlic-worker (garlic-worker-ps4.elf)",
-      "filename": "garlic-worker-ps4.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.5/garlic-worker-ps4.elf",
-      "source": "https://github.com/earthonion/garlic-worker/releases",
-      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.5/garlic-worker-ps4.elf",
-      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
-      "last_update": "2026-12-05",
-      "version": "v1.7.5",
-      "category": "Files & Saves",
-      "group": "Saves",
-      "checksum": "e35639f794254fc0a98bdd6cdff4d3a03256662f2ee7ff54f63740bd4e90310a",
-      "author": "earthonion",
-      "stars": 24,
-      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
-    },
-    {
-      "id": "garlic-worker-garlic-worker-ps5",
-      "name": "garlic-worker (garlic-worker-ps5.elf)",
-      "filename": "garlic-worker-ps5.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.5/garlic-worker-ps5.elf",
-      "source": "https://github.com/earthonion/garlic-worker/releases",
-      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.5/garlic-worker-ps5.elf",
-      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
-      "last_update": "2026-12-05",
-      "version": "v1.7.5",
-      "category": "Files & Saves",
-      "group": "Saves",
-      "checksum": "6de7ee28646b6bc1578365ee0c666f62d05e996f60f1a2e1d76e692e987c53bd",
-      "author": "earthonion",
-      "stars": 24,
-      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
       "id": "garlic-savemgr",
@@ -87,7 +87,7 @@
       "checksum": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2",
       "author": "earthonion",
       "port": 8082,
-      "stars": 293,
+      "stars": 294,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {

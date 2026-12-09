@@ -3,6 +3,30 @@
   "icons_url": "package_icons.json",
   "packages": [
     {
+      "id": "ps5-cleanup-ps5cleanup-app-1-7",
+      "name": "PS5-Cleanup",
+      "kind": "app",
+      "title_id": "PSCL00001",
+      "filename": "PS5Cleanup_App_1.7.zip",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/PS5Cleanup_App_1.7.zip",
+      "size": 28793031,
+      "installed_size": 60513859,
+      "elfs": [
+        "PSCL00001/ps5cleanup.elf"
+      ],
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
+      "last_update": "2026-12-09",
+      "version": "v1.7",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "sha256": "03fb296e9e10227457a319f5ded94b693297b5efc41c330052b1f831d84e36e5",
+      "author": "xXBneutzerNameXx",
+      "port": 9100,
+      "stars": 174,
+      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
+    },
+    {
       "id": "mega-man-battle-network-cyberworld-endless",
       "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
       "kind": "app",
@@ -19,8 +43,32 @@
       "group": "Recomp ports",
       "sha256": "b2e8c305af85af4a3ef7f2342b9291870f38b098f49407d30516b67511732ae6",
       "author": "saschb2b",
-      "stars": 58,
+      "stars": 59,
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
+    },
+    {
+      "id": "pc5-ppsa11018-test",
+      "name": "PC5",
+      "kind": "app",
+      "title_id": "PPSA11018",
+      "filename": "PPSA11018-test.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test7/PPSA11018-test.zip",
+      "size": 321093453,
+      "installed_size": 923022942,
+      "elfs": [
+        "PPSA11018/lapy.elf",
+        "PPSA11018/pc5child.elf"
+      ],
+      "source": "https://github.com/bornaradusin/PC5/releases",
+      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
+      "last_update": "2026-12-08",
+      "version": "v2.6.2-test7",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "7859f853c60deec205e25c7584dd10c790b911b5146bfcdf83c413a31e3474fe",
+      "author": "bornaradusin",
+      "stars": 199,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "prosperolight",
@@ -51,16 +99,16 @@
       "kind": "app",
       "title_id": "FAKE86921",
       "filename": "FAKE86921.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.7.0/FAKE86921.zip",
-      "size": 83843949,
-      "installed_size": 83827647,
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.8.0/FAKE86921.zip",
+      "size": 84705749,
+      "installed_size": 84689447,
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "last_update": "2026-12-08",
-      "version": "v2.7.0",
+      "version": "v2.8.0",
       "category": "System & Jailbreak",
       "group": "Fan & cooling",
-      "sha256": "7f72cedcb91bc884c6930c17e7425f03dd98319a698d78e55a15d69bc3d04a8c",
+      "sha256": "5d5a51403da4104fb3c83ece07f41342feafb26d73be89d87f04831d1bd5d9b9",
       "author": "strongt1me",
       "port": 8086,
       "stars": 26,
@@ -72,16 +120,16 @@
       "kind": "app",
       "title_id": "FAKE86922",
       "filename": "FAKE86922.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.7.0/FAKE86922.zip",
-      "size": 45670831,
-      "installed_size": 45669787,
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.8.0/FAKE86922.zip",
+      "size": 45752911,
+      "installed_size": 45751867,
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "last_update": "2026-12-08",
-      "version": "v2.7.0",
+      "version": "v2.8.0",
       "category": "System & Jailbreak",
       "group": "Fan & cooling",
-      "sha256": "68c83af74d24b9654ddb793de0d9e05b8e7972e9db7d2bbe20f7dff0ea89e902",
+      "sha256": "bcfad9d8eef8cd98e4920aba1e2c68a6eb63fcd14ecf538e0a365f9abbb21d75",
       "author": "strongt1me",
       "port": 8086,
       "stars": 26,
@@ -93,16 +141,16 @@
       "kind": "app",
       "title_id": "PPSA86920",
       "filename": "PPSA86920.zip",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.80/PPSA86920.zip",
-      "size": 5741687,
-      "installed_size": 10534007,
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.81/PPSA86920.zip",
+      "size": 5743685,
+      "installed_size": 10534231,
       "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
       "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
       "last_update": "2026-12-08",
-      "version": "v2.6.80",
+      "version": "v2.6.81",
       "category": "Utilities & Tools",
       "group": "Utilities",
-      "sha256": "911970c890e987a24152eaa126fa172d572b82939ca5233cc67c94660c7b65dc",
+      "sha256": "8d5f11da7fe02edbec54022b5a562d0219c7aa8b4b8d4922d799df3125ccb2f7",
       "author": "strongt1me",
       "port": 8090,
       "stars": 16,
@@ -113,20 +161,20 @@
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.18.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.18/PS5Upload-Play-FAKE99261-13.1.18.zip",
-      "size": 19796823,
-      "installed_size": 51700303,
+      "filename": "PS5Upload-Play-FAKE99261-13.1.20.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/PS5Upload-Play-FAKE99261-13.1.20.zip",
+      "size": 19830500,
+      "installed_size": 51790153,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-08",
-      "version": "v13.1.18",
+      "version": "v13.1.20",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "056282a5e5252544629f5c1c46ccdca39406844f5884a315060b311e7629e09f",
+      "sha256": "5fceeac95d531aff7ac904bf14a8255e35a3276b2253bb0999985619f447a207",
       "author": "phantomptr",
       "port": 9120,
-      "stars": 1718,
+      "stars": 1721,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -153,30 +201,6 @@
       "port": 2121,
       "stars": 17,
       "icon_key": "a9410382e25577673d168480f82e4586f8c0cc72f2bb84e14290694ee255e663"
-    },
-    {
-      "id": "pc5-ppsa11018-test",
-      "name": "PC5",
-      "kind": "app",
-      "title_id": "PPSA11018",
-      "filename": "PPSA11018-test.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test6/PPSA11018-test.zip",
-      "size": 328429471,
-      "installed_size": 941032796,
-      "elfs": [
-        "PPSA11018/lapy.elf",
-        "PPSA11018/pc5child.elf"
-      ],
-      "source": "https://github.com/bornaradusin/PC5/releases",
-      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
-      "last_update": "2026-12-07",
-      "version": "v2.6.2-test6",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "163ac16cc746002d9231f74dbee03ade10489b6bd93fa10d03e9368ebf7f5e5a",
-      "author": "bornaradusin",
-      "stars": 195,
-      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "playden-ps5",
@@ -224,32 +248,8 @@
       "sha256": "f3bfe788cbe50135a1feb762b6a199e1ba4bbbf909624a84a27892c3ef5052c2",
       "author": "Darkatek7",
       "port": 47990,
-      "stars": 94,
+      "stars": 96,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
-    },
-    {
-      "id": "ps5-cleanup-ps5cleanup-app-1-6",
-      "name": "PS5-Cleanup",
-      "kind": "app",
-      "title_id": "PSCL00001",
-      "filename": "PS5Cleanup_App_1.6.zip",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.6/PS5Cleanup_App_1.6.zip",
-      "size": 27455770,
-      "installed_size": 57280243,
-      "elfs": [
-        "PSCL00001/ps5cleanup.elf"
-      ],
-      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
-      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "last_update": "2026-12-07",
-      "version": "v1.6",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "sha256": "6d3ccaa7f7a13ab3f53e8ea84c9bff9ae50d00645fd51fae46cac11f7d0ef4dc",
-      "author": "xXBneutzerNameXx",
-      "port": 9100,
-      "stars": 174,
-      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
       "id": "dcord",
@@ -275,7 +275,7 @@
       "category": "Utilities & Tools",
       "sha256": "618e796a6ec6c129f3a67d2c5865bd2504994b635d7c1b5255646baa19001288",
       "author": "abhi245y",
-      "stars": 41,
+      "stars": 42,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -324,7 +324,7 @@
       "sha256": "f8303cfe41a520daeffc7a190fdf68ad94a731665925253ed15b1b7acf79ced6",
       "author": "XeN-Made",
       "port": 9062,
-      "stars": 50,
+      "stars": 51,
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
     },
     {
@@ -420,7 +420,7 @@
       "sha256": "6d0a16219ed98f29f3fadef63ef19b0265ca60ccb3b8ac1483c255dcbc3a48e3",
       "author": "Darkatek7",
       "port": 7860,
-      "stars": 18,
+      "stars": 19,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -527,7 +527,7 @@
       "sha256": "c39a44ff98d50fb00189c5037a2b4139f5ba27c327d925f0f603e26a773ad0ff",
       "author": "s0liton",
       "port": 8780,
-      "stars": 137,
+      "stars": 139,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -575,7 +575,7 @@
       "group": "Recomp ports",
       "sha256": "a23072f726919a178142cb1924dc74afd61e26e4d8f1366f25fa934a9c6f845f",
       "author": "SecondCoat",
-      "stars": 38,
+      "stars": 40,
       "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
@@ -603,7 +603,7 @@
       "group": "Free shops",
       "sha256": "46094ac0813394f2328dbf0065e4638b915308a8da34b67365262d18bc78b533",
       "author": "D3ATHLY",
-      "stars": 933,
+      "stars": 934,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -656,7 +656,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 155,
+      "stars": 154,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1012,7 +1012,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 477,
+      "stars": 478,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -1059,7 +1059,7 @@
       "group": "Utilities",
       "sha256": "3d5a85f2cc86a891de46d1b6e9a70a8b8b3806ee3b176fe46791d791c038c2f9",
       "author": "kvaps",
-      "stars": 55,
+      "stars": 56,
       "icon_key": "384df0247d248379fd72e7bf085abcd1f528abe33935787e03ab05299dbb78d6"
     },
     {
@@ -1104,7 +1104,7 @@
       "sha256": "733f075ba5a861b16c5ac1839bc78c106675fa3e01fc744559ce3538962d813c",
       "author": "saawant12",
       "port": 34177,
-      "stars": 1518,
+      "stars": 1516,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1305,7 +1305,7 @@
       "group": "Emulators",
       "sha256": "0e0da671d1d9d41b8e9c2a51ed72ddd9262bac113abaa8eab2585569550e1563",
       "author": "ZiZc3",
-      "stars": 222,
+      "stars": 223,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1586,7 +1586,7 @@
       "sha256": "7cbc702f18610fc09bd361813a83dd639353c3631b7f796e620539408f395d27",
       "author": "ZiZc3",
       "port": 8080,
-      "stars": 80,
+      "stars": 79,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1656,7 +1656,7 @@
       "group": "Recomp ports",
       "sha256": "edae7739aa3316f0c92a5bdae463eae9e2190ba3894bf885db8e6208c524ce14",
       "author": "ZiZc3",
-      "stars": 50,
+      "stars": 51,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2116,7 +2116,7 @@
       "sha256": "5421748f70080d212dfe99cfedb6bee3bc465eaea7883588497574490df5b42b",
       "author": "cobanov",
       "port": 8081,
-      "stars": 907,
+      "stars": 909,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -2520,7 +2520,7 @@
       "group": "Emulators",
       "sha256": "5177d7cfa47be6b207e28b1b68c94c7ef6b475168ebc8d23942da135eda8ebf2",
       "author": "heydemoura",
-      "stars": 76,
+      "stars": 77,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -2673,7 +2673,7 @@
       "sha256": "1feb0321a4b79c965b86e8ebd3b7b6a7294a19ef311df5ba831a642dd4dd527e",
       "author": "MiladRTX",
       "port": 2878,
-      "stars": 60,
+      "stars": 61,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -3450,7 +3450,7 @@
       "sha256": "5f4b4aad87c3b9e4b29a9bafd056e510e7805cf87522af1a34a4d01be1b628d2",
       "author": "abhi245y",
       "port": 8081,
-      "stars": 529,
+      "stars": 530,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -4639,7 +4639,7 @@
       "group": "Fan & cooling",
       "sha256": "6006a16f6862829d2c0a6dcf686e593c717fe3792d838ad79d298aa58d4b3c75",
       "author": "drakmor",
-      "stars": 94,
+      "stars": 96,
       "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },
     {
