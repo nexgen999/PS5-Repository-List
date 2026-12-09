@@ -6,34 +6,34 @@
       "id": "garlic-worker-garlic-worker-ps4",
       "name": "garlic-worker (garlic-worker-ps4.elf)",
       "filename": "garlic-worker-ps4.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.6/garlic-worker-ps4.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.9/garlic-worker-ps4.elf",
       "source": "https://github.com/earthonion/garlic-worker/releases",
-      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.6/garlic-worker-ps4.elf",
+      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.9/garlic-worker-ps4.elf",
       "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
       "last_update": "2026-12-09",
-      "version": "v1.7.6",
+      "version": "v1.7.9",
       "category": "Files & Saves",
       "group": "Saves",
-      "checksum": "2ed884b46b4a341baa30266c19804cd7ecbdaebf4437c9237c7e4015c395eada",
+      "checksum": "bad50787131d01997aadec3c242c3412f6a1fc9f55fc10f1cdd57fc61bab41c3",
       "author": "earthonion",
-      "stars": 24,
+      "stars": 25,
       "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
       "id": "garlic-worker-garlic-worker-ps5",
       "name": "garlic-worker (garlic-worker-ps5.elf)",
       "filename": "garlic-worker-ps5.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.6/garlic-worker-ps5.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.9/garlic-worker-ps5.elf",
       "source": "https://github.com/earthonion/garlic-worker/releases",
-      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.6/garlic-worker-ps5.elf",
+      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.9/garlic-worker-ps5.elf",
       "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
       "last_update": "2026-12-09",
-      "version": "v1.7.6",
+      "version": "v1.7.9",
       "category": "Files & Saves",
       "group": "Saves",
-      "checksum": "afbe50ad7fd4f234454ec4200a298199cdb6e59032fe651cc2d61a0de5188719",
+      "checksum": "d538deae83e8c56e388446a90273e460b0125042cdab46d2e778a97ffae9ed83",
       "author": "earthonion",
-      "stars": 24,
+      "stars": 25,
       "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
@@ -51,7 +51,7 @@
       "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5",
       "author": "owendswang",
       "port": 8888,
-      "stars": 434,
+      "stars": 439,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -69,7 +69,7 @@
       "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
       "author": "owendswang",
       "port": 8888,
-      "stars": 434,
+      "stars": 439,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -87,7 +87,7 @@
       "checksum": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2",
       "author": "earthonion",
       "port": 8082,
-      "stars": 294,
+      "stars": 296,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {

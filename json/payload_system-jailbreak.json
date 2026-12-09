@@ -3,6 +3,25 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "onionhen",
+      "name": "onionHEN",
+      "filename": "OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
+      "description": "Yet another HEN enabler for jailbroken PS5",
+      "last_update": "2026-12-09",
+      "version": "v1.0.0-beta4",
+      "category": "System & Jailbreak",
+      "group": "HEN loaders",
+      "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0",
+      "author": "aydencharles",
+      "port": 12800,
+      "stars": 721,
+      "fw_max": 1360,
+      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+    },
+    {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
       "filename": "PS5_Cooling_System_Center_v2.8.0.elf",
@@ -21,25 +40,6 @@
       "fw_min": 100,
       "fw_max": 1422,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "onionhen",
-      "name": "onionHEN",
-      "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
-      "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
-      "description": "Yet another HEN enabler for jailbroken PS5",
-      "last_update": "2026-12-07",
-      "version": "v1.0.0-beta3",
-      "category": "System & Jailbreak",
-      "group": "HEN loaders",
-      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
-      "author": "aydencharles",
-      "port": 12800,
-      "stars": 717,
-      "fw_max": 1360,
-      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
       "id": "ps5-unified-autoloader",
@@ -72,7 +72,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 995,
+      "stars": 999,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -89,7 +89,7 @@
       "group": "kstuff",
       "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
       "author": "EchoStretch",
-      "stars": 1287,
+      "stars": 1307,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -159,7 +159,7 @@
       "checksum": "dbdecc6187bd43a1f3e84c47874c50c8546673accc969918340c7522a3bb299e",
       "author": "Michele-M-Media",
       "port": 12800,
-      "stars": 262,
+      "stars": 261,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
@@ -234,7 +234,7 @@
       "checksum": "7f6720795036c51025ddaef5692f62cda3988c67c7c338e3b617b9c98d36cff3",
       "author": "MiladRTX",
       "port": 2878,
-      "stars": 61,
+      "stars": 62,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -305,7 +305,7 @@
       "group": "HEN loaders",
       "checksum": "8535d399612d61c50a528b2ae416f2fc3ccfb7480296df99c17302583fb3e345",
       "author": "Michele-M-Media",
-      "stars": 67,
+      "stars": 68,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
     },
     {

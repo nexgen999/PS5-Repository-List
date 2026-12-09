@@ -1579,9 +1579,9 @@
  },
  "https://github.com/kiikeep/KIK-Trophy/releases/download/v1.3.2/KIK-Trophy-v1.3.2-Source.zip": null,
  "https://github.com/kiikeep/KIK-Trophy/releases/download/v1.3.2/KIK-Trophy-v1.3.2-Windows-x64.zip": null,
- "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.13/PatchDL_v0.3.13.zip": {
+ "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/PatchDL_v0.3.14.zip": {
   "kind": "payloads",
-  "installed_size": 10521075,
+  "installed_size": 10524325,
   "elfs": [
    "patchdl-ps5.elf"
   ],
@@ -1619,11 +1619,11 @@
    "PPSA99403/store-worker.elf"
   ]
  },
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.1/playden-kit-0.43.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.1/playden-ps5-0.14.0-beta.1.zip": {
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.2/playden-kit-0.44.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.2/playden-ps5-0.14.0-beta.2.zip": {
   "kind": "app",
   "title_id": "FAKE77031",
-  "installed_size": 140299761,
+  "installed_size": 140499518,
   "elfs": [
    "FAKE77031/lapy.elf",
    "FAKE77031/self-update-relaunch.elf",

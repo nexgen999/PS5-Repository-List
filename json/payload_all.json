@@ -6,35 +6,71 @@
       "id": "garlic-worker-garlic-worker-ps4",
       "name": "garlic-worker (garlic-worker-ps4.elf)",
       "filename": "garlic-worker-ps4.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.6/garlic-worker-ps4.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.9/garlic-worker-ps4.elf",
       "source": "https://github.com/earthonion/garlic-worker/releases",
-      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.6/garlic-worker-ps4.elf",
+      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.9/garlic-worker-ps4.elf",
       "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
       "last_update": "2026-12-09",
-      "version": "v1.7.6",
+      "version": "v1.7.9",
       "category": "Files & Saves",
       "group": "Saves",
-      "checksum": "2ed884b46b4a341baa30266c19804cd7ecbdaebf4437c9237c7e4015c395eada",
+      "checksum": "bad50787131d01997aadec3c242c3412f6a1fc9f55fc10f1cdd57fc61bab41c3",
       "author": "earthonion",
-      "stars": 24,
+      "stars": 25,
       "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
       "id": "garlic-worker-garlic-worker-ps5",
       "name": "garlic-worker (garlic-worker-ps5.elf)",
       "filename": "garlic-worker-ps5.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.6/garlic-worker-ps5.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.9/garlic-worker-ps5.elf",
       "source": "https://github.com/earthonion/garlic-worker/releases",
-      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.6/garlic-worker-ps5.elf",
+      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.9/garlic-worker-ps5.elf",
       "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
       "last_update": "2026-12-09",
-      "version": "v1.7.6",
+      "version": "v1.7.9",
       "category": "Files & Saves",
       "group": "Saves",
-      "checksum": "afbe50ad7fd4f234454ec4200a298199cdb6e59032fe651cc2d61a0de5188719",
+      "checksum": "d538deae83e8c56e388446a90273e460b0125042cdab46d2e778a97ffae9ed83",
       "author": "earthonion",
-      "stars": 24,
+      "stars": 25,
       "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
+    },
+    {
+      "id": "onionhen",
+      "name": "onionHEN",
+      "filename": "OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
+      "description": "Yet another HEN enabler for jailbroken PS5",
+      "last_update": "2026-12-09",
+      "version": "v1.0.0-beta4",
+      "category": "System & Jailbreak",
+      "group": "HEN loaders",
+      "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0",
+      "author": "aydencharles",
+      "port": 12800,
+      "stars": 721,
+      "fw_max": 1360,
+      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+    },
+    {
+      "id": "ps5-bazzite-deck",
+      "name": "ps5-bazzite-deck",
+      "filename": "bazzite-bootc-loader-v3.4.6.elf",
+      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.6/bazzite-bootc-loader-v3.4.6.elf",
+      "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases",
+      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.6/bazzite-bootc-loader-v3.4.6.elf",
+      "description": "Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5",
+      "last_update": "2026-12-09",
+      "version": "v3.4.6",
+      "category": "Loaders",
+      "group": "Linux",
+      "checksum": "77f7a6c2c8ced3328694ab82f8fe6502f4115a527dd6007e4c858771b613a2d4",
+      "author": "VivaLaVent",
+      "stars": 669,
+      "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
       "id": "ps5-cleanup",
@@ -51,7 +87,7 @@
       "checksum": "95805443e3a1bd5e4187dcdd4b30d6edab26e865b7d05590b9d98e1759cb0a3e",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 174,
+      "stars": 177,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -70,7 +106,7 @@
       "checksum": "8dc0bf9736135de0b8aa9365bfe82a97f75b34db89276b64cc6cdbc876fa6403",
       "author": "coru182",
       "port": 8099,
-      "stars": 46,
+      "stars": 47,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -87,8 +123,82 @@
       "checksum": "4452070f4452f6fd5b8c7c91bf5132a2c5776515840915e35a0e5ea879ce55e2",
       "author": "coru182",
       "port": 8099,
-      "stars": 46,
+      "stars": 47,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
+    },
+    {
+      "id": "ps5-dump-forge",
+      "name": "ps5-dump-forge",
+      "filename": "ps5-dump-forge-0.6.3-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.3/ps5-dump-forge-0.6.3-ps5.elf",
+      "source": "https://github.com/quer3q/ps5-dump-forge/releases",
+      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.3/ps5-dump-forge-0.6.3-ps5.elf",
+      "description": "A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself.",
+      "last_update": "2026-12-09",
+      "version": "v0.6.3",
+      "category": "Games",
+      "group": "PC apps",
+      "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
+      "author": "quer3q",
+      "port": 8095,
+      "stars": 668,
+      "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
+    },
+    {
+      "id": "ps5-exporter",
+      "name": "ps5-exporter",
+      "filename": "ps5-exporter.elf",
+      "url": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.2/ps5-exporter.elf",
+      "source": "https://github.com/Marice/ps5-exporter/releases",
+      "source_direct": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.2/ps5-exporter.elf",
+      "description": "Prometheus exporter payload for a jailbroken PS5: temperatures, uptime, storage and ShadowMountPlus game state on /metrics",
+      "last_update": "2026-12-09",
+      "version": "v0.3.2",
+      "category": "Monitoring & Debugging",
+      "group": "Utilities",
+      "checksum": "89f73c67fd9e3ed0c8239bafb9aac89e3c4e3359ed07a5ae8595e44e7883b131",
+      "author": "Marice",
+      "port": 9100,
+      "stars": 14,
+      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
+    },
+    {
+      "id": "ps5-fpsunlocker-gta6",
+      "name": "ps5-fpsunlocker-gta6",
+      "filename": "ViceTuner_v2.2.0.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.2.0/ViceTuner_v2.2.0.elf",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
+      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.2.0/ViceTuner_v2.2.0.elf",
+      "description": "ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
+      "last_update": "2026-12-09",
+      "version": "v2.2.0",
+      "category": "PPSA38500",
+      "group": "GTA VI",
+      "checksum": "8a3ddf04cc24740feee3da2be12aae299b74ce308fcb3d97ab1fde409b9d9b46",
+      "author": "HSgod",
+      "port": 6160,
+      "stars": 796,
+      "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
+    },
+    {
+      "id": "ps5-patchdl",
+      "name": "ps5-patchdl",
+      "filename": "patchdl_0.3.14.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/patchdl_0.3.14.elf",
+      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/patchdl_0.3.14.elf",
+      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
+      "last_update": "2026-12-09",
+      "version": "v0.3.14",
+      "category": "Games",
+      "group": "Game dumps",
+      "checksum": "9fad5acfb60be984da6f401f559669153102fbb072f7f27de67ebed5161c1f10",
+      "author": "knutwurst",
+      "port": 12880,
+      "stars": 349,
+      "fw_min": 100,
+      "fw_max": 1360,
+      "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
     },
     {
       "id": "lpz-framegen",
@@ -105,7 +215,7 @@
       "checksum": "87f1f738122a23fc37b543da516c816c67ddd1788959be7d8dcc67bf00b6e0fa",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 620,
+      "stars": 622,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -123,7 +233,7 @@
       "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
       "author": "gasb07",
       "port": 8765,
-      "stars": 261,
+      "stars": 262,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
@@ -183,7 +293,7 @@
       "checksum": "082574651a2e67444c0d45eb13d51d1c688d58545ca37a01ac71619fa8d1daea",
       "author": "phantomptr",
       "port": 9120,
-      "stars": 1721,
+      "stars": 1731,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
@@ -207,42 +317,6 @@
       "icon_key": "9a4ad6e33224cd9a01833e06bb445008d9e33030c3ba5cd2f6df2fd9a2d3f036"
     },
     {
-      "id": "onionhen",
-      "name": "onionHEN",
-      "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
-      "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
-      "description": "Yet another HEN enabler for jailbroken PS5",
-      "last_update": "2026-12-07",
-      "version": "v1.0.0-beta3",
-      "category": "System & Jailbreak",
-      "group": "HEN loaders",
-      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
-      "author": "aydencharles",
-      "port": 12800,
-      "stars": 717,
-      "fw_max": 1360,
-      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "filename": "kstuff-ng-e065672.elf",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.1/kstuff-ng-e065672.elf",
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.1/kstuff-ng-e065672.elf",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-07",
-      "version": "v0.14.0-beta.1",
-      "category": "Games",
-      "group": "Emulators",
-      "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
-      "author": "leolobato",
-      "stars": 1142,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
-    },
-    {
       "id": "pldmgr",
       "name": "Payload Manager NG",
       "filename": "pldmgr-ng_v0.7.5.elf",
@@ -256,7 +330,7 @@
       "group": "Utilities",
       "checksum": "8fe1cde70d2a15e8d740fbfc7044404531813f9b94949b7a1fac0d8100ea8fbf",
       "author": "corgan2222",
-      "stars": 1,
+      "stars": 2,
       "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
     },
     {
@@ -276,41 +350,6 @@
       "port": 9161,
       "stars": 2,
       "icon_key": "08cfbabe6aeb0b8d5c5d7644112466c03c5f8970c7d631d6bd1915531eb07334"
-    },
-    {
-      "id": "ps5-bazzite-deck",
-      "name": "ps5-bazzite-deck",
-      "filename": "bazzite-bootc-loader-v3.4.5.elf",
-      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.5/bazzite-bootc-loader-v3.4.5.elf",
-      "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases",
-      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.5/bazzite-bootc-loader-v3.4.5.elf",
-      "description": "Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5",
-      "last_update": "2026-12-07",
-      "version": "v3.4.5",
-      "category": "Loaders",
-      "group": "Linux",
-      "checksum": "77f7a6c2c8ced3328694ab82f8fe6502f4115a527dd6007e4c858771b613a2d4",
-      "author": "VivaLaVent",
-      "stars": 668,
-      "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
-    },
-    {
-      "id": "ps5-fpsunlocker-gta6",
-      "name": "ps5-fpsunlocker-gta6",
-      "filename": "ViceTuner_v2.1.1.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.1/ViceTuner_v2.1.1.elf",
-      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.1/ViceTuner_v2.1.1.elf",
-      "description": "ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "last_update": "2026-12-07",
-      "version": "v2.1.1",
-      "category": "PPSA38500",
-      "group": "GTA VI",
-      "checksum": "8378200a9e42f173d530dd6a0f5ba1970518712f2a8f32e0c2dc1cb53661e639",
-      "author": "HSgod",
-      "port": 6160,
-      "stars": 795,
-      "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
       "id": "ps5-unified-autoloader",
@@ -344,7 +383,7 @@
       "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5",
       "author": "owendswang",
       "port": 8888,
-      "stars": 434,
+      "stars": 439,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -362,7 +401,7 @@
       "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
       "author": "owendswang",
       "port": 8888,
-      "stars": 434,
+      "stars": 439,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -379,7 +418,7 @@
       "group": "WebKit autoloaders",
       "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
       "author": "itsPLK",
-      "stars": 1941,
+      "stars": 1955,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -433,7 +472,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1290,
+      "stars": 1295,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -469,7 +508,7 @@
       "checksum": "a31d566c92bbe8affedffb8b019f47ebf9c782e5d799077174ef85ca5f5c868c",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 92,
+      "stars": 94,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -491,24 +530,6 @@
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
-      "id": "ps5-dump-forge",
-      "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.6.2-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
-      "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
-      "description": "A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself.",
-      "last_update": "2026-12-05",
-      "version": "v0.6.2",
-      "category": "Games",
-      "group": "PC apps",
-      "checksum": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
-      "author": "quer3q",
-      "port": 8095,
-      "stars": 667,
-      "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
-    },
-    {
       "id": "ps5-payload-manager",
       "name": "ps5-payload-manager",
       "filename": "pldmgr_v0.6.6.elf",
@@ -522,7 +543,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 995,
+      "stars": 999,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -589,7 +610,7 @@
       "checksum": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2",
       "author": "earthonion",
       "port": 8082,
-      "stars": 294,
+      "stars": 296,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -606,7 +627,7 @@
       "group": "kstuff",
       "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
       "author": "EchoStretch",
-      "stars": 1287,
+      "stars": 1307,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -623,7 +644,7 @@
       "group": "GTA VI",
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "author": "Swordpdf",
-      "stars": 672,
+      "stars": 687,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -640,7 +661,7 @@
       "group": "GTA VI",
       "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
       "author": "Swordpdf",
-      "stars": 672,
+      "stars": 687,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -657,7 +678,7 @@
       "group": "GTA VI",
       "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
       "author": "Swordpdf",
-      "stars": 672,
+      "stars": 687,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -674,7 +695,7 @@
       "checksum": "b139b8701847643caef7a21a486b083804cab5da5423019b3397e5987a12d630",
       "author": "s0liton",
       "port": 8780,
-      "stars": 139,
+      "stars": 140,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -691,7 +712,7 @@
       "checksum": "093a4db5ce63739359c6b536116c1f691411ff041453b84d81a832a86b87f53d",
       "author": "s0liton",
       "port": 8780,
-      "stars": 139,
+      "stars": 140,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -793,7 +814,7 @@
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "author": "OpenSourcereR-dev",
       "port": 744,
-      "stars": 233,
+      "stars": 235,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
@@ -915,7 +936,7 @@
       "checksum": "92f379841cf00f1ab813e64a47885c5a3797b0774bec9b631a6577914bcfaa79",
       "author": "seregonwar",
       "port": 2121,
-      "stars": 147,
+      "stars": 151,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -933,7 +954,7 @@
       "checksum": "d7eddc1b4ca374d1b4a4ab2aeaad45e13202a1e32fe78722485cc11877388be9",
       "author": "seregonwar",
       "port": 2121,
-      "stars": 147,
+      "stars": 151,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -951,7 +972,7 @@
       "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1",
       "author": "seregonwar",
       "port": 2121,
-      "stars": 147,
+      "stars": 151,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -969,7 +990,7 @@
       "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf",
       "author": "seregonwar",
       "port": 2121,
-      "stars": 147,
+      "stars": 151,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -1036,7 +1057,7 @@
       "category": "Loaders",
       "checksum": "779b341d3697526db6efb2ddc78212daa04d86694096eb86b9855f9b732c4ee3",
       "author": "abrocoma",
-      "stars": 107,
+      "stars": 109,
       "icon_key": "0d1104152e323fafacca123beb7bcc68eb4d3f667037a80c66b5e94837246ed4"
     },
     {
@@ -1125,7 +1146,7 @@
       "group": "Utilities",
       "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
       "author": "zerodayofficial",
-      "stars": 156,
+      "stars": 157,
       "fw_min": 600,
       "fw_max": 1360,
       "icon_key": "dfde01f3d9e5bcdd4588db68fe304252a73693b8839e95fb856580288e24ee46"
@@ -1162,7 +1183,7 @@
       "checksum": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458",
       "author": "ps5-payload-dev",
       "port": 9021,
-      "stars": 212,
+      "stars": 213,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -1253,28 +1274,8 @@
       "group": "Remote control",
       "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
       "author": "saawant12",
-      "stars": 68,
+      "stars": 69,
       "icon_key": "a034c5341fb8048dbf310ddf93e3bd0d43223c73594898807e30d44f043682f3"
-    },
-    {
-      "id": "ps5-patchdl",
-      "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.13.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.13/patchdl_0.3.13.elf",
-      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.13/patchdl_0.3.13.elf",
-      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "last_update": "2026-11-14",
-      "version": "v0.3.13",
-      "category": "Games",
-      "group": "Game dumps",
-      "checksum": "257cce632b9ad701094dad3f8c0206ff87ab6b417415a57ebfd558c5ee3b0c50",
-      "author": "knutwurst",
-      "port": 12880,
-      "stars": 348,
-      "fw_min": 100,
-      "fw_max": 1360,
-      "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
     },
     {
       "id": "memdbg-memdbg-ps4",
@@ -1327,7 +1328,7 @@
       "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
       "author": "gasb07",
       "port": 8770,
-      "stars": 259,
+      "stars": 262,
       "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
     },
     {
@@ -1596,7 +1597,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1705,
+      "stars": 1714,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -1755,7 +1756,7 @@
       "checksum": "dbdecc6187bd43a1f3e84c47874c50c8546673accc969918340c7522a3bb299e",
       "author": "Michele-M-Media",
       "port": 12800,
-      "stars": 262,
+      "stars": 261,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
@@ -2134,7 +2135,7 @@
       "checksum": "e27473f0f5d3a9c544ed075f3f0a0e831377e0ab5e6316dce81ad732a99c04eb",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 45,
+      "stars": 47,
       "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
@@ -2153,7 +2154,7 @@
       "checksum": "90a1ee926eba4277e1ed2827191151872e4d113de0c566614db51d1b4506230c",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 45,
+      "stars": 47,
       "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
@@ -2279,7 +2280,7 @@
       "checksum": "7f6720795036c51025ddaef5692f62cda3988c67c7c338e3b617b9c98d36cff3",
       "author": "MiladRTX",
       "port": 2878,
-      "stars": 61,
+      "stars": 62,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -2367,7 +2368,7 @@
       "group": "Utilities",
       "checksum": "7ff24f54d70277babc7ff10d143020be97daaf0b559fd07429fc19f6e99e5536",
       "author": "fluffy-godzilla",
-      "stars": 10,
+      "stars": 11,
       "icon_key": "9154fe831f9b0fe2614c9c7af5d8768a04457dd195caf4ed2222b633b4b03483"
     },
     {
@@ -2453,7 +2454,7 @@
       "group": "Controllers",
       "checksum": "c5f257ca2bf2f95949d09f95dd6feb3353b2ad37e24c972d09fccc3beb11301c",
       "author": "ItsBlurf",
-      "stars": 160,
+      "stars": 161,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -2470,7 +2471,7 @@
       "group": "Controllers",
       "checksum": "100a21631a86a1fed456d822bb923012252575adf9cb0ca8e5346ccdacb38da5",
       "author": "ItsBlurf",
-      "stars": 160,
+      "stars": 161,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -2487,7 +2488,7 @@
       "group": "Controllers",
       "checksum": "fab1ad04daf8346e5952c115f3a08621598d29e222ff80e328a14e73a0f968c8",
       "author": "ItsBlurf",
-      "stars": 160,
+      "stars": 161,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -2541,24 +2542,6 @@
       "author": "cy33hc",
       "stars": 8,
       "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
-    },
-    {
-      "id": "ps5-exporter",
-      "name": "ps5-exporter",
-      "filename": "ps5-exporter.elf",
-      "url": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.1/ps5-exporter.elf",
-      "source": "https://github.com/Marice/ps5-exporter/releases",
-      "source_direct": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.1/ps5-exporter.elf",
-      "description": "Prometheus exporter payload for a jailbroken PS5: temperatures, uptime, storage and ShadowMountPlus game state on /metrics",
-      "last_update": "2026-10-19",
-      "version": "v0.3.1",
-      "category": "Monitoring & Debugging",
-      "group": "Utilities",
-      "checksum": "ff0c36333ba44da20a05039f148b644225edfeeac80e7c12006f767681739862",
-      "author": "Marice",
-      "port": 9100,
-      "stars": 14,
-      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
       "id": "ps5-signal-ps5-signal",
@@ -3122,7 +3105,7 @@
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "author": "Loopayeh",
       "port": 12800,
-      "stars": 251,
+      "stars": 253,
       "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {
@@ -3401,7 +3384,7 @@
       "group": "Linux",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "author": "ps5-linux",
-      "stars": 659,
+      "stars": 661,
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
@@ -3538,7 +3521,7 @@
       "group": "HEN loaders",
       "checksum": "8535d399612d61c50a528b2ae416f2fc3ccfb7480296df99c17302583fb3e345",
       "author": "Michele-M-Media",
-      "stars": 67,
+      "stars": 68,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
     },
     {
@@ -3574,7 +3557,7 @@
       "checksum": "e55e90aaade13b6e0d4316c1597ef90a21b67a06475c3e25de054224bc1e941b",
       "author": "juma-sayeh",
       "port": 5910,
-      "stars": 299,
+      "stars": 298,
       "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {
@@ -3643,7 +3626,7 @@
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
       "author": "drakmor",
       "port": 53,
-      "stars": 715,
+      "stars": 720,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -3663,7 +3646,7 @@
       "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180",
       "author": "drakmor",
       "port": 53,
-      "stars": 715,
+      "stars": 720,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -4143,7 +4126,7 @@
       "group": "Game dumps",
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
       "author": "BestPig",
-      "stars": 305,
+      "stars": 306,
       "fw_max": 1200,
       "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     },

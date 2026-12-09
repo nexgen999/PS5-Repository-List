@@ -3,6 +3,24 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "ps5-exporter",
+      "name": "ps5-exporter",
+      "filename": "ps5-exporter.elf",
+      "url": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.2/ps5-exporter.elf",
+      "source": "https://github.com/Marice/ps5-exporter/releases",
+      "source_direct": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.2/ps5-exporter.elf",
+      "description": "Prometheus exporter payload for a jailbroken PS5: temperatures, uptime, storage and ShadowMountPlus game state on /metrics",
+      "last_update": "2026-12-09",
+      "version": "v0.3.2",
+      "category": "Monitoring & Debugging",
+      "group": "Utilities",
+      "checksum": "89f73c67fd9e3ed0c8239bafb9aac89e3c4e3359ed07a5ae8595e44e7883b131",
+      "author": "Marice",
+      "port": 9100,
+      "stars": 14,
+      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
+    },
+    {
       "id": "ps5debug-ng",
       "name": "ps5debug-NG",
       "filename": "ps5debug-NG_v1.3.3.elf",
@@ -16,7 +34,7 @@
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "author": "OpenSourcereR-dev",
       "port": 744,
-      "stars": 233,
+      "stars": 235,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
@@ -193,24 +211,6 @@
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "author": "Marice",
       "stars": 15,
-      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
-    },
-    {
-      "id": "ps5-exporter",
-      "name": "ps5-exporter",
-      "filename": "ps5-exporter.elf",
-      "url": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.1/ps5-exporter.elf",
-      "source": "https://github.com/Marice/ps5-exporter/releases",
-      "source_direct": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.1/ps5-exporter.elf",
-      "description": "Prometheus exporter payload for a jailbroken PS5: temperatures, uptime, storage and ShadowMountPlus game state on /metrics",
-      "last_update": "2026-10-19",
-      "version": "v0.3.1",
-      "category": "Monitoring & Debugging",
-      "group": "Utilities",
-      "checksum": "ff0c36333ba44da20a05039f148b644225edfeeac80e7c12006f767681739862",
-      "author": "Marice",
-      "port": 9100,
-      "stars": 14,
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
