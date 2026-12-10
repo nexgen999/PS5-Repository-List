@@ -65,10 +65,10 @@
   "elfs": []
  },
  "https://github.com/BaZZtian/PhazonPrime/releases/download/v00.001.040/PhazonPrime-v00.001.040-source.zip": null,
- "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.280/PPSA99002.zip": {
+ "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.300/PPSA99002.zip": {
   "kind": "app",
   "title_id": "PPSA99002",
-  "installed_size": 112201746,
+  "installed_size": 114091083,
   "elfs": [
    "PPSA99002/lapy.elf",
    "PPSA99002/self-updater.elf"
@@ -1116,19 +1116,19 @@
   "installed_size": 21243631,
   "elfs": []
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test7/PPSA11018-test.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test8/PPSA11018-test.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 923022942,
+  "installed_size": 923283242,
   "elfs": [
    "PPSA11018/lapy.elf",
    "PPSA11018/pc5child.elf"
   ]
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test7/PPSA11018-update.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test8/PPSA11018-update.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 39330825,
+  "installed_size": 40350961,
   "elfs": []
  },
  "https://github.com/bornaradusin/ProsperoRadio/releases/download/01.000.010/PPSA99001.zip": {
@@ -1860,14 +1860,14 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/PS5Upload-13.1.20-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/PS5Upload-13.1.20-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/PS5Upload-13.1.20-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/PS5Upload-13.1.20-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/PS5Upload-Play-FAKE99261-13.1.20.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.23/PS5Upload-13.1.23-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.23/PS5Upload-13.1.23-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.23/PS5Upload-13.1.23-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.23/PS5Upload-13.1.23-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.23/PS5Upload-Play-FAKE99261-13.1.23.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
-  "installed_size": 51790153,
+  "installed_size": 52020927,
   "elfs": []
  },
  "https://github.com/premohq/PlayTendoh/releases/download/es-de-1/ES-DE-PS5.zip": null,

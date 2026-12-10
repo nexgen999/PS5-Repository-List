@@ -3,6 +3,74 @@
   "icons_url": "package_icons.json",
   "packages": [
     {
+      "id": "prosperolight",
+      "name": "ProsperoLight",
+      "kind": "app",
+      "title_id": "PPSA99002",
+      "filename": "PPSA99002.zip",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.300/PPSA99002.zip",
+      "size": 39826146,
+      "installed_size": 114091083,
+      "elfs": [
+        "PPSA99002/lapy.elf",
+        "PPSA99002/self-updater.elf"
+      ],
+      "source": "https://github.com/BlackBearRevived/ProsperoLight/releases",
+      "description": "An unofficial Moonlight port (game streaming) for PS5",
+      "last_update": "2026-12-10",
+      "version": "1.000.300",
+      "category": "Networking & Servers",
+      "sha256": "0cb83bf0da3df8a10df1f4c7ed95c17db13e6c534eda65c4dfb64eb76ddb85cc",
+      "author": "LedyBacer",
+      "stars": 178,
+      "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
+    },
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "kind": "app",
+      "title_id": "FAKE99261",
+      "filename": "PS5Upload-Play-FAKE99261-13.1.23.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.23/PS5Upload-Play-FAKE99261-13.1.23.zip",
+      "size": 19909379,
+      "installed_size": 52020927,
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-10",
+      "version": "v13.1.23",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "sha256": "3e364dd0502f178815e7055d72988c31e25046f721576991120a9167916287b8",
+      "author": "phantomptr",
+      "port": 9120,
+      "stars": 1734,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "pc5-ppsa11018-test",
+      "name": "PC5",
+      "kind": "app",
+      "title_id": "PPSA11018",
+      "filename": "PPSA11018-test.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test8/PPSA11018-test.zip",
+      "size": 321172481,
+      "installed_size": 923283242,
+      "elfs": [
+        "PPSA11018/lapy.elf",
+        "PPSA11018/pc5child.elf"
+      ],
+      "source": "https://github.com/bornaradusin/PC5/releases",
+      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
+      "last_update": "2026-12-09",
+      "version": "v2.6.2-test8",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "a87e9e18badc19b7a605809f51de3b2a225f9979fb75ed7c8ba3ec53f9dad467",
+      "author": "bornaradusin",
+      "stars": 211,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
+    },
+    {
       "id": "playden-ps5",
       "name": "playden-ps5",
       "kind": "app",
@@ -24,7 +92,7 @@
       "group": "Emulators",
       "sha256": "7f668ae2ad4d0c0c6fef363d15787d495041497e6fd2ed7cce7b5546aa8530ba",
       "author": "leolobato",
-      "stars": 1144,
+      "stars": 1146,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -48,7 +116,7 @@
       "sha256": "03fb296e9e10227457a319f5ded94b693297b5efc41c330052b1f831d84e36e5",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 177,
+      "stars": 182,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -70,53 +138,6 @@
       "author": "saschb2b",
       "stars": 59,
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
-    },
-    {
-      "id": "pc5-ppsa11018-test",
-      "name": "PC5",
-      "kind": "app",
-      "title_id": "PPSA11018",
-      "filename": "PPSA11018-test.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test7/PPSA11018-test.zip",
-      "size": 321093453,
-      "installed_size": 923022942,
-      "elfs": [
-        "PPSA11018/lapy.elf",
-        "PPSA11018/pc5child.elf"
-      ],
-      "source": "https://github.com/bornaradusin/PC5/releases",
-      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
-      "last_update": "2026-12-08",
-      "version": "v2.6.2-test7",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "7859f853c60deec205e25c7584dd10c790b911b5146bfcdf83c413a31e3474fe",
-      "author": "bornaradusin",
-      "stars": 207,
-      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
-    },
-    {
-      "id": "prosperolight",
-      "name": "ProsperoLight",
-      "kind": "app",
-      "title_id": "PPSA99002",
-      "filename": "PPSA99002.zip",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.280/PPSA99002.zip",
-      "size": 39145228,
-      "installed_size": 112201746,
-      "elfs": [
-        "PPSA99002/lapy.elf",
-        "PPSA99002/self-updater.elf"
-      ],
-      "source": "https://github.com/BlackBearRevived/ProsperoLight/releases",
-      "description": "An unofficial Moonlight port (game streaming) for PS5",
-      "last_update": "2026-12-08",
-      "version": "1.000.280",
-      "category": "Networking & Servers",
-      "sha256": "df3a664730215d12059eadbc197ca6efa9d2e040cbb53ad9992b5a926141926c",
-      "author": "LedyBacer",
-      "stars": 178,
-      "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
     },
     {
       "id": "ps5-cooling-system-center-pro-fake86921",
@@ -182,27 +203,6 @@
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "kind": "app",
-      "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.20.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/PS5Upload-Play-FAKE99261-13.1.20.zip",
-      "size": 19830500,
-      "installed_size": 51790153,
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-08",
-      "version": "v13.1.20",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "sha256": "5fceeac95d531aff7ac904bf14a8255e35a3276b2253bb0999985619f447a207",
-      "author": "phantomptr",
-      "port": 9120,
-      "stars": 1731,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
       "id": "chiral-ftp",
       "name": "Chiral-FTP",
       "kind": "app",
@@ -248,7 +248,7 @@
       "sha256": "f3bfe788cbe50135a1feb762b6a199e1ba4bbbf909624a84a27892c3ef5052c2",
       "author": "Darkatek7",
       "port": 47990,
-      "stars": 99,
+      "stars": 102,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -369,7 +369,7 @@
       "group": "Free shops",
       "sha256": "104a09a9b2c9a4d23ff3689071150debbcf5550156dd635134473fb56b52d0c0",
       "author": "darkxex",
-      "stars": 617,
+      "stars": 619,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -527,7 +527,7 @@
       "sha256": "c39a44ff98d50fb00189c5037a2b4139f5ba27c327d925f0f603e26a773ad0ff",
       "author": "s0liton",
       "port": 8780,
-      "stars": 140,
+      "stars": 141,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -575,7 +575,7 @@
       "group": "Recomp ports",
       "sha256": "a23072f726919a178142cb1924dc74afd61e26e4d8f1366f25fa934a9c6f845f",
       "author": "SecondCoat",
-      "stars": 42,
+      "stars": 44,
       "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
@@ -603,7 +603,7 @@
       "group": "Free shops",
       "sha256": "46094ac0813394f2328dbf0065e4638b915308a8da34b67365262d18bc78b533",
       "author": "D3ATHLY",
-      "stars": 939,
+      "stars": 942,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -656,7 +656,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 155,
+      "stars": 156,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -774,7 +774,7 @@
       "category": "Games",
       "sha256": "852ee699c1989b7fcc728db76373192503ce492ff496128e11e099ade6d74cbf",
       "author": "thelinkin3000",
-      "stars": 101,
+      "stars": 102,
       "icon_key": "027200bd38ff3257014d4c74a84782902617d1bc7d0c85eb2a5f67195a7c575f"
     },
     {
@@ -1059,7 +1059,7 @@
       "group": "Utilities",
       "sha256": "3d5a85f2cc86a891de46d1b6e9a70a8b8b3806ee3b176fe46791d791c038c2f9",
       "author": "kvaps",
-      "stars": 56,
+      "stars": 57,
       "icon_key": "384df0247d248379fd72e7bf085abcd1f528abe33935787e03ab05299dbb78d6"
     },
     {
@@ -1104,7 +1104,7 @@
       "sha256": "733f075ba5a861b16c5ac1839bc78c106675fa3e01fc744559ce3538962d813c",
       "author": "saawant12",
       "port": 34177,
-      "stars": 1516,
+      "stars": 1515,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1478,7 +1478,7 @@
       "group": "Utilities",
       "sha256": "f358e620d261df02d4e577a07c10745031ebfdf09a51f9f55ac9581df0051115",
       "author": "bps2414",
-      "stars": 21,
+      "stars": 23,
       "icon_key": "dcfe05bc971012c590a7c25da574a9254500e9c4965707c103de0d69fda36bd7"
     },
     {
@@ -1586,7 +1586,7 @@
       "sha256": "7cbc702f18610fc09bd361813a83dd639353c3631b7f796e620539408f395d27",
       "author": "ZiZc3",
       "port": 8080,
-      "stars": 79,
+      "stars": 80,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1832,7 +1832,7 @@
       "group": "Recomp ports",
       "sha256": "81b10bef7062b85194ceed1556c1dd7a01e84f7c4fca568c9237ab6d2da17f00",
       "author": "bizkut",
-      "stars": 21,
+      "stars": 22,
       "icon_key": "9cddded3c65e72d54a6413cbc2add1afa01bfee93a1e9ae974eb833bc1900819"
     },
     {
@@ -2739,7 +2739,7 @@
       "sha256": "4a2f71155950d4f56b168ae52ddd847af2d9c1d7a1a1d78e0c3b70b22102c5b2",
       "author": "VenezuelanBiggie24",
       "port": 7860,
-      "stars": 5,
+      "stars": 6,
       "icon_key": "8b576a60539eb9a827a82b8e6692a81cddb3af8cb8043ca03f16932b8f0f6321"
     },
     {
@@ -3450,7 +3450,7 @@
       "sha256": "5f4b4aad87c3b9e4b29a9bafd056e510e7805cf87522af1a34a4d01be1b628d2",
       "author": "abhi245y",
       "port": 8081,
-      "stars": 531,
+      "stars": 532,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
