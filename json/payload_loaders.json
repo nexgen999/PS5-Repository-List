@@ -3,6 +3,25 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "ps5-webkit-autoloader",
+      "name": "ps5-webkit-autoloader",
+      "filename": "webkit-autoloader-installer_v0.9.1-pre-8736bec.elf",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1-pre-8736bec/webkit-autoloader-installer_v0.9.1-pre-8736bec.elf",
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
+      "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1-pre-8736bec/webkit-autoloader-installer_v0.9.1-pre-8736bec.elf",
+      "description": "An automated payload loader for exploited PS5 consoles",
+      "last_update": "2026-12-10",
+      "version": "v0.9.1-pre-8736bec",
+      "category": "Loaders",
+      "group": "WebKit autoloaders",
+      "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
+      "author": "itsPLK",
+      "stars": 1977,
+      "fw_min": 300,
+      "fw_max": 1360,
+      "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
+    },
+    {
       "id": "ps5-bazzite-deck",
       "name": "ps5-bazzite-deck",
       "filename": "bazzite-bootc-loader-v3.4.9.elf",
@@ -16,27 +35,8 @@
       "group": "Linux",
       "checksum": "c1a180ed2d6b9318f625b69bc47d84a3fad7a2ae7233086ee3951bc16024b0d1",
       "author": "VivaLaVent",
-      "stars": 670,
+      "stars": 673,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
-    },
-    {
-      "id": "ps5-webkit-autoloader",
-      "name": "ps5-webkit-autoloader",
-      "filename": "webkit-autoloader-installer_v0.9.0.elf",
-      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
-      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
-      "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
-      "description": "An automated payload loader for exploited PS5 consoles",
-      "last_update": "2026-12-07",
-      "version": "v0.9.0",
-      "category": "Loaders",
-      "group": "WebKit autoloaders",
-      "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
-      "author": "itsPLK",
-      "stars": 1965,
-      "fw_min": 300,
-      "fw_max": 1360,
-      "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
     },
     {
       "id": "wk-store-wk-store-restore-v1-2-5",
@@ -325,7 +325,7 @@
       "group": "Linux",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "author": "ps5-linux",
-      "stars": 662,
+      "stars": 665,
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {

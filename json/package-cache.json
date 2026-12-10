@@ -564,12 +564,13 @@
   "elfs": []
  },
  "https://github.com/MisterTemaki/beetlepcePS5/releases/download/v1.1.1/pce-ps5-v1.1.1-src.zip": null,
- "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.4/FBNeoPS5-v2.4-PPSA99924.zip": {
+ "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/FBNeoPS5-v2.5-PPSA99924.zip": {
   "kind": "app",
   "title_id": "PPSA99924",
-  "installed_size": 91940052,
+  "installed_size": 91945908,
   "elfs": []
  },
+ "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/fbneo-ps5-v2.5-src.zip": null,
  "https://github.com/MisterTemaki/fceummPS5/releases/download/v1.2/NESFCEUmmPS5-v1.2-PPSA99013.zip": {
   "kind": "app",
   "title_id": "PPSA99013",
@@ -1037,10 +1038,10 @@
    "PPSA99581/payloads/ps5-exporter.elf"
   ]
  },
- "https://github.com/abhi245y/dcord/releases/download/v0.8.2-alpha.1/dcord-app-v0.8.2-alpha.1.zip": {
+ "https://github.com/abhi245y/dcord/releases/download/v0.8.3-alpha/dcord-0.8.3-alpha.zip": {
   "kind": "app",
   "title_id": "PPSA99072",
-  "installed_size": 90028284,
+  "installed_size": 90027346,
   "elfs": [
    "PPSA99072/assets/controller-audio.elf",
    "PPSA99072/assets/dcord-capture.elf",
@@ -1406,16 +1407,16 @@
   "installed_size": 1375214,
   "elfs": []
  },
- "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-app-v0.8.2.zip": {
+ "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-app-v0.8.4.zip": {
   "kind": "app",
   "title_id": "PPSA99594",
-  "installed_size": 106027466,
+  "installed_size": 106043850,
   "elfs": [
    "PPSA99594/assets/alembic.elf"
   ]
  },
- "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-v0.8.2-windows-x64.zip": null,
- "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-v0.8.2.zip": null,
+ "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-v0.8.4-windows-x64.zip": null,
+ "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-v0.8.4.zip": null,
  "https://github.com/futurepr0n/PSteroid5/releases/download/01.004.002/PPSA77305.zip": {
   "kind": "app",
   "title_id": "PPSA77305",
@@ -1579,7 +1580,7 @@
  },
  "https://github.com/kiikeep/KIK-Trophy/releases/download/v1.3.2/KIK-Trophy-v1.3.2-Source.zip": null,
  "https://github.com/kiikeep/KIK-Trophy/releases/download/v1.3.2/KIK-Trophy-v1.3.2-Windows-x64.zip": null,
- "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/PatchDL_v0.3.14.zip": {
+ "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/PatchDL_v0.3.15.zip": {
   "kind": "payloads",
   "installed_size": 10524325,
   "elfs": [
@@ -1860,11 +1861,11 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.23/PS5Upload-13.1.23-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.23/PS5Upload-13.1.23-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.23/PS5Upload-13.1.23-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.23/PS5Upload-13.1.23-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.23/PS5Upload-Play-FAKE99261-13.1.23.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/PS5Upload-13.1.26-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/PS5Upload-13.1.26-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/PS5Upload-13.1.26-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/PS5Upload-13.1.26-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/PS5Upload-Play-FAKE99261-13.1.26.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
   "installed_size": 52020927,
@@ -2064,10 +2065,10 @@
   ]
  },
  "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit-store-1.9.7-source-bundle.zip": null,
- "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.13.7/EVOPlayer-v0.13.7-PPSA99039.zip": {
+ "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.14.0/EVOPlayer-v0.14.0-PPSA99039.zip": {
   "kind": "app",
   "title_id": "PPSA99039",
-  "installed_size": 65922835,
+  "installed_size": 66097451,
   "elfs": []
  },
  "https://github.com/sainsaji/PS5-Audio-Passthrough-Research/releases/download/01.000.003/PPSA99051.zip": {
@@ -2076,22 +2077,9 @@
   "installed_size": 75093386,
   "elfs": []
  },
- "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-endless-portmaster.zip": null,
- "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-endless-ps5.zip": {
-  "kind": "app",
-  "title_id": "CWEN00001",
-  "installed_size": 15886104,
-  "elfs": []
- },
- "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-endless-psp.zip": null,
- "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-endless-website.zip": null,
- "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-endless-windows-x64.zip": null,
- "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-server-linux-arm64.zip": null,
- "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-server-linux-x86_64.zip": null,
- "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-server-macos-arm64.zip": null,
- "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-server-macos-x86_64.zip": null,
- "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-server-python.zip": null,
- "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-server-windows-x64.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/nightly/cyberworld-endless-nightly-portmaster.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/nightly/cyberworld-endless-nightly-web.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/nightly/cyberworld-endless-nightly-windows-x64.zip": null,
  "https://github.com/seregonwar/MemDBG/releases/download/nightly-20261112-g6e31144/MemDBG-frontend-macos.app.zip": null,
  "https://github.com/seregonwar/MemDBG/releases/download/nightly-20261112-g6e31144/MemDBG-frontend-macos.zip": null,
  "https://github.com/seregonwar/MemDBG/releases/download/nightly-20261112-g6e31144/MemDBG-frontend-windows.zip": null,
@@ -2115,16 +2103,16 @@
  "https://github.com/sinjunyoung/SwitchForge/releases/download/v2.1.0/SwitchForge.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-Windows-x64.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-source.zip": null,
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.8.0/FAKE86921.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.10.2/FAKE86921.zip": {
   "kind": "app",
   "title_id": "FAKE86921",
-  "installed_size": 84689447,
+  "installed_size": 84950084,
   "elfs": []
  },
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.8.0/FAKE86922.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.10.2/FAKE86922.zip": {
   "kind": "app",
   "title_id": "FAKE86922",
-  "installed_size": 45751867,
+  "installed_size": 45932507,
   "elfs": []
  },
  "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.81/PPSA86920.zip": {

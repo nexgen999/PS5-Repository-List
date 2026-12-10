@@ -3,6 +3,22 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "dcord",
+      "name": "dcord",
+      "filename": "dcord-installer.elf",
+      "url": "https://github.com/abhi245y/dcord/releases/download/v0.8.3-alpha/dcord-installer.elf",
+      "source": "https://github.com/abhi245y/dcord/releases",
+      "source_direct": "https://github.com/abhi245y/dcord/releases/download/v0.8.3-alpha/dcord-installer.elf",
+      "description": "Native Unofficial Discord client for Jailbroken PS5",
+      "last_update": "2026-12-10",
+      "version": "v0.8.3-alpha",
+      "category": "Utilities & Tools",
+      "checksum": "e7d4007c200a4b1f4aa1ba1c7d645eef00444ee9bf4adc52b997c99a8cc02071",
+      "author": "abhi245y",
+      "stars": 45,
+      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
+    },
+    {
       "id": "ps5-cleanup",
       "name": "PS5-Cleanup",
       "filename": "ps5cleanup_v1.7.elf",
@@ -17,7 +33,7 @@
       "checksum": "95805443e3a1bd5e4187dcdd4b30d6edab26e865b7d05590b9d98e1759cb0a3e",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 182,
+      "stars": 184,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -484,7 +500,7 @@
       "group": "Utilities",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
-      "stars": 34,
+      "stars": 35,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {
@@ -572,7 +588,7 @@
       "checksum": "e27473f0f5d3a9c544ed075f3f0a0e831377e0ab5e6316dce81ad732a99c04eb",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 47,
+      "stars": 48,
       "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
@@ -591,7 +607,7 @@
       "checksum": "90a1ee926eba4277e1ed2827191151872e4d113de0c566614db51d1b4506230c",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 47,
+      "stars": 48,
       "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
@@ -821,7 +837,7 @@
       "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
       "author": "eladharels",
       "port": 8060,
-      "stars": 157,
+      "stars": 158,
       "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
     },
     {
@@ -838,7 +854,7 @@
       "group": "PC apps",
       "checksum": "5b8c58b48646839e81238874274bd2e0c3017494caddcb5482b9c83fa8bdc910",
       "author": "deepkicks",
-      "stars": 8,
+      "stars": 9,
       "icon_key": "5d963100e6158c8d94354dd839ccb78d64b4bad6784daaf657d653c4c3296ab0"
     },
     {
@@ -1001,7 +1017,7 @@
       "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
       "author": "diegobarbosaa",
       "port": 8095,
-      "stars": 94,
+      "stars": 95,
       "fw_min": 700,
       "fw_max": 1360,
       "icon_key": "75c489a700e293a345d48d7f28e6efa4d2feac5438d153a8a2677a97abad94d1"

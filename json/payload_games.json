@@ -3,6 +3,61 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "alembic",
+      "name": "Alembic",
+      "filename": "alembic-v0.8.4.elf",
+      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-v0.8.4.elf",
+      "source": "https://github.com/fthdgn-gh/Alembic/releases",
+      "source_direct": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-v0.8.4.elf",
+      "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC.",
+      "last_update": "2026-12-10",
+      "version": "v0.8.4",
+      "category": "Games",
+      "group": "Game dumps",
+      "checksum": "9c3b797ad7e8a0f29fe6d48148601f2b7e5b23f0b2fac404750d607eeacf7b22",
+      "author": "fthdgn-gh",
+      "port": 5940,
+      "stars": 94,
+      "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
+    },
+    {
+      "id": "fbneo-ps5",
+      "name": "fbneo-ps5",
+      "filename": "FBNeoPS5-v2.5.elf",
+      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/FBNeoPS5-v2.5.elf",
+      "source": "https://github.com/MisterTemaki/fbneo-ps5/releases",
+      "source_direct": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/FBNeoPS5-v2.5.elf",
+      "description": "Port of Final Burn Neo for PS5",
+      "last_update": "2026-12-10",
+      "version": "v2.5",
+      "category": "Games",
+      "group": "Emulators",
+      "checksum": "9b46d59d982e4bf3aad240f1e0bd3070c72baf9c387a251a19fc30a9ebd77316",
+      "author": "MisterTemaki",
+      "stars": 20,
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
+    },
+    {
+      "id": "ps5-patchdl",
+      "name": "ps5-patchdl",
+      "filename": "patchdl_0.3.15.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf",
+      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf",
+      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
+      "last_update": "2026-12-10",
+      "version": "v0.3.15",
+      "category": "Games",
+      "group": "Game dumps",
+      "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
+      "author": "knutwurst",
+      "port": 12880,
+      "stars": 369,
+      "fw_min": 100,
+      "fw_max": 1360,
+      "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
+    },
+    {
       "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
       "filename": "ps5-dump-forge-0.6.3-ps5.elf",
@@ -17,28 +72,8 @@
       "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
       "author": "quer3q",
       "port": 8095,
-      "stars": 669,
+      "stars": 674,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
-    },
-    {
-      "id": "ps5-patchdl",
-      "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.14.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/patchdl_0.3.14.elf",
-      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/patchdl_0.3.14.elf",
-      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "last_update": "2026-12-09",
-      "version": "v0.3.14",
-      "category": "Games",
-      "group": "Game dumps",
-      "checksum": "9fad5acfb60be984da6f401f559669153102fbb072f7f27de67ebed5161c1f10",
-      "author": "knutwurst",
-      "port": 12880,
-      "stars": 350,
-      "fw_min": 100,
-      "fw_max": 1360,
-      "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
     },
     {
       "id": "neoenabler",
@@ -55,7 +90,7 @@
       "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
       "author": "gasb07",
       "port": 8765,
-      "stars": 262,
+      "stars": 273,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
@@ -94,24 +129,6 @@
       "author": "MisterTemaki",
       "stars": 15,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
-    },
-    {
-      "id": "alembic",
-      "name": "Alembic",
-      "filename": "alembic-v0.8.2.elf",
-      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-v0.8.2.elf",
-      "source": "https://github.com/fthdgn-gh/Alembic/releases",
-      "source_direct": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-v0.8.2.elf",
-      "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC.",
-      "last_update": "2026-12-05",
-      "version": "v0.8.2",
-      "category": "Games",
-      "group": "Game dumps",
-      "checksum": "a31d566c92bbe8affedffb8b019f47ebf9c782e5d799077174ef85ca5f5c868c",
-      "author": "fthdgn-gh",
-      "port": 5940,
-      "stars": 94,
-      "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
       "id": "snes9xps5",
@@ -195,7 +212,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1739,
+      "stars": 1740,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -212,7 +229,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1739,
+      "stars": 1740,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -229,7 +246,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1739,
+      "stars": 1740,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -246,7 +263,7 @@
       "group": "Free shops",
       "checksum": "e6a77df6fca3e23e59bd9be65c2da9fb03e793a38902c66b4208ca29287a11a1",
       "author": "rdiol12",
-      "stars": 51,
+      "stars": 52,
       "icon_key": "e1b4957b1ddae5684b2ea918501f79c4539477a5d047b05bad6e378ae22866df"
     },
     {
@@ -316,25 +333,8 @@
       "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
       "author": "gasb07",
       "port": 8770,
-      "stars": 263,
+      "stars": 264,
       "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
-    },
-    {
-      "id": "fbneo-ps5",
-      "name": "fbneo-ps5",
-      "filename": "FBNeoPS5-v2.4.elf",
-      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.4/FBNeoPS5-v2.4.elf",
-      "source": "https://github.com/MisterTemaki/fbneo-ps5/releases",
-      "source_direct": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.4/FBNeoPS5-v2.4.elf",
-      "description": "Port of Final Burn Neo for PS5",
-      "last_update": "2026-11-10",
-      "version": "v2.4",
-      "category": "Games",
-      "group": "Emulators",
-      "checksum": "cc666b4a6282ad3c49182e28e7356934b444d661372d450a42521a34ce39a41e",
-      "author": "MisterTemaki",
-      "stars": 19,
-      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "shadowmountplus",
@@ -351,7 +351,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1718,
+      "stars": 1724,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -387,7 +387,7 @@
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 344,
+      "stars": 345,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -545,7 +545,7 @@
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "author": "itsPLK",
       "port": 8844,
-      "stars": 308,
+      "stars": 310,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
@@ -580,7 +580,7 @@
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "author": "Loopayeh",
       "port": 12800,
-      "stars": 253,
+      "stars": 255,
       "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {
@@ -598,7 +598,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
-      "stars": 218,
+      "stars": 221,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
