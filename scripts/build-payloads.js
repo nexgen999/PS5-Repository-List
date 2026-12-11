@@ -100,6 +100,22 @@ const OWN_ICONS = {
   'corgan2222/ps5-payload-manager': 'payload-manager-ng.png',
   'corgan2222/ps-export-bridge': 'ps-export-bridge.png'
 };
+// Release assets with an id, a name and an icon of their own: [repository, file name pattern, what differs].
+// The pattern leaves the version out, so the entry keeps its id when the file name carries a new one.
+// port: false = the repository's port in repo-ports.json is not this file's.
+const OWN_ASSETS = [
+  ['corgan2222/ps5-free-radio-fm', /^gta6-free-radio-fm\.elf$/i, {
+    id: 'gta6-free-radio-fm', name: 'PS5 GTA VI Free Radio FM', icon: 'free-radio-fm.png'
+  }],
+  ['corgan2222/ps5-free-radio-fm', /^auto-mvfg120_custom.*\.elf$/i, {
+    id: 'ps5-mvfg-custom', name: 'ps5-mvfg custom (for Free Radio FM)', icon: 'ps5-mvfg-radio.png', port: false,
+    // its version is in its file name, not in the release's tag: the same file in the next release is no update
+    version: /_custom_(\d+(?:\.\d+)+)\.elf$/i,
+    description: 'ps5-mvfg V0.10 with its auto-launcher, the build the in-game menu of Free Radio FM needs'
+  }]
+];
+const ownAsset = (repo, assetName) =>
+  (OWN_ASSETS.find(([key, pattern]) => key === repoKey(repo.htmlUrl) && pattern.test(assetName)) || [])[2] || null;
 const repoKey = (url) => String(url || '').toLowerCase().split('/').slice(3, 5).join('/');
 // repos-config: "owner/repo" (lower case) -> group name; a repository missing there has no group.
 const groupByRepo = new Map();
@@ -245,6 +261,13 @@ async function main() {
     ownIcons[key] = `data:image/png;base64,${fs.readFileSync(path.join(__dirname, '../assets', file)).toString('base64')}`;
     if (ownIcons[key].length > MAX_ICON_CHARS) throw new Error(`assets/${file} is too large for an icon`);
   }
+  // an asset's own icon, by file name in assets/
+  const assetIconKey = (file) => {
+    const uri = `data:image/png;base64,${fs.readFileSync(path.join(__dirname, '../assets', file)).toString('base64')}`;
+    if (uri.length > MAX_ICON_CHARS) throw new Error(`assets/${file} is too large for an icon`);
+    payloadIcons[sha256(uri)] = uri;
+    return sha256(uri);
+  };
   const iconKeyFor = (repo, mirrorEntry, icons = payloadIcons) => {
     const own = ownIcons[repoKey(repo.htmlUrl)];
     if (own) {
@@ -295,6 +318,8 @@ async function main() {
       // Payload Manager NG updates itself from the entry with id "pldmgr" in this catalog.
       const isSelf = repoKey(repo.htmlUrl) === SELF_REPO && /^pldmgr/i.test(asset.name);
       if (isSelf) id = 'pldmgr';
+      const own = ownAsset(repo, asset.name);
+      if (own) id = own.id;
 
       let checksum = (asset.digest || '').replace(/^sha256:/, '') || previous[asset.downloadUrl] || null;
       if (!checksum) {
@@ -307,23 +332,23 @@ async function main() {
 
       payloads.push({
         id,
-        name: isSelf ? 'Payload Manager NG' : elfs.length > 1 ? `${repo.name} (${asset.name})` : repo.name,
+        name: isSelf ? 'Payload Manager NG' : own ? own.name : elfs.length > 1 ? `${repo.name} (${asset.name})` : repo.name,
         filename: asset.name,
         url: asset.downloadUrl,
         source: `${repo.htmlUrl}/releases`,
         source_direct: asset.downloadUrl,
-        description: repo.description || '',
+        description: (own && own.description) || repo.description || '',
         last_update: (rel.publishedAt || asset.updatedAt || '').slice(0, 10),
-        version: rel.tagName,
+        version: (own && own.version && (own.version.exec(asset.name) || [])[1] && `v${own.version.exec(asset.name)[1]}`) || rel.tagName,
         category: categoryFor(repo, mirrorEntry),
         ...groupField(repo),
         checksum,
         author: repo.owner,
-        ...(ports[repoKey(repo.htmlUrl)] ? { port: ports[repoKey(repo.htmlUrl)].port } : {}),
+        ...(ports[repoKey(repo.htmlUrl)] && !(own && own.port === false) ? { port: ports[repoKey(repo.htmlUrl)].port } : {}),
         ...(Number.isInteger(repo.stars) ? { stars: repo.stars } : {}),
         ...(fwNumber(firmware[id]?.fw_min) ? { fw_min: fwNumber(firmware[id].fw_min) } : {}),
         ...(fwNumber(firmware[id]?.fw_max) ? { fw_max: fwNumber(firmware[id].fw_max) } : {}),
-        icon_key: iconKey
+        icon_key: own && own.icon ? assetIconKey(own.icon) : iconKey
       });
     }
   }

@@ -91,6 +91,13 @@
     "confidence": "high",
     "evidence": "Point a client at http://<console>:8081"
   },
+  "corgan2222/ps5-free-radio-fm": {
+    "port": 9180,
+    "protocol": "http",
+    "purpose": "web page to set up sources, stations and settings",
+    "confidence": "high",
+    "evidence": "`http://<PS5-IP>:9180` (README)"
+  },
   "corgan2222/ps-export-bridge": {
     "port": 9161,
     "protocol": "http",
